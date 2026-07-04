@@ -8,31 +8,6 @@
         "grass",
         "poison"
       ],
-      "moveTypes": [
-        "poison",
-        "normal",
-        "ground",
-        "grass",
-        "dark",
-        "dragon"
-      ],
-      "forms": [
-        {
-          "name": "Mega Venusaur",
-          "types": [
-            "grass",
-            "poison"
-          ],
-          "moveTypes": [
-            "poison",
-            "normal",
-            "ground",
-            "grass",
-            "dark",
-            "dragon"
-          ]
-        }
-      ],
       "stats": {
         "total": 525,
         "hp": 80,
@@ -41,7 +16,48 @@
         "spa": 100,
         "spd": 100,
         "spe": 80
-      }
+      },
+      "moveTypes": [
+        "poison",
+        "normal",
+        "ground",
+        "grass",
+        "dark",
+        "dragon"
+      ],
+      "abilities": [
+        "Overgrow",
+        "Chlorophyll"
+      ],
+      "forms": [
+        {
+          "name": "Mega Venusaur",
+          "types": [
+            "grass",
+            "poison"
+          ],
+          "stats": {
+            "total": 625,
+            "hp": 80,
+            "atk": 100,
+            "def": 123,
+            "spa": 122,
+            "spd": 120,
+            "spe": 80
+          },
+          "moveTypes": [
+            "poison",
+            "normal",
+            "ground",
+            "grass",
+            "dark",
+            "dragon"
+          ],
+          "abilities": [
+            "Thick Fat"
+          ]
+        }
+      ]
     },
     {
       "id": 6,
@@ -51,6 +67,15 @@
         "fire",
         "flying"
       ],
+      "stats": {
+        "total": 534,
+        "hp": 78,
+        "atk": 84,
+        "def": 78,
+        "spa": 109,
+        "spd": 85,
+        "spe": 100
+      },
       "moveTypes": [
         "flying",
         "rock",
@@ -65,13 +90,26 @@
         "grass",
         "electric"
       ],
+      "abilities": [
+        "Blaze",
+        "Solar Power"
+      ],
       "forms": [
         {
-          "name": "Mega Charizard",
+          "name": "Mega Charizard X",
           "types": [
             "fire",
             "dragon"
           ],
+          "stats": {
+            "total": 634,
+            "hp": 78,
+            "atk": 130,
+            "def": 111,
+            "spa": 130,
+            "spd": 85,
+            "spe": 100
+          },
           "moveTypes": [
             "flying",
             "rock",
@@ -85,14 +123,26 @@
             "ghost",
             "grass",
             "electric"
+          ],
+          "abilities": [
+            "Tough Claws"
           ]
         },
         {
-          "name": "Mega Charizard",
+          "name": "Mega Charizard Y",
           "types": [
             "fire",
             "flying"
           ],
+          "stats": {
+            "total": 634,
+            "hp": 78,
+            "atk": 104,
+            "def": 78,
+            "spa": 159,
+            "spd": 115,
+            "spe": 100
+          },
           "moveTypes": [
             "flying",
             "rock",
@@ -106,18 +156,12 @@
             "ghost",
             "grass",
             "electric"
+          ],
+          "abilities": [
+            "Drought"
           ]
         }
-      ],
-      "stats": {
-        "total": 534,
-        "hp": 78,
-        "atk": 84,
-        "def": 78,
-        "spa": 109,
-        "spd": 85,
-        "spe": 100
-      }
+      ]
     },
     {
       "id": 9,
@@ -125,38 +169,6 @@
       "nameTW": "水箭龜",
       "types": [
         "water"
-      ],
-      "moveTypes": [
-        "water",
-        "fighting",
-        "ice",
-        "dark",
-        "ground",
-        "normal",
-        "dragon",
-        "steel",
-        "psychic",
-        "rock"
-      ],
-      "forms": [
-        {
-          "name": "Mega Blastoise",
-          "types": [
-            "water"
-          ],
-          "moveTypes": [
-            "water",
-            "fighting",
-            "ice",
-            "dark",
-            "ground",
-            "normal",
-            "dragon",
-            "steel",
-            "psychic",
-            "rock"
-          ]
-        }
       ],
       "stats": {
         "total": 530,
@@ -166,7 +178,55 @@
         "spa": 85,
         "spd": 105,
         "spe": 78
-      }
+      },
+      "moveTypes": [
+        "water",
+        "fighting",
+        "ice",
+        "dark",
+        "normal",
+        "ground",
+        "dragon",
+        "steel",
+        "psychic",
+        "rock"
+      ],
+      "abilities": [
+        "Torrent",
+        "Rain Dish"
+      ],
+      "forms": [
+        {
+          "name": "Mega Blastoise",
+          "types": [
+            "water"
+          ],
+          "stats": {
+            "total": 630,
+            "hp": 79,
+            "atk": 103,
+            "def": 120,
+            "spa": 135,
+            "spd": 115,
+            "spe": 78
+          },
+          "moveTypes": [
+            "water",
+            "fighting",
+            "ice",
+            "dark",
+            "normal",
+            "ground",
+            "dragon",
+            "steel",
+            "psychic",
+            "rock"
+          ],
+          "abilities": [
+            "Mega Launcher"
+          ]
+        }
+      ]
     },
     {
       "id": 15,
@@ -176,6 +236,15 @@
         "bug",
         "poison"
       ],
+      "stats": {
+        "total": 395,
+        "hp": 65,
+        "atk": 90,
+        "def": 40,
+        "spa": 45,
+        "spd": 80,
+        "spe": 75
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -187,6 +256,10 @@
         "electric",
         "grass"
       ],
+      "abilities": [
+        "Swarm",
+        "Sniper"
+      ],
       "forms": [
         {
           "name": "Mega Beedrill",
@@ -194,6 +267,15 @@
             "bug",
             "poison"
           ],
+          "stats": {
+            "total": 495,
+            "hp": 65,
+            "atk": 150,
+            "def": 40,
+            "spa": 15,
+            "spd": 80,
+            "spe": 145
+          },
           "moveTypes": [
             "flying",
             "dark",
@@ -204,18 +286,12 @@
             "ground",
             "electric",
             "grass"
+          ],
+          "abilities": [
+            "Adaptability"
           ]
         }
-      ],
-      "stats": {
-        "total": 395,
-        "hp": 65,
-        "atk": 90,
-        "def": 40,
-        "spa": 45,
-        "spd": 80,
-        "spe": 75
-      }
+      ]
     },
     {
       "id": 18,
@@ -225,31 +301,6 @@
         "normal",
         "flying"
       ],
-      "moveTypes": [
-        "flying",
-        "normal",
-        "fire",
-        "steel",
-        "dark",
-        "bug"
-      ],
-      "forms": [
-        {
-          "name": "Mega Pidgeot",
-          "types": [
-            "normal",
-            "flying"
-          ],
-          "moveTypes": [
-            "flying",
-            "normal",
-            "fire",
-            "steel",
-            "dark",
-            "bug"
-          ]
-        }
-      ],
       "stats": {
         "total": 479,
         "hp": 83,
@@ -258,7 +309,49 @@
         "spa": 70,
         "spd": 70,
         "spe": 101
-      }
+      },
+      "moveTypes": [
+        "flying",
+        "normal",
+        "fire",
+        "steel",
+        "dark",
+        "bug"
+      ],
+      "abilities": [
+        "Keen Eye",
+        "Tangled Feet",
+        "Big Pecks"
+      ],
+      "forms": [
+        {
+          "name": "Mega Pidgeot",
+          "types": [
+            "normal",
+            "flying"
+          ],
+          "stats": {
+            "total": 579,
+            "hp": 83,
+            "atk": 80,
+            "def": 80,
+            "spa": 135,
+            "spd": 80,
+            "spe": 121
+          },
+          "moveTypes": [
+            "flying",
+            "normal",
+            "fire",
+            "steel",
+            "dark",
+            "bug"
+          ],
+          "abilities": [
+            "No Guard"
+          ]
+        }
+      ]
     },
     {
       "id": 24,
@@ -267,6 +360,15 @@
       "types": [
         "poison"
       ],
+      "stats": {
+        "total": 448,
+        "hp": 60,
+        "atk": 95,
+        "def": 69,
+        "spa": 65,
+        "spd": 79,
+        "spe": 80
+      },
       "moveTypes": [
         "poison",
         "dark",
@@ -282,15 +384,11 @@
         "rock",
         "electric"
       ],
-      "stats": {
-        "total": 448,
-        "hp": 60,
-        "atk": 95,
-        "def": 69,
-        "spa": 65,
-        "spd": 79,
-        "spe": 80
-      }
+      "abilities": [
+        "Intimidate",
+        "Shed Skin",
+        "Unnerve"
+      ]
     },
     {
       "id": 25,
@@ -299,6 +397,15 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "total": 320,
+        "hp": 35,
+        "atk": 55,
+        "def": 40,
+        "spa": 50,
+        "spd": 50,
+        "spe": 90
+      },
       "moveTypes": [
         "fairy",
         "normal",
@@ -310,15 +417,10 @@
         "steel",
         "water"
       ],
-      "stats": {
-        "total": 320,
-        "hp": 35,
-        "atk": 55,
-        "def": 40,
-        "spa": 50,
-        "spd": 50,
-        "spe": 90
-      }
+      "abilities": [
+        "Static",
+        "Lightning Rod"
+      ]
     },
     {
       "id": 26,
@@ -327,6 +429,15 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "total": 485,
+        "hp": 60,
+        "atk": 90,
+        "def": 55,
+        "spa": 90,
+        "spd": 80,
+        "spe": 110
+      },
       "moveTypes": [
         "fairy",
         "normal",
@@ -339,13 +450,26 @@
         "water",
         "psychic"
       ],
+      "abilities": [
+        "Static",
+        "Lightning Rod",
+        "Surge Surfer"
+      ],
       "forms": [
         {
-          "name": "Raichu",
+          "name": "Mega Raichu X",
           "types": [
-            "electric",
-            "psychic"
+            "electric"
           ],
+          "stats": {
+            "total": 485,
+            "hp": 60,
+            "atk": 85,
+            "def": 50,
+            "spa": 95,
+            "spd": 85,
+            "spe": 110
+          },
           "moveTypes": [
             "fairy",
             "normal",
@@ -357,18 +481,75 @@
             "steel",
             "water",
             "psychic"
+          ],
+          "abilities": [
+            "Electric Surge"
+          ]
+        },
+        {
+          "name": "Mega Raichu Y",
+          "types": [
+            "electric"
+          ],
+          "stats": {
+            "total": 585,
+            "hp": 60,
+            "atk": 135,
+            "def": 95,
+            "spa": 90,
+            "spd": 95,
+            "spe": 110
+          },
+          "moveTypes": [
+            "fairy",
+            "normal",
+            "fighting",
+            "dark",
+            "electric",
+            "ground",
+            "grass",
+            "steel",
+            "water",
+            "psychic"
+          ],
+          "abilities": [
+            "No Guard"
+          ]
+        },
+        {
+          "name": "Raichu",
+          "types": [
+            "electric",
+            "psychic"
+          ],
+          "stats": {
+            "total": 585,
+            "hp": 60,
+            "atk": 100,
+            "def": 55,
+            "spa": 160,
+            "spd": 80,
+            "spe": 130
+          },
+          "moveTypes": [
+            "fairy",
+            "normal",
+            "fighting",
+            "dark",
+            "electric",
+            "ground",
+            "grass",
+            "steel",
+            "water",
+            "psychic"
+          ],
+          "abilities": [
+            "Static",
+            "Lightning Rod",
+            "Surge Surfer"
           ]
         }
-      ],
-      "stats": {
-        "total": 485,
-        "hp": 60,
-        "atk": 90,
-        "def": 55,
-        "spa": 90,
-        "spd": 80,
-        "spe": 110
-      }
+      ]
     },
     {
       "id": 36,
@@ -377,6 +558,15 @@
       "types": [
         "fairy"
       ],
+      "stats": {
+        "total": 483,
+        "hp": 95,
+        "atk": 70,
+        "def": 73,
+        "spa": 95,
+        "spd": 90,
+        "spe": 60
+      },
       "moveTypes": [
         "flying",
         "fairy",
@@ -394,6 +584,11 @@
         "steel",
         "ghost"
       ],
+      "abilities": [
+        "Cute Charm",
+        "Magic Guard",
+        "Unaware"
+      ],
       "forms": [
         {
           "name": "Mega Clefable",
@@ -401,6 +596,15 @@
             "fairy",
             "flying"
           ],
+          "stats": {
+            "total": 583,
+            "hp": 95,
+            "atk": 80,
+            "def": 93,
+            "spa": 135,
+            "spd": 110,
+            "spe": 70
+          },
           "moveTypes": [
             "flying",
             "fairy",
@@ -417,18 +621,12 @@
             "rock",
             "steel",
             "ghost"
+          ],
+          "abilities": [
+            "Magic Bounce"
           ]
         }
-      ],
-      "stats": {
-        "total": 483,
-        "hp": 95,
-        "atk": 70,
-        "def": 73,
-        "spa": 95,
-        "spd": 90,
-        "spe": 60
-      }
+      ]
     },
     {
       "id": 38,
@@ -437,6 +635,15 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "total": 505,
+        "hp": 73,
+        "atk": 76,
+        "def": 75,
+        "spa": 81,
+        "spd": 100,
+        "spe": 100
+      },
       "moveTypes": [
         "normal",
         "fire",
@@ -450,6 +657,12 @@
         "water",
         "fairy"
       ],
+      "abilities": [
+        "Flash Fire",
+        "Drought",
+        "Snow Cloak",
+        "Snow Warning"
+      ],
       "forms": [
         {
           "name": "Ninetales",
@@ -457,6 +670,15 @@
             "ice",
             "fairy"
           ],
+          "stats": {
+            "total": 505,
+            "hp": 73,
+            "atk": 67,
+            "def": 75,
+            "spa": 81,
+            "spd": 100,
+            "spe": 109
+          },
           "moveTypes": [
             "normal",
             "fire",
@@ -469,18 +691,45 @@
             "ice",
             "water",
             "fairy"
+          ],
+          "abilities": [
+            "Flash Fire",
+            "Drought",
+            "Snow Cloak",
+            "Snow Warning"
           ]
         }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Vileplume",
+      "nameTW": "霸王花",
+      "types": [
+        "grass",
+        "poison"
       ],
       "stats": {
-        "total": 505,
-        "hp": 73,
-        "atk": 76,
-        "def": 75,
-        "spa": 81,
-        "spd": 100,
-        "spe": 100
-      }
+        "total": 490,
+        "hp": 75,
+        "atk": 80,
+        "def": 85,
+        "spa": 110,
+        "spd": 90,
+        "spe": 50
+      },
+      "moveTypes": [
+        "poison",
+        "normal",
+        "grass",
+        "fairy",
+        "dark",
+        "bug"
+      ],
+      "abilities": [
+        "Chlorophyll",
+        "Effect Spore"
+      ]
     },
     {
       "id": 59,
@@ -489,6 +738,15 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "total": 555,
+        "hp": 90,
+        "atk": 110,
+        "def": 80,
+        "spa": 100,
+        "spd": 80,
+        "spe": 95
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -504,6 +762,14 @@
         "electric",
         "rock"
       ],
+      "abilities": [
+        "Intimidate",
+        "Flash Fire",
+        "Justified",
+        "Intimidate",
+        "Flash Fire",
+        "Rock Head"
+      ],
       "forms": [
         {
           "name": "Arcanine",
@@ -511,6 +777,15 @@
             "fire",
             "rock"
           ],
+          "stats": {
+            "total": 555,
+            "hp": 95,
+            "atk": 115,
+            "def": 80,
+            "spa": 95,
+            "spd": 80,
+            "spe": 90
+          },
           "moveTypes": [
             "flying",
             "dark",
@@ -525,18 +800,17 @@
             "grass",
             "electric",
             "rock"
+          ],
+          "abilities": [
+            "Intimidate",
+            "Flash Fire",
+            "Justified",
+            "Intimidate",
+            "Flash Fire",
+            "Rock Head"
           ]
         }
-      ],
-      "stats": {
-        "total": 555,
-        "hp": 90,
-        "atk": 110,
-        "def": 80,
-        "spa": 100,
-        "spd": 80,
-        "spe": 95
-      }
+      ]
     },
     {
       "id": 65,
@@ -545,6 +819,15 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "total": 500,
+        "hp": 55,
+        "atk": 50,
+        "def": 45,
+        "spa": 135,
+        "spd": 95,
+        "spe": 120
+      },
       "moveTypes": [
         "normal",
         "fairy",
@@ -558,12 +841,26 @@
         "ghost",
         "electric"
       ],
+      "abilities": [
+        "Synchronize",
+        "Inner Focus",
+        "Magic Guard"
+      ],
       "forms": [
         {
           "name": "Mega Alakazam",
           "types": [
             "psychic"
           ],
+          "stats": {
+            "total": 600,
+            "hp": 55,
+            "atk": 50,
+            "def": 65,
+            "spa": 175,
+            "spd": 105,
+            "spe": 150
+          },
           "moveTypes": [
             "normal",
             "fairy",
@@ -576,18 +873,12 @@
             "steel",
             "ghost",
             "electric"
+          ],
+          "abilities": [
+            "Trace"
           ]
         }
-      ],
-      "stats": {
-        "total": 500,
-        "hp": 55,
-        "atk": 50,
-        "def": 45,
-        "spa": 135,
-        "spd": 95,
-        "spe": 120
-      }
+      ]
     },
     {
       "id": 68,
@@ -596,6 +887,15 @@
       "types": [
         "fighting"
       ],
+      "stats": {
+        "total": 505,
+        "hp": 90,
+        "atk": 130,
+        "def": 80,
+        "spa": 65,
+        "spd": 85,
+        "spe": 55
+      },
       "moveTypes": [
         "dark",
         "normal",
@@ -608,15 +908,11 @@
         "rock",
         "electric"
       ],
-      "stats": {
-        "total": 505,
-        "hp": 90,
-        "atk": 130,
-        "def": 80,
-        "spa": 65,
-        "spd": 85,
-        "spe": 55
-      }
+      "abilities": [
+        "Guts",
+        "No Guard",
+        "Steadfast"
+      ]
     },
     {
       "id": 71,
@@ -626,29 +922,6 @@
         "grass",
         "poison"
       ],
-      "moveTypes": [
-        "poison",
-        "normal",
-        "bug",
-        "grass",
-        "dark"
-      ],
-      "forms": [
-        {
-          "name": "Mega Victreebel",
-          "types": [
-            "grass",
-            "poison"
-          ],
-          "moveTypes": [
-            "poison",
-            "normal",
-            "bug",
-            "grass",
-            "dark"
-          ]
-        }
-      ],
       "stats": {
         "total": 490,
         "hp": 80,
@@ -657,7 +930,46 @@
         "spa": 100,
         "spd": 70,
         "spe": 70
-      }
+      },
+      "moveTypes": [
+        "poison",
+        "normal",
+        "bug",
+        "grass",
+        "dark"
+      ],
+      "abilities": [
+        "Chlorophyll",
+        "Gluttony"
+      ],
+      "forms": [
+        {
+          "name": "Mega Victreebel",
+          "types": [
+            "grass",
+            "poison"
+          ],
+          "stats": {
+            "total": 590,
+            "hp": 80,
+            "atk": 125,
+            "def": 85,
+            "spa": 135,
+            "spd": 95,
+            "spe": 70
+          },
+          "moveTypes": [
+            "poison",
+            "normal",
+            "bug",
+            "grass",
+            "dark"
+          ],
+          "abilities": [
+            "Innards Out"
+          ]
+        }
+      ]
     },
     {
       "id": 80,
@@ -667,6 +979,15 @@
         "water",
         "psychic"
       ],
+      "stats": {
+        "total": 490,
+        "hp": 95,
+        "atk": 75,
+        "def": 110,
+        "spa": 100,
+        "spd": 80,
+        "spe": 30
+      },
       "moveTypes": [
         "ice",
         "poison",
@@ -682,6 +1003,14 @@
         "ghost",
         "rock"
       ],
+      "abilities": [
+        "Oblivious",
+        "Own Tempo",
+        "Regenerator",
+        "Quick Draw",
+        "Own Tempo",
+        "Regenerator"
+      ],
       "forms": [
         {
           "name": "Mega Slowbro",
@@ -689,6 +1018,15 @@
             "water",
             "psychic"
           ],
+          "stats": {
+            "total": 490,
+            "hp": 95,
+            "atk": 100,
+            "def": 95,
+            "spa": 100,
+            "spd": 70,
+            "spe": 30
+          },
           "moveTypes": [
             "ice",
             "poison",
@@ -703,6 +1041,9 @@
             "steel",
             "ghost",
             "rock"
+          ],
+          "abilities": [
+            "Shell Armor"
           ]
         },
         {
@@ -711,6 +1052,15 @@
             "poison",
             "psychic"
           ],
+          "stats": {
+            "total": 590,
+            "hp": 95,
+            "atk": 75,
+            "def": 180,
+            "spa": 130,
+            "spd": 80,
+            "spe": 30
+          },
           "moveTypes": [
             "ice",
             "poison",
@@ -725,18 +1075,17 @@
             "steel",
             "ghost",
             "rock"
+          ],
+          "abilities": [
+            "Oblivious",
+            "Own Tempo",
+            "Regenerator",
+            "Quick Draw",
+            "Own Tempo",
+            "Regenerator"
           ]
         }
-      ],
-      "stats": {
-        "total": 490,
-        "hp": 95,
-        "atk": 75,
-        "def": 110,
-        "spa": 100,
-        "spd": 80,
-        "spe": 30
-      }
+      ]
     },
     {
       "id": 94,
@@ -746,6 +1095,15 @@
         "ghost",
         "poison"
       ],
+      "stats": {
+        "total": 500,
+        "hp": 60,
+        "atk": 65,
+        "def": 60,
+        "spa": 130,
+        "spd": 75,
+        "spe": 110
+      },
       "moveTypes": [
         "poison",
         "normal",
@@ -760,6 +1118,9 @@
         "bug",
         "electric"
       ],
+      "abilities": [
+        "Cursed Body"
+      ],
       "forms": [
         {
           "name": "Mega Gengar",
@@ -767,6 +1128,15 @@
             "ghost",
             "poison"
           ],
+          "stats": {
+            "total": 600,
+            "hp": 60,
+            "atk": 65,
+            "def": 80,
+            "spa": 170,
+            "spd": 95,
+            "spe": 130
+          },
           "moveTypes": [
             "poison",
             "normal",
@@ -780,18 +1150,12 @@
             "psychic",
             "bug",
             "electric"
+          ],
+          "abilities": [
+            "Shadow Tag"
           ]
         }
-      ],
-      "stats": {
-        "total": 500,
-        "hp": 60,
-        "atk": 65,
-        "def": 60,
-        "spa": 130,
-        "spd": 75,
-        "spe": 110
-      }
+      ]
     },
     {
       "id": 115,
@@ -800,6 +1164,15 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "total": 490,
+        "hp": 105,
+        "atk": 95,
+        "def": 80,
+        "spa": 40,
+        "spd": 80,
+        "spe": 90
+      },
       "moveTypes": [
         "dark",
         "ice",
@@ -815,12 +1188,26 @@
         "grass",
         "electric"
       ],
+      "abilities": [
+        "Early Bird",
+        "Scrappy",
+        "Inner Focus"
+      ],
       "forms": [
         {
           "name": "Mega Kangaskhan",
           "types": [
             "normal"
           ],
+          "stats": {
+            "total": 590,
+            "hp": 105,
+            "atk": 125,
+            "def": 100,
+            "spa": 60,
+            "spd": 100,
+            "spe": 100
+          },
           "moveTypes": [
             "dark",
             "ice",
@@ -835,18 +1222,12 @@
             "ghost",
             "grass",
             "electric"
+          ],
+          "abilities": [
+            "Parental Bond"
           ]
         }
-      ],
-      "stats": {
-        "total": 490,
-        "hp": 105,
-        "atk": 95,
-        "def": 80,
-        "spa": 40,
-        "spd": 80,
-        "spe": 90
-      }
+      ]
     },
     {
       "id": 121,
@@ -856,6 +1237,15 @@
         "water",
         "psychic"
       ],
+      "stats": {
+        "total": 520,
+        "hp": 60,
+        "atk": 75,
+        "def": 85,
+        "spa": 100,
+        "spd": 85,
+        "spe": 115
+      },
       "moveTypes": [
         "rock",
         "water",
@@ -867,6 +1257,11 @@
         "steel",
         "grass"
       ],
+      "abilities": [
+        "Illuminate",
+        "Natural Cure",
+        "Analytic"
+      ],
       "forms": [
         {
           "name": "Mega Starmie",
@@ -874,6 +1269,15 @@
             "water",
             "psychic"
           ],
+          "stats": {
+            "total": 620,
+            "hp": 60,
+            "atk": 100,
+            "def": 105,
+            "spa": 130,
+            "spd": 105,
+            "spe": 120
+          },
           "moveTypes": [
             "rock",
             "water",
@@ -884,18 +1288,12 @@
             "psychic",
             "steel",
             "grass"
+          ],
+          "abilities": [
+            "Huge Power"
           ]
         }
-      ],
-      "stats": {
-        "total": 520,
-        "hp": 60,
-        "atk": 75,
-        "def": 85,
-        "spa": 100,
-        "spd": 85,
-        "spe": 115
-      }
+      ]
     },
     {
       "id": 127,
@@ -904,6 +1302,15 @@
       "types": [
         "bug"
       ],
+      "stats": {
+        "total": 500,
+        "hp": 65,
+        "atk": 125,
+        "def": 100,
+        "spa": 55,
+        "spd": 70,
+        "spe": 85
+      },
       "moveTypes": [
         "flying",
         "normal",
@@ -914,6 +1321,11 @@
         "steel",
         "rock"
       ],
+      "abilities": [
+        "Hyper Cutter",
+        "Mold Breaker",
+        "Moxie"
+      ],
       "forms": [
         {
           "name": "Mega Pinsir",
@@ -921,6 +1333,15 @@
             "bug",
             "flying"
           ],
+          "stats": {
+            "total": 600,
+            "hp": 65,
+            "atk": 155,
+            "def": 120,
+            "spa": 65,
+            "spd": 90,
+            "spe": 105
+          },
           "moveTypes": [
             "flying",
             "normal",
@@ -930,18 +1351,12 @@
             "ground",
             "steel",
             "rock"
+          ],
+          "abilities": [
+            "Aerilate"
           ]
         }
-      ],
-      "stats": {
-        "total": 500,
-        "hp": 65,
-        "atk": 125,
-        "def": 100,
-        "spa": 55,
-        "spd": 70,
-        "spe": 85
-      }
+      ]
     },
     {
       "id": 128,
@@ -950,6 +1365,15 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "total": 490,
+        "hp": 75,
+        "atk": 100,
+        "def": 95,
+        "spa": 40,
+        "spd": 70,
+        "spe": 110
+      },
       "moveTypes": [
         "dark",
         "ice",
@@ -967,12 +1391,29 @@
         "electric",
         "psychic"
       ],
+      "abilities": [
+        "Intimidate",
+        "Anger Point",
+        "Sheer Force",
+        "Intimidate",
+        "Anger Point",
+        "Cud Chew"
+      ],
       "forms": [
         {
           "name": "Tauros",
           "types": [
             "fighting"
           ],
+          "stats": {
+            "total": 490,
+            "hp": 75,
+            "atk": 110,
+            "def": 105,
+            "spa": 30,
+            "spd": 70,
+            "spe": 100
+          },
           "moveTypes": [
             "dark",
             "ice",
@@ -989,18 +1430,17 @@
             "water",
             "electric",
             "psychic"
+          ],
+          "abilities": [
+            "Intimidate",
+            "Anger Point",
+            "Sheer Force",
+            "Intimidate",
+            "Anger Point",
+            "Cud Chew"
           ]
         }
-      ],
-      "stats": {
-        "total": 490,
-        "hp": 75,
-        "atk": 100,
-        "def": 95,
-        "spa": 40,
-        "spd": 70,
-        "spe": 110
-      }
+      ]
     },
     {
       "id": 130,
@@ -1010,6 +1450,15 @@
         "water",
         "flying"
       ],
+      "stats": {
+        "total": 540,
+        "hp": 95,
+        "atk": 125,
+        "def": 79,
+        "spa": 60,
+        "spd": 100,
+        "spe": 81
+      },
       "moveTypes": [
         "water",
         "ice",
@@ -1024,6 +1473,10 @@
         "rock",
         "electric"
       ],
+      "abilities": [
+        "Intimidate",
+        "Moxie"
+      ],
       "forms": [
         {
           "name": "Mega Gyarados",
@@ -1031,6 +1484,15 @@
             "water",
             "dark"
           ],
+          "stats": {
+            "total": 640,
+            "hp": 95,
+            "atk": 155,
+            "def": 109,
+            "spa": 70,
+            "spd": 130,
+            "spe": 81
+          },
           "moveTypes": [
             "water",
             "ice",
@@ -1044,27 +1506,18 @@
             "grass",
             "rock",
             "electric"
+          ],
+          "abilities": [
+            "Mold Breaker"
           ]
         }
-      ],
-      "stats": {
-        "total": 540,
-        "hp": 95,
-        "atk": 125,
-        "def": 79,
-        "spa": 60,
-        "spd": 100,
-        "spe": 81
-      }
+      ]
     },
     {
       "id": 132,
       "name": "Ditto",
       "nameTW": "百變怪",
       "types": [
-        "normal"
-      ],
-      "moveTypes": [
         "normal"
       ],
       "stats": {
@@ -1075,7 +1528,14 @@
         "spa": 48,
         "spd": 48,
         "spe": 48
-      }
+      },
+      "moveTypes": [
+        "normal"
+      ],
+      "abilities": [
+        "Limber",
+        "Imposter"
+      ]
     },
     {
       "id": 134,
@@ -1084,6 +1544,15 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 130,
+        "atk": 65,
+        "def": 60,
+        "spa": 110,
+        "spd": 95,
+        "spe": 65
+      },
       "moveTypes": [
         "fairy",
         "dark",
@@ -1096,15 +1565,10 @@
         "psychic",
         "grass"
       ],
-      "stats": {
-        "total": 525,
-        "hp": 130,
-        "atk": 65,
-        "def": 60,
-        "spa": 110,
-        "spd": 95,
-        "spe": 65
-      }
+      "abilities": [
+        "Water Absorb",
+        "Hydration"
+      ]
     },
     {
       "id": 135,
@@ -1113,6 +1577,15 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 65,
+        "atk": 65,
+        "def": 60,
+        "spa": 110,
+        "spd": 95,
+        "spe": 130
+      },
       "moveTypes": [
         "fairy",
         "dark",
@@ -1124,15 +1597,10 @@
         "psychic",
         "grass"
       ],
-      "stats": {
-        "total": 525,
-        "hp": 65,
-        "atk": 65,
-        "def": 60,
-        "spa": 110,
-        "spd": 95,
-        "spe": 130
-      }
+      "abilities": [
+        "Volt Absorb",
+        "Quick Feet"
+      ]
     },
     {
       "id": 136,
@@ -1141,6 +1609,15 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 65,
+        "atk": 130,
+        "def": 60,
+        "spa": 95,
+        "spd": 110,
+        "spe": 65
+      },
       "moveTypes": [
         "fairy",
         "dark",
@@ -1152,15 +1629,10 @@
         "fighting",
         "grass"
       ],
-      "stats": {
-        "total": 525,
-        "hp": 65,
-        "atk": 130,
-        "def": 60,
-        "spa": 95,
-        "spd": 110,
-        "spe": 65
-      }
+      "abilities": [
+        "Flash Fire",
+        "Guts"
+      ]
     },
     {
       "id": 142,
@@ -1170,6 +1642,15 @@
         "rock",
         "flying"
       ],
+      "stats": {
+        "total": 515,
+        "hp": 80,
+        "atk": 105,
+        "def": 65,
+        "spa": 60,
+        "spd": 75,
+        "spe": 130
+      },
       "moveTypes": [
         "flying",
         "rock",
@@ -1183,6 +1664,11 @@
         "psychic",
         "electric"
       ],
+      "abilities": [
+        "Rock Head",
+        "Pressure",
+        "Unnerve"
+      ],
       "forms": [
         {
           "name": "Mega Aerodactyl",
@@ -1190,6 +1676,15 @@
             "rock",
             "flying"
           ],
+          "stats": {
+            "total": 615,
+            "hp": 80,
+            "atk": 135,
+            "def": 85,
+            "spa": 70,
+            "spd": 95,
+            "spe": 150
+          },
           "moveTypes": [
             "flying",
             "rock",
@@ -1202,18 +1697,12 @@
             "steel",
             "psychic",
             "electric"
+          ],
+          "abilities": [
+            "Tough Claws"
           ]
         }
-      ],
-      "stats": {
-        "total": 515,
-        "hp": 80,
-        "atk": 105,
-        "def": 65,
-        "spa": 60,
-        "spd": 75,
-        "spe": 130
-      }
+      ]
     },
     {
       "id": 143,
@@ -1222,6 +1711,15 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "total": 540,
+        "hp": 160,
+        "atk": 110,
+        "def": 65,
+        "spa": 65,
+        "spd": 110,
+        "spe": 30
+      },
       "moveTypes": [
         "poison",
         "dark",
@@ -1239,15 +1737,11 @@
         "electric",
         "psychic"
       ],
-      "stats": {
-        "total": 540,
-        "hp": 160,
-        "atk": 110,
-        "def": 65,
-        "spa": 65,
-        "spd": 110,
-        "spe": 30
-      }
+      "abilities": [
+        "Immunity",
+        "Thick Fat",
+        "Gluttony"
+      ]
     },
     {
       "id": 149,
@@ -1257,6 +1751,15 @@
         "dragon",
         "flying"
       ],
+      "stats": {
+        "total": 600,
+        "hp": 91,
+        "atk": 134,
+        "def": 95,
+        "spa": 100,
+        "spd": 100,
+        "spe": 80
+      },
       "moveTypes": [
         "flying",
         "water",
@@ -1271,6 +1774,10 @@
         "rock",
         "electric"
       ],
+      "abilities": [
+        "Inner Focus",
+        "Multiscale"
+      ],
       "forms": [
         {
           "name": "Mega Dragonite",
@@ -1278,6 +1785,15 @@
             "dragon",
             "flying"
           ],
+          "stats": {
+            "total": 700,
+            "hp": 91,
+            "atk": 124,
+            "def": 115,
+            "spa": 145,
+            "spd": 125,
+            "spe": 100
+          },
           "moveTypes": [
             "flying",
             "water",
@@ -1291,18 +1807,12 @@
             "steel",
             "rock",
             "electric"
+          ],
+          "abilities": [
+            "Multiscale"
           ]
         }
-      ],
-      "stats": {
-        "total": 600,
-        "hp": 91,
-        "atk": 134,
-        "def": 95,
-        "spa": 100,
-        "spd": 100,
-        "spe": 80
-      }
+      ]
     },
     {
       "id": 154,
@@ -1311,6 +1821,15 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 80,
+        "atk": 82,
+        "def": 100,
+        "spa": 83,
+        "spd": 100,
+        "spe": 80
+      },
       "moveTypes": [
         "rock",
         "fighting",
@@ -1324,6 +1843,10 @@
         "bug",
         "psychic"
       ],
+      "abilities": [
+        "Overgrow",
+        "Leaf Guard"
+      ],
       "forms": [
         {
           "name": "Mega Meganium",
@@ -1331,6 +1854,15 @@
             "grass",
             "fairy"
           ],
+          "stats": {
+            "total": 625,
+            "hp": 80,
+            "atk": 92,
+            "def": 115,
+            "spa": 143,
+            "spd": 115,
+            "spe": 80
+          },
           "moveTypes": [
             "rock",
             "fighting",
@@ -1343,18 +1875,12 @@
             "dark",
             "bug",
             "psychic"
+          ],
+          "abilities": [
+            "Mega Sol"
           ]
         }
-      ],
-      "stats": {
-        "total": 525,
-        "hp": 80,
-        "atk": 82,
-        "def": 100,
-        "spa": 83,
-        "spd": 100,
-        "spe": 80
-      }
+      ]
     },
     {
       "id": 157,
@@ -1363,6 +1889,15 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "total": 534,
+        "hp": 78,
+        "atk": 84,
+        "def": 78,
+        "spa": 109,
+        "spd": 85,
+        "spe": 100
+      },
       "moveTypes": [
         "flying",
         "fire",
@@ -1378,6 +1913,12 @@
         "grass",
         "electric"
       ],
+      "abilities": [
+        "Blaze",
+        "Flash Fire",
+        "Blaze",
+        "Frisk"
+      ],
       "forms": [
         {
           "name": "Typhlosion",
@@ -1385,6 +1926,15 @@
             "fire",
             "ghost"
           ],
+          "stats": {
+            "total": 534,
+            "hp": 73,
+            "atk": 84,
+            "def": 78,
+            "spa": 119,
+            "spd": 85,
+            "spe": 95
+          },
           "moveTypes": [
             "flying",
             "fire",
@@ -1399,18 +1949,15 @@
             "ghost",
             "grass",
             "electric"
+          ],
+          "abilities": [
+            "Blaze",
+            "Flash Fire",
+            "Blaze",
+            "Frisk"
           ]
         }
-      ],
-      "stats": {
-        "total": 534,
-        "hp": 78,
-        "atk": 84,
-        "def": 78,
-        "spa": 109,
-        "spd": 85,
-        "spe": 100
-      }
+      ]
     },
     {
       "id": 160,
@@ -1419,6 +1966,15 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 85,
+        "atk": 105,
+        "def": 100,
+        "spa": 79,
+        "spd": 83,
+        "spe": 78
+      },
       "moveTypes": [
         "flying",
         "rock",
@@ -1434,6 +1990,10 @@
         "ghost",
         "grass"
       ],
+      "abilities": [
+        "Torrent",
+        "Sheer Force"
+      ],
       "forms": [
         {
           "name": "Mega Feraligatr",
@@ -1441,6 +2001,15 @@
             "water",
             "dragon"
           ],
+          "stats": {
+            "total": 630,
+            "hp": 85,
+            "atk": 160,
+            "def": 125,
+            "spa": 89,
+            "spd": 93,
+            "spe": 78
+          },
           "moveTypes": [
             "flying",
             "rock",
@@ -1455,18 +2024,12 @@
             "psychic",
             "ghost",
             "grass"
+          ],
+          "abilities": [
+            "Dragonize"
           ]
         }
-      ],
-      "stats": {
-        "total": 530,
-        "hp": 85,
-        "atk": 105,
-        "def": 100,
-        "spa": 79,
-        "spd": 83,
-        "spe": 78
-      }
+      ]
     },
     {
       "id": 168,
@@ -1476,6 +2039,15 @@
         "bug",
         "poison"
       ],
+      "stats": {
+        "total": 400,
+        "hp": 70,
+        "atk": 90,
+        "def": 70,
+        "spa": 60,
+        "spd": 70,
+        "spe": 40
+      },
       "moveTypes": [
         "poison",
         "dark",
@@ -1489,15 +2061,11 @@
         "psychic",
         "steel"
       ],
-      "stats": {
-        "total": 400,
-        "hp": 70,
-        "atk": 90,
-        "def": 70,
-        "spa": 60,
-        "spd": 70,
-        "spe": 40
-      }
+      "abilities": [
+        "Swarm",
+        "Insomnia",
+        "Sniper"
+      ]
     },
     {
       "id": 181,
@@ -1506,6 +2074,15 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "total": 510,
+        "hp": 90,
+        "atk": 75,
+        "def": 85,
+        "spa": 115,
+        "spd": 90,
+        "spe": 55
+      },
       "moveTypes": [
         "normal",
         "dragon",
@@ -1520,6 +2097,10 @@
         "rock",
         "grass"
       ],
+      "abilities": [
+        "Static",
+        "Plus"
+      ],
       "forms": [
         {
           "name": "Mega Ampharos",
@@ -1527,6 +2108,15 @@
             "electric",
             "dragon"
           ],
+          "stats": {
+            "total": 610,
+            "hp": 90,
+            "atk": 95,
+            "def": 105,
+            "spa": 165,
+            "spd": 110,
+            "spe": 45
+          },
           "moveTypes": [
             "normal",
             "dragon",
@@ -1540,18 +2130,12 @@
             "steel",
             "rock",
             "grass"
+          ],
+          "abilities": [
+            "Mold Breaker"
           ]
         }
-      ],
-      "stats": {
-        "total": 510,
-        "hp": 90,
-        "atk": 75,
-        "def": 85,
-        "spa": 115,
-        "spd": 90,
-        "spe": 55
-      }
+      ]
     },
     {
       "id": 184,
@@ -1561,6 +2145,15 @@
         "water",
         "fairy"
       ],
+      "stats": {
+        "total": 420,
+        "hp": 100,
+        "atk": 50,
+        "def": 80,
+        "spa": 60,
+        "spd": 80,
+        "spe": 50
+      },
       "moveTypes": [
         "fairy",
         "water",
@@ -1574,15 +2167,11 @@
         "grass",
         "steel"
       ],
-      "stats": {
-        "total": 420,
-        "hp": 100,
-        "atk": 50,
-        "def": 80,
-        "spa": 60,
-        "spd": 80,
-        "spe": 50
-      }
+      "abilities": [
+        "Thick Fat",
+        "Huge Power",
+        "Sap Sipper"
+      ]
     },
     {
       "id": 186,
@@ -1591,6 +2180,15 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "total": 500,
+        "hp": 90,
+        "atk": 75,
+        "def": 75,
+        "spa": 90,
+        "spd": 100,
+        "spe": 70
+      },
       "moveTypes": [
         "ice",
         "normal",
@@ -1601,15 +2199,11 @@
         "dark",
         "psychic"
       ],
-      "stats": {
-        "total": 500,
-        "hp": 90,
-        "atk": 75,
-        "def": 75,
-        "spa": 90,
-        "spd": 100,
-        "spe": 70
-      }
+      "abilities": [
+        "Water Absorb",
+        "Damp",
+        "Drizzle"
+      ]
     },
     {
       "id": 196,
@@ -1618,6 +2212,15 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 65,
+        "atk": 65,
+        "def": 60,
+        "spa": 130,
+        "spd": 95,
+        "spe": 110
+      },
       "moveTypes": [
         "fairy",
         "dark",
@@ -1628,15 +2231,10 @@
         "rock",
         "ghost"
       ],
-      "stats": {
-        "total": 525,
-        "hp": 65,
-        "atk": 65,
-        "def": 60,
-        "spa": 130,
-        "spd": 95,
-        "spe": 110
-      }
+      "abilities": [
+        "Synchronize",
+        "Magic Bounce"
+      ]
     },
     {
       "id": 197,
@@ -1644,15 +2242,6 @@
       "nameTW": "月亮伊布",
       "types": [
         "dark"
-      ],
-      "moveTypes": [
-        "fairy",
-        "dark",
-        "normal",
-        "ground",
-        "psychic",
-        "ghost",
-        "grass"
       ],
       "stats": {
         "total": 525,
@@ -1662,7 +2251,20 @@
         "spa": 60,
         "spd": 130,
         "spe": 65
-      }
+      },
+      "moveTypes": [
+        "fairy",
+        "dark",
+        "normal",
+        "ground",
+        "psychic",
+        "ghost",
+        "grass"
+      ],
+      "abilities": [
+        "Synchronize",
+        "Inner Focus"
+      ]
     },
     {
       "id": 199,
@@ -1672,6 +2274,15 @@
         "water",
         "psychic"
       ],
+      "stats": {
+        "total": 490,
+        "hp": 95,
+        "atk": 75,
+        "def": 80,
+        "spa": 100,
+        "spd": 110,
+        "spe": 30
+      },
       "moveTypes": [
         "ice",
         "poison",
@@ -1688,6 +2299,14 @@
         "ghost",
         "electric"
       ],
+      "abilities": [
+        "Oblivious",
+        "Own Tempo",
+        "Regenerator",
+        "Curious Medicine",
+        "Own Tempo",
+        "Regenerator"
+      ],
       "forms": [
         {
           "name": "Slowking",
@@ -1695,6 +2314,15 @@
             "poison",
             "psychic"
           ],
+          "stats": {
+            "total": 490,
+            "hp": 95,
+            "atk": 65,
+            "def": 80,
+            "spa": 110,
+            "spd": 110,
+            "spe": 30
+          },
           "moveTypes": [
             "ice",
             "poison",
@@ -1710,18 +2338,17 @@
             "rock",
             "ghost",
             "electric"
+          ],
+          "abilities": [
+            "Oblivious",
+            "Own Tempo",
+            "Regenerator",
+            "Curious Medicine",
+            "Own Tempo",
+            "Regenerator"
           ]
         }
-      ],
-      "stats": {
-        "total": 490,
-        "hp": 95,
-        "atk": 75,
-        "def": 80,
-        "spa": 100,
-        "spd": 110,
-        "spe": 30
-      }
+      ]
     },
     {
       "id": 205,
@@ -1731,6 +2358,15 @@
         "bug",
         "steel"
       ],
+      "stats": {
+        "total": 465,
+        "hp": 75,
+        "atk": 90,
+        "def": 140,
+        "spa": 60,
+        "spd": 60,
+        "spe": 40
+      },
       "moveTypes": [
         "fighting",
         "normal",
@@ -1744,15 +2380,10 @@
         "rock",
         "electric"
       ],
-      "stats": {
-        "total": 465,
-        "hp": 75,
-        "atk": 90,
-        "def": 140,
-        "spa": 60,
-        "spd": 60,
-        "spe": 40
-      }
+      "abilities": [
+        "Sturdy",
+        "Overcoat"
+      ]
     },
     {
       "id": 208,
@@ -1762,6 +2393,15 @@
         "steel",
         "ground"
       ],
+      "stats": {
+        "total": 510,
+        "hp": 75,
+        "atk": 85,
+        "def": 200,
+        "spa": 55,
+        "spd": 65,
+        "spe": 30
+      },
       "moveTypes": [
         "rock",
         "normal",
@@ -1775,6 +2415,11 @@
         "psychic",
         "electric"
       ],
+      "abilities": [
+        "Rock Head",
+        "Sturdy",
+        "Sheer Force"
+      ],
       "forms": [
         {
           "name": "Mega Steelix",
@@ -1782,6 +2427,15 @@
             "steel",
             "ground"
           ],
+          "stats": {
+            "total": 610,
+            "hp": 75,
+            "atk": 125,
+            "def": 230,
+            "spa": 55,
+            "spd": 95,
+            "spe": 30
+          },
           "moveTypes": [
             "rock",
             "normal",
@@ -1794,18 +2448,48 @@
             "ice",
             "psychic",
             "electric"
+          ],
+          "abilities": [
+            "Sand Force"
           ]
         }
+      ]
+    },
+    {
+      "id": 211,
+      "name": "Qwilfish",
+      "nameTW": "千針魚",
+      "types": [
+        "water",
+        "poison"
       ],
       "stats": {
-        "total": 510,
-        "hp": 75,
-        "atk": 85,
-        "def": 200,
+        "total": 440,
+        "hp": 65,
+        "atk": 95,
+        "def": 85,
         "spa": 55,
-        "spd": 65,
-        "spe": 30
-      }
+        "spd": 55,
+        "spe": 85
+      },
+      "moveTypes": [
+        "poison",
+        "water",
+        "dark",
+        "ice",
+        "normal",
+        "bug",
+        "steel",
+        "ghost",
+        "ground",
+        "fighting",
+        "dragon"
+      ],
+      "abilities": [
+        "Poison Point",
+        "Swift Swim",
+        "Intimidate"
+      ]
     },
     {
       "id": 212,
@@ -1815,6 +2499,15 @@
         "bug",
         "steel"
       ],
+      "stats": {
+        "total": 500,
+        "hp": 70,
+        "atk": 130,
+        "def": 100,
+        "spa": 55,
+        "spd": 80,
+        "spe": 65
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -1825,6 +2518,11 @@
         "psychic",
         "grass"
       ],
+      "abilities": [
+        "Swarm",
+        "Technician",
+        "Light Metal"
+      ],
       "forms": [
         {
           "name": "Mega Scizor",
@@ -1832,6 +2530,15 @@
             "bug",
             "steel"
           ],
+          "stats": {
+            "total": 600,
+            "hp": 70,
+            "atk": 150,
+            "def": 140,
+            "spa": 65,
+            "spd": 100,
+            "spe": 75
+          },
           "moveTypes": [
             "flying",
             "dark",
@@ -1841,18 +2548,12 @@
             "normal",
             "psychic",
             "grass"
+          ],
+          "abilities": [
+            "Technician"
           ]
         }
-      ],
-      "stats": {
-        "total": 500,
-        "hp": 70,
-        "atk": 130,
-        "def": 100,
-        "spa": 55,
-        "spd": 80,
-        "spe": 65
-      }
+      ]
     },
     {
       "id": 214,
@@ -1862,6 +2563,15 @@
         "bug",
         "fighting"
       ],
+      "stats": {
+        "total": 500,
+        "hp": 80,
+        "atk": 125,
+        "def": 75,
+        "spa": 40,
+        "spd": 95,
+        "spe": 85
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -1874,6 +2584,11 @@
         "ghost",
         "steel"
       ],
+      "abilities": [
+        "Swarm",
+        "Guts",
+        "Moxie"
+      ],
       "forms": [
         {
           "name": "Mega Heracross",
@@ -1881,6 +2596,15 @@
             "bug",
             "fighting"
           ],
+          "stats": {
+            "total": 600,
+            "hp": 80,
+            "atk": 185,
+            "def": 115,
+            "spa": 40,
+            "spd": 105,
+            "spe": 75
+          },
           "moveTypes": [
             "flying",
             "dark",
@@ -1892,18 +2616,12 @@
             "rock",
             "ghost",
             "steel"
+          ],
+          "abilities": [
+            "Skill Link"
           ]
         }
-      ],
-      "stats": {
-        "total": 500,
-        "hp": 80,
-        "atk": 125,
-        "def": 75,
-        "spa": 40,
-        "spd": 95,
-        "spe": 85
-      }
+      ]
     },
     {
       "id": 227,
@@ -1913,6 +2631,15 @@
         "steel",
         "flying"
       ],
+      "stats": {
+        "total": 465,
+        "hp": 65,
+        "atk": 80,
+        "def": 140,
+        "spa": 40,
+        "spd": 70,
+        "spe": 70
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -1924,6 +2651,11 @@
         "rock",
         "bug"
       ],
+      "abilities": [
+        "Keen Eye",
+        "Sturdy",
+        "Weak Armor"
+      ],
       "forms": [
         {
           "name": "Mega Skarmory",
@@ -1931,6 +2663,15 @@
             "steel",
             "flying"
           ],
+          "stats": {
+            "total": 565,
+            "hp": 65,
+            "atk": 140,
+            "def": 110,
+            "spa": 40,
+            "spd": 100,
+            "spe": 110
+          },
           "moveTypes": [
             "flying",
             "dark",
@@ -1941,18 +2682,12 @@
             "ice",
             "rock",
             "bug"
+          ],
+          "abilities": [
+            "Stalwart"
           ]
         }
-      ],
-      "stats": {
-        "total": 465,
-        "hp": 65,
-        "atk": 80,
-        "def": 140,
-        "spa": 40,
-        "spd": 70,
-        "spe": 70
-      }
+      ]
     },
     {
       "id": 229,
@@ -1962,6 +2697,15 @@
         "dark",
         "fire"
       ],
+      "stats": {
+        "total": 500,
+        "hp": 75,
+        "atk": 90,
+        "def": 50,
+        "spa": 110,
+        "spd": 80,
+        "spe": 95
+      },
       "moveTypes": [
         "dark",
         "normal",
@@ -1975,6 +2719,11 @@
         "grass",
         "electric"
       ],
+      "abilities": [
+        "Early Bird",
+        "Flash Fire",
+        "Unnerve"
+      ],
       "forms": [
         {
           "name": "Mega Houndoom",
@@ -1982,6 +2731,15 @@
             "dark",
             "fire"
           ],
+          "stats": {
+            "total": 600,
+            "hp": 75,
+            "atk": 90,
+            "def": 90,
+            "spa": 140,
+            "spd": 90,
+            "spe": 115
+          },
           "moveTypes": [
             "dark",
             "normal",
@@ -1994,18 +2752,12 @@
             "poison",
             "grass",
             "electric"
+          ],
+          "abilities": [
+            "Solar Power"
           ]
         }
-      ],
-      "stats": {
-        "total": 500,
-        "hp": 75,
-        "atk": 90,
-        "def": 50,
-        "spa": 110,
-        "spd": 80,
-        "spe": 95
-      }
+      ]
     },
     {
       "id": 248,
@@ -2015,6 +2767,15 @@
         "rock",
         "dark"
       ],
+      "stats": {
+        "total": 600,
+        "hp": 100,
+        "atk": 134,
+        "def": 110,
+        "spa": 95,
+        "spd": 100,
+        "spe": 61
+      },
       "moveTypes": [
         "flying",
         "rock",
@@ -2030,6 +2791,10 @@
         "ghost",
         "electric"
       ],
+      "abilities": [
+        "Sand Stream",
+        "Unnerve"
+      ],
       "forms": [
         {
           "name": "Mega Tyranitar",
@@ -2037,6 +2802,15 @@
             "rock",
             "dark"
           ],
+          "stats": {
+            "total": 700,
+            "hp": 100,
+            "atk": 164,
+            "def": 150,
+            "spa": 95,
+            "spd": 120,
+            "spe": 71
+          },
           "moveTypes": [
             "flying",
             "rock",
@@ -2051,18 +2825,222 @@
             "water",
             "ghost",
             "electric"
+          ],
+          "abilities": [
+            "Sand Stream"
           ]
         }
+      ]
+    },
+    {
+      "id": 254,
+      "name": "Sceptile",
+      "nameTW": "蜥蜴王",
+      "types": [
+        "grass"
       ],
       "stats": {
-        "total": 600,
+        "total": 530,
+        "hp": 70,
+        "atk": 85,
+        "def": 65,
+        "spa": 105,
+        "spd": 85,
+        "spe": 120
+      },
+      "moveTypes": [
+        "flying",
+        "dark",
+        "normal",
+        "dragon",
+        "fighting",
+        "ground",
+        "grass",
+        "poison",
+        "steel",
+        "rock",
+        "electric",
+        "bug"
+      ],
+      "abilities": [
+        "Overgrow",
+        "Unburden"
+      ],
+      "forms": [
+        {
+          "name": "Mega Sceptile",
+          "types": [
+            "grass",
+            "dragon"
+          ],
+          "stats": {
+            "total": 630,
+            "hp": 70,
+            "atk": 110,
+            "def": 75,
+            "spa": 145,
+            "spd": 85,
+            "spe": 145
+          },
+          "moveTypes": [
+            "flying",
+            "dark",
+            "normal",
+            "dragon",
+            "fighting",
+            "ground",
+            "grass",
+            "poison",
+            "steel",
+            "rock",
+            "electric",
+            "bug"
+          ],
+          "abilities": [
+            "Lightning Rod"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 257,
+      "name": "Blaziken",
+      "nameTW": "火焰雞",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "stats": {
+        "total": 530,
+        "hp": 80,
+        "atk": 120,
+        "def": 70,
+        "spa": 110,
+        "spd": 70,
+        "spe": 80
+      },
+      "moveTypes": [
+        "flying",
+        "dark",
+        "fighting",
+        "fire",
+        "normal",
+        "ground",
+        "poison",
+        "rock",
+        "ghost",
+        "grass",
+        "electric",
+        "bug"
+      ],
+      "abilities": [
+        "Blaze",
+        "Speed Boost"
+      ],
+      "forms": [
+        {
+          "name": "Mega Blaziken",
+          "types": [
+            "fire",
+            "fighting"
+          ],
+          "stats": {
+            "total": 630,
+            "hp": 80,
+            "atk": 160,
+            "def": 80,
+            "spa": 130,
+            "spd": 80,
+            "spe": 100
+          },
+          "moveTypes": [
+            "flying",
+            "dark",
+            "fighting",
+            "fire",
+            "normal",
+            "ground",
+            "poison",
+            "rock",
+            "ghost",
+            "grass",
+            "electric",
+            "bug"
+          ],
+          "abilities": [
+            "Speed Boost"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 260,
+      "name": "Swampert",
+      "nameTW": "巨沼怪",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "stats": {
+        "total": 535,
         "hp": 100,
-        "atk": 134,
-        "def": 110,
-        "spa": 95,
-        "spd": 100,
-        "spe": 61
-      }
+        "atk": 110,
+        "def": 90,
+        "spa": 85,
+        "spd": 90,
+        "spe": 60
+      },
+      "moveTypes": [
+        "rock",
+        "ice",
+        "dark",
+        "fighting",
+        "normal",
+        "ground",
+        "water",
+        "steel",
+        "psychic",
+        "dragon",
+        "poison"
+      ],
+      "abilities": [
+        "Torrent",
+        "Damp"
+      ],
+      "forms": [
+        {
+          "name": "Mega Swampert",
+          "types": [
+            "water",
+            "ground"
+          ],
+          "stats": {
+            "total": 635,
+            "hp": 100,
+            "atk": 150,
+            "def": 110,
+            "spa": 95,
+            "spd": 110,
+            "spe": 70
+          },
+          "moveTypes": [
+            "rock",
+            "ice",
+            "dark",
+            "fighting",
+            "normal",
+            "ground",
+            "water",
+            "steel",
+            "psychic",
+            "dragon",
+            "poison"
+          ],
+          "abilities": [
+            "Swift Swim"
+          ]
+        }
+      ]
     },
     {
       "id": 279,
@@ -2072,6 +3050,15 @@
         "water",
         "flying"
       ],
+      "stats": {
+        "total": 440,
+        "hp": 60,
+        "atk": 50,
+        "def": 100,
+        "spa": 95,
+        "spd": 70,
+        "spe": 65
+      },
       "moveTypes": [
         "flying",
         "ice",
@@ -2083,15 +3070,11 @@
         "steel",
         "bug"
       ],
-      "stats": {
-        "total": 440,
-        "hp": 60,
-        "atk": 50,
-        "def": 100,
-        "spa": 95,
-        "spd": 70,
-        "spe": 65
-      }
+      "abilities": [
+        "Keen Eye",
+        "Drizzle",
+        "Rain Dish"
+      ]
     },
     {
       "id": 282,
@@ -2101,6 +3084,15 @@
         "psychic",
         "fairy"
       ],
+      "stats": {
+        "total": 518,
+        "hp": 68,
+        "atk": 65,
+        "def": 65,
+        "spa": 125,
+        "spd": 115,
+        "spe": 80
+      },
       "moveTypes": [
         "fairy",
         "fighting",
@@ -2113,6 +3105,11 @@
         "ice",
         "ghost"
       ],
+      "abilities": [
+        "Synchronize",
+        "Trace",
+        "Telepathy"
+      ],
       "forms": [
         {
           "name": "Mega Gardevoir",
@@ -2120,6 +3117,15 @@
             "psychic",
             "fairy"
           ],
+          "stats": {
+            "total": 618,
+            "hp": 68,
+            "atk": 85,
+            "def": 65,
+            "spa": 165,
+            "spd": 135,
+            "spe": 100
+          },
           "moveTypes": [
             "fairy",
             "fighting",
@@ -2131,18 +3137,12 @@
             "dark",
             "ice",
             "ghost"
+          ],
+          "abilities": [
+            "Pixilate"
           ]
         }
-      ],
-      "stats": {
-        "total": 518,
-        "hp": 68,
-        "atk": 65,
-        "def": 65,
-        "spa": 125,
-        "spd": 115,
-        "spe": 80
-      }
+      ]
     },
     {
       "id": 302,
@@ -2152,6 +3152,15 @@
         "dark",
         "ghost"
       ],
+      "stats": {
+        "total": 380,
+        "hp": 50,
+        "atk": 75,
+        "def": 75,
+        "spa": 65,
+        "spd": 65,
+        "spe": 50
+      },
       "moveTypes": [
         "flying",
         "normal",
@@ -2170,6 +3179,11 @@
         "bug",
         "electric"
       ],
+      "abilities": [
+        "Keen Eye",
+        "Stall",
+        "Prankster"
+      ],
       "forms": [
         {
           "name": "Mega Sableye",
@@ -2177,6 +3191,15 @@
             "dark",
             "ghost"
           ],
+          "stats": {
+            "total": 480,
+            "hp": 50,
+            "atk": 85,
+            "def": 125,
+            "spa": 85,
+            "spd": 115,
+            "spe": 20
+          },
           "moveTypes": [
             "flying",
             "normal",
@@ -2194,18 +3217,86 @@
             "psychic",
             "bug",
             "electric"
+          ],
+          "abilities": [
+            "Magic Bounce"
           ]
         }
+      ]
+    },
+    {
+      "id": 303,
+      "name": "Mawile",
+      "nameTW": "大嘴娃",
+      "types": [
+        "steel",
+        "fairy"
       ],
       "stats": {
         "total": 380,
         "hp": 50,
-        "atk": 75,
-        "def": 75,
-        "spa": 65,
-        "spd": 65,
+        "atk": 85,
+        "def": 85,
+        "spa": 55,
+        "spd": 55,
         "spe": 50
-      }
+      },
+      "moveTypes": [
+        "rock",
+        "dark",
+        "normal",
+        "fighting",
+        "fairy",
+        "fire",
+        "steel",
+        "grass",
+        "ice",
+        "poison",
+        "psychic",
+        "ghost",
+        "electric"
+      ],
+      "abilities": [
+        "Hyper Cutter",
+        "Intimidate",
+        "Sheer Force"
+      ],
+      "forms": [
+        {
+          "name": "Mega Mawile",
+          "types": [
+            "steel",
+            "fairy"
+          ],
+          "stats": {
+            "total": 480,
+            "hp": 50,
+            "atk": 105,
+            "def": 125,
+            "spa": 55,
+            "spd": 95,
+            "spe": 50
+          },
+          "moveTypes": [
+            "rock",
+            "dark",
+            "normal",
+            "fighting",
+            "fairy",
+            "fire",
+            "steel",
+            "grass",
+            "ice",
+            "poison",
+            "psychic",
+            "ghost",
+            "electric"
+          ],
+          "abilities": [
+            "Huge Power"
+          ]
+        }
+      ]
     },
     {
       "id": 306,
@@ -2215,6 +3306,15 @@
         "steel",
         "rock"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 70,
+        "atk": 110,
+        "def": 180,
+        "spa": 60,
+        "spd": 60,
+        "spe": 50
+      },
       "moveTypes": [
         "rock",
         "ice",
@@ -2230,12 +3330,26 @@
         "grass",
         "electric"
       ],
+      "abilities": [
+        "Sturdy",
+        "Rock Head",
+        "Heavy Metal"
+      ],
       "forms": [
         {
           "name": "Mega Aggron",
           "types": [
             "steel"
           ],
+          "stats": {
+            "total": 630,
+            "hp": 70,
+            "atk": 140,
+            "def": 230,
+            "spa": 60,
+            "spd": 80,
+            "spe": 50
+          },
           "moveTypes": [
             "rock",
             "ice",
@@ -2250,18 +3364,12 @@
             "ghost",
             "grass",
             "electric"
+          ],
+          "abilities": [
+            "Filter"
           ]
         }
-      ],
-      "stats": {
-        "total": 530,
-        "hp": 70,
-        "atk": 110,
-        "def": 180,
-        "spa": 60,
-        "spd": 60,
-        "spe": 50
-      }
+      ]
     },
     {
       "id": 308,
@@ -2271,6 +3379,15 @@
         "fighting",
         "psychic"
       ],
+      "stats": {
+        "total": 410,
+        "hp": 60,
+        "atk": 60,
+        "def": 75,
+        "spa": 60,
+        "spd": 75,
+        "spe": 80
+      },
       "moveTypes": [
         "flying",
         "fighting",
@@ -2286,6 +3403,10 @@
         "rock",
         "electric"
       ],
+      "abilities": [
+        "Pure Power",
+        "Telepathy"
+      ],
       "forms": [
         {
           "name": "Mega Medicham",
@@ -2293,6 +3414,15 @@
             "fighting",
             "psychic"
           ],
+          "stats": {
+            "total": 510,
+            "hp": 60,
+            "atk": 100,
+            "def": 85,
+            "spa": 80,
+            "spd": 85,
+            "spe": 100
+          },
           "moveTypes": [
             "flying",
             "fighting",
@@ -2307,18 +3437,12 @@
             "poison",
             "rock",
             "electric"
+          ],
+          "abilities": [
+            "Pure Power"
           ]
         }
-      ],
-      "stats": {
-        "total": 410,
-        "hp": 60,
-        "atk": 60,
-        "def": 75,
-        "spa": 60,
-        "spd": 75,
-        "spe": 80
-      }
+      ]
     },
     {
       "id": 310,
@@ -2327,6 +3451,15 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "total": 475,
+        "hp": 70,
+        "atk": 75,
+        "def": 60,
+        "spa": 105,
+        "spd": 60,
+        "spe": 105
+      },
       "moveTypes": [
         "dark",
         "normal",
@@ -2338,12 +3471,26 @@
         "psychic",
         "grass"
       ],
+      "abilities": [
+        "Static",
+        "Lightning Rod",
+        "Minus"
+      ],
       "forms": [
         {
           "name": "Mega Manectric",
           "types": [
             "electric"
           ],
+          "stats": {
+            "total": 575,
+            "hp": 70,
+            "atk": 75,
+            "def": 80,
+            "spa": 135,
+            "spd": 80,
+            "spe": 135
+          },
           "moveTypes": [
             "dark",
             "normal",
@@ -2354,18 +3501,12 @@
             "bug",
             "psychic",
             "grass"
+          ],
+          "abilities": [
+            "Intimidate"
           ]
         }
-      ],
-      "stats": {
-        "total": 475,
-        "hp": 70,
-        "atk": 75,
-        "def": 60,
-        "spa": 105,
-        "spd": 60,
-        "spe": 105
-      }
+      ]
     },
     {
       "id": 319,
@@ -2375,6 +3516,15 @@
         "water",
         "dark"
       ],
+      "stats": {
+        "total": 460,
+        "hp": 70,
+        "atk": 120,
+        "def": 40,
+        "spa": 95,
+        "spd": 40,
+        "spe": 95
+      },
       "moveTypes": [
         "rock",
         "water",
@@ -2388,6 +3538,10 @@
         "psychic",
         "dragon"
       ],
+      "abilities": [
+        "Rough Skin",
+        "Speed Boost"
+      ],
       "forms": [
         {
           "name": "Mega Sharpedo",
@@ -2395,6 +3549,15 @@
             "water",
             "dark"
           ],
+          "stats": {
+            "total": 560,
+            "hp": 70,
+            "atk": 140,
+            "def": 70,
+            "spa": 110,
+            "spd": 65,
+            "spe": 105
+          },
           "moveTypes": [
             "rock",
             "water",
@@ -2407,18 +3570,12 @@
             "poison",
             "psychic",
             "dragon"
+          ],
+          "abilities": [
+            "Strong Jaw"
           ]
         }
-      ],
-      "stats": {
-        "total": 460,
-        "hp": 70,
-        "atk": 120,
-        "def": 40,
-        "spa": 95,
-        "spd": 40,
-        "spe": 95
-      }
+      ]
     },
     {
       "id": 323,
@@ -2428,6 +3585,15 @@
         "fire",
         "ground"
       ],
+      "stats": {
+        "total": 460,
+        "hp": 70,
+        "atk": 100,
+        "def": 70,
+        "spa": 105,
+        "spd": 75,
+        "spe": 40
+      },
       "moveTypes": [
         "rock",
         "fighting",
@@ -2439,6 +3605,11 @@
         "grass",
         "psychic"
       ],
+      "abilities": [
+        "Magma Armor",
+        "Solid Rock",
+        "Anger Point"
+      ],
       "forms": [
         {
           "name": "Mega Camerupt",
@@ -2446,6 +3617,15 @@
             "fire",
             "ground"
           ],
+          "stats": {
+            "total": 560,
+            "hp": 70,
+            "atk": 120,
+            "def": 100,
+            "spa": 145,
+            "spd": 105,
+            "spe": 20
+          },
           "moveTypes": [
             "rock",
             "fighting",
@@ -2456,18 +3636,12 @@
             "dark",
             "grass",
             "psychic"
+          ],
+          "abilities": [
+            "Sheer Force"
           ]
         }
-      ],
-      "stats": {
-        "total": 460,
-        "hp": 70,
-        "atk": 100,
-        "def": 70,
-        "spa": 105,
-        "spd": 75,
-        "spe": 40
-      }
+      ]
     },
     {
       "id": 324,
@@ -2476,6 +3650,15 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "total": 470,
+        "hp": 70,
+        "atk": 85,
+        "def": 140,
+        "spa": 85,
+        "spd": 70,
+        "spe": 20
+      },
       "moveTypes": [
         "rock",
         "fighting",
@@ -2487,15 +3670,11 @@
         "grass",
         "psychic"
       ],
-      "stats": {
-        "total": 470,
-        "hp": 70,
-        "atk": 85,
-        "def": 140,
-        "spa": 85,
-        "spd": 70,
-        "spe": 20
-      }
+      "abilities": [
+        "White Smoke",
+        "Drought",
+        "Shell Armor"
+      ]
     },
     {
       "id": 334,
@@ -2505,6 +3684,15 @@
         "dragon",
         "flying"
       ],
+      "stats": {
+        "total": 490,
+        "hp": 75,
+        "atk": 70,
+        "def": 90,
+        "spa": 70,
+        "spd": 105,
+        "spe": 80
+      },
       "moveTypes": [
         "flying",
         "fairy",
@@ -2517,6 +3705,10 @@
         "steel",
         "dark"
       ],
+      "abilities": [
+        "Natural Cure",
+        "Cloud Nine"
+      ],
       "forms": [
         {
           "name": "Mega Altaria",
@@ -2524,6 +3716,15 @@
             "dragon",
             "fairy"
           ],
+          "stats": {
+            "total": 590,
+            "hp": 75,
+            "atk": 110,
+            "def": 110,
+            "spa": 110,
+            "spd": 105,
+            "spe": 80
+          },
           "moveTypes": [
             "flying",
             "fairy",
@@ -2535,18 +3736,12 @@
             "grass",
             "steel",
             "dark"
+          ],
+          "abilities": [
+            "Pixilate"
           ]
         }
-      ],
-      "stats": {
-        "total": 490,
-        "hp": 75,
-        "atk": 70,
-        "def": 90,
-        "spa": 70,
-        "spd": 105,
-        "spe": 80
-      }
+      ]
     },
     {
       "id": 350,
@@ -2555,6 +3750,15 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "total": 540,
+        "hp": 95,
+        "atk": 60,
+        "def": 79,
+        "spa": 100,
+        "spd": 125,
+        "spe": 81
+      },
       "moveTypes": [
         "fairy",
         "water",
@@ -2567,15 +3771,11 @@
         "psychic",
         "bug"
       ],
-      "stats": {
-        "total": 540,
-        "hp": 95,
-        "atk": 60,
-        "def": 79,
-        "spa": 100,
-        "spd": 125,
-        "spe": 81
-      }
+      "abilities": [
+        "Marvel Scale",
+        "Competitive",
+        "Cute Charm"
+      ]
     },
     {
       "id": 351,
@@ -2583,18 +3783,6 @@
       "nameTW": "飄浮泡泡",
       "types": [
         "normal"
-      ],
-      "moveTypes": [
-        "ice",
-        "normal",
-        "water",
-        "grass",
-        "fire",
-        "psychic",
-        "ghost",
-        "flying",
-        "dark",
-        "electric"
       ],
       "stats": {
         "total": 420,
@@ -2604,7 +3792,22 @@
         "spa": 70,
         "spd": 70,
         "spe": 70
-      }
+      },
+      "moveTypes": [
+        "ice",
+        "normal",
+        "water",
+        "grass",
+        "fire",
+        "psychic",
+        "ghost",
+        "flying",
+        "dark",
+        "electric"
+      ],
+      "abilities": [
+        "Forecast"
+      ]
     },
     {
       "id": 354,
@@ -2612,40 +3815,6 @@
       "nameTW": "詛咒娃娃",
       "types": [
         "ghost"
-      ],
-      "moveTypes": [
-        "fire",
-        "electric",
-        "dark",
-        "fairy",
-        "normal",
-        "poison",
-        "ghost",
-        "ice",
-        "bug",
-        "psychic",
-        "grass"
-      ],
-      "forms": [
-        {
-          "name": "Mega Banette",
-          "types": [
-            "ghost"
-          ],
-          "moveTypes": [
-            "fire",
-            "electric",
-            "dark",
-            "fairy",
-            "normal",
-            "poison",
-            "ghost",
-            "ice",
-            "bug",
-            "psychic",
-            "grass"
-          ]
-        }
       ],
       "stats": {
         "total": 455,
@@ -2655,7 +3824,58 @@
         "spa": 83,
         "spd": 63,
         "spe": 65
-      }
+      },
+      "moveTypes": [
+        "fire",
+        "electric",
+        "dark",
+        "fairy",
+        "normal",
+        "poison",
+        "ghost",
+        "ice",
+        "bug",
+        "psychic",
+        "grass"
+      ],
+      "abilities": [
+        "Insomnia",
+        "Frisk",
+        "Cursed Body"
+      ],
+      "forms": [
+        {
+          "name": "Mega Banette",
+          "types": [
+            "ghost"
+          ],
+          "stats": {
+            "total": 555,
+            "hp": 64,
+            "atk": 165,
+            "def": 75,
+            "spa": 93,
+            "spd": 83,
+            "spe": 75
+          },
+          "moveTypes": [
+            "fire",
+            "electric",
+            "dark",
+            "fairy",
+            "normal",
+            "poison",
+            "ghost",
+            "ice",
+            "bug",
+            "psychic",
+            "grass"
+          ],
+          "abilities": [
+            "Prankster"
+          ]
+        }
+      ]
     },
     {
       "id": 358,
@@ -2664,6 +3884,15 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "total": 455,
+        "hp": 75,
+        "atk": 50,
+        "def": 80,
+        "spa": 95,
+        "spd": 90,
+        "spe": 65
+      },
       "moveTypes": [
         "normal",
         "electric",
@@ -2675,6 +3904,9 @@
         "dark",
         "ghost"
       ],
+      "abilities": [
+        "Levitate"
+      ],
       "forms": [
         {
           "name": "Mega Chimecho",
@@ -2682,6 +3914,15 @@
             "psychic",
             "steel"
           ],
+          "stats": {
+            "total": 555,
+            "hp": 75,
+            "atk": 50,
+            "def": 110,
+            "spa": 135,
+            "spd": 120,
+            "spe": 65
+          },
           "moveTypes": [
             "normal",
             "electric",
@@ -2692,18 +3933,12 @@
             "ice",
             "dark",
             "ghost"
+          ],
+          "abilities": [
+            "Levitate"
           ]
         }
-      ],
-      "stats": {
-        "total": 455,
-        "hp": 75,
-        "atk": 50,
-        "def": 80,
-        "spa": 95,
-        "spd": 90,
-        "spe": 65
-      }
+      ]
     },
     {
       "id": 359,
@@ -2712,6 +3947,15 @@
       "types": [
         "dark"
       ],
+      "stats": {
+        "total": 465,
+        "hp": 65,
+        "atk": 130,
+        "def": 60,
+        "spa": 75,
+        "spd": 60,
+        "spe": 75
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -2728,12 +3972,26 @@
         "electric",
         "grass"
       ],
+      "abilities": [
+        "Pressure",
+        "Super Luck",
+        "Justified"
+      ],
       "forms": [
         {
           "name": "Mega Absol",
           "types": [
             "dark"
           ],
+          "stats": {
+            "total": 565,
+            "hp": 65,
+            "atk": 150,
+            "def": 60,
+            "spa": 115,
+            "spd": 60,
+            "spe": 115
+          },
           "moveTypes": [
             "flying",
             "dark",
@@ -2749,18 +4007,12 @@
             "rock",
             "electric",
             "grass"
+          ],
+          "abilities": [
+            "Magic Bounce"
           ]
         }
-      ],
-      "stats": {
-        "total": 465,
-        "hp": 65,
-        "atk": 130,
-        "def": 60,
-        "spa": 75,
-        "spd": 60,
-        "spe": 75
-      }
+      ]
     },
     {
       "id": 362,
@@ -2768,34 +4020,6 @@
       "nameTW": "冰鬼護",
       "types": [
         "ice"
-      ],
-      "moveTypes": [
-        "ice",
-        "dark",
-        "normal",
-        "ground",
-        "water",
-        "steel",
-        "ghost",
-        "grass"
-      ],
-      "forms": [
-        {
-          "name": "Mega Glalie",
-          "types": [
-            "ice"
-          ],
-          "moveTypes": [
-            "ice",
-            "dark",
-            "normal",
-            "ground",
-            "water",
-            "steel",
-            "ghost",
-            "grass"
-          ]
-        }
       ],
       "stats": {
         "total": 480,
@@ -2805,7 +4029,125 @@
         "spa": 80,
         "spd": 80,
         "spe": 80
-      }
+      },
+      "moveTypes": [
+        "ice",
+        "dark",
+        "normal",
+        "ground",
+        "water",
+        "steel",
+        "ghost",
+        "grass"
+      ],
+      "abilities": [
+        "Inner Focus",
+        "Ice Body",
+        "Moody"
+      ],
+      "forms": [
+        {
+          "name": "Mega Glalie",
+          "types": [
+            "ice"
+          ],
+          "stats": {
+            "total": 580,
+            "hp": 80,
+            "atk": 120,
+            "def": 80,
+            "spa": 120,
+            "spd": 80,
+            "spe": 100
+          },
+          "moveTypes": [
+            "ice",
+            "dark",
+            "normal",
+            "ground",
+            "water",
+            "steel",
+            "ghost",
+            "grass"
+          ],
+          "abilities": [
+            "Refrigerate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 376,
+      "name": "Metagross",
+      "nameTW": "巨金怪",
+      "types": [
+        "steel",
+        "psychic"
+      ],
+      "stats": {
+        "total": 600,
+        "hp": 80,
+        "atk": 135,
+        "def": 130,
+        "spa": 95,
+        "spd": 90,
+        "spe": 70
+      },
+      "moveTypes": [
+        "flying",
+        "fighting",
+        "normal",
+        "dark",
+        "ground",
+        "steel",
+        "psychic",
+        "grass",
+        "ice",
+        "rock",
+        "ghost",
+        "poison",
+        "electric"
+      ],
+      "abilities": [
+        "Clear Body",
+        "Light Metal"
+      ],
+      "forms": [
+        {
+          "name": "Mega Metagross",
+          "types": [
+            "steel",
+            "psychic"
+          ],
+          "stats": {
+            "total": 700,
+            "hp": 80,
+            "atk": 145,
+            "def": 150,
+            "spa": 105,
+            "spd": 110,
+            "spe": 110
+          },
+          "moveTypes": [
+            "flying",
+            "fighting",
+            "normal",
+            "dark",
+            "ground",
+            "steel",
+            "psychic",
+            "grass",
+            "ice",
+            "rock",
+            "ghost",
+            "poison",
+            "electric"
+          ],
+          "abilities": [
+            "Tough Claws"
+          ]
+        }
+      ]
     },
     {
       "id": 389,
@@ -2815,6 +4157,15 @@
         "grass",
         "ground"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 95,
+        "atk": 109,
+        "def": 105,
+        "spa": 75,
+        "spd": 85,
+        "spe": 56
+      },
       "moveTypes": [
         "dark",
         "fighting",
@@ -2826,15 +4177,10 @@
         "rock",
         "psychic"
       ],
-      "stats": {
-        "total": 525,
-        "hp": 95,
-        "atk": 109,
-        "def": 105,
-        "spa": 75,
-        "spd": 85,
-        "spe": 56
-      }
+      "abilities": [
+        "Overgrow",
+        "Shell Armor"
+      ]
     },
     {
       "id": 392,
@@ -2844,6 +4190,15 @@
         "fire",
         "fighting"
       ],
+      "stats": {
+        "total": 534,
+        "hp": 76,
+        "atk": 104,
+        "def": 71,
+        "spa": 104,
+        "spd": 71,
+        "spe": 108
+      },
       "moveTypes": [
         "flying",
         "fighting",
@@ -2860,15 +4215,10 @@
         "bug",
         "psychic"
       ],
-      "stats": {
-        "total": 534,
-        "hp": 76,
-        "atk": 104,
-        "def": 71,
-        "spa": 104,
-        "spd": 71,
-        "spe": 108
-      }
+      "abilities": [
+        "Blaze",
+        "Iron Fist"
+      ]
     },
     {
       "id": 395,
@@ -2878,6 +4228,15 @@
         "water",
         "steel"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 84,
+        "atk": 86,
+        "def": 88,
+        "spa": 111,
+        "spd": 101,
+        "spe": 60
+      },
       "moveTypes": [
         "flying",
         "water",
@@ -2891,15 +4250,71 @@
         "rock",
         "ghost"
       ],
+      "abilities": [
+        "Torrent",
+        "Competitive"
+      ]
+    },
+    {
+      "id": 398,
+      "name": "Staraptor",
+      "nameTW": "姆克鷹",
+      "types": [
+        "normal",
+        "flying"
+      ],
       "stats": {
-        "total": 530,
-        "hp": 84,
-        "atk": 86,
-        "def": 88,
-        "spa": 111,
-        "spd": 101,
-        "spe": 60
-      }
+        "total": 485,
+        "hp": 85,
+        "atk": 120,
+        "def": 70,
+        "spa": 50,
+        "spd": 60,
+        "spe": 100
+      },
+      "moveTypes": [
+        "flying",
+        "fire",
+        "fighting",
+        "normal",
+        "steel",
+        "dark",
+        "bug"
+      ],
+      "abilities": [
+        "Intimidate",
+        "Reckless"
+      ],
+      "forms": [
+        {
+          "name": "Mega Staraptor",
+          "types": [
+            "fighting",
+            "flying"
+          ],
+          "stats": {
+            "total": 585,
+            "hp": 85,
+            "atk": 140,
+            "def": 100,
+            "spa": 60,
+            "spd": 90,
+            "spe": 110
+          },
+          "moveTypes": [
+            "flying",
+            "fire",
+            "fighting",
+            "normal",
+            "steel",
+            "dark",
+            "bug"
+          ],
+          "abilities": [
+            "Contrary"
+          ]
+        }
+      ]
     },
     {
       "id": 405,
@@ -2908,6 +4323,15 @@
       "types": [
         "electric"
       ],
+      "stats": {
+        "total": 523,
+        "hp": 80,
+        "atk": 120,
+        "def": 79,
+        "spa": 95,
+        "spd": 79,
+        "spe": 70
+      },
       "moveTypes": [
         "dark",
         "normal",
@@ -2920,15 +4344,11 @@
         "fighting",
         "grass"
       ],
-      "stats": {
-        "total": 523,
-        "hp": 80,
-        "atk": 120,
-        "def": 79,
-        "spa": 95,
-        "spd": 79,
-        "spe": 70
-      }
+      "abilities": [
+        "Rivalry",
+        "Intimidate",
+        "Guts"
+      ]
     },
     {
       "id": 407,
@@ -2938,6 +4358,15 @@
         "grass",
         "poison"
       ],
+      "stats": {
+        "total": 515,
+        "hp": 60,
+        "atk": 70,
+        "def": 65,
+        "spa": 125,
+        "spd": 105,
+        "spe": 90
+      },
       "moveTypes": [
         "normal",
         "grass",
@@ -2947,15 +4376,11 @@
         "poison",
         "ghost"
       ],
-      "stats": {
-        "total": 515,
-        "hp": 60,
-        "atk": 70,
-        "def": 65,
-        "spa": 125,
-        "spd": 105,
-        "spe": 90
-      }
+      "abilities": [
+        "Natural Cure",
+        "Poison Point",
+        "Technician"
+      ]
     },
     {
       "id": 409,
@@ -2964,6 +4389,15 @@
       "types": [
         "rock"
       ],
+      "stats": {
+        "total": 495,
+        "hp": 97,
+        "atk": 165,
+        "def": 60,
+        "spa": 65,
+        "spd": 50,
+        "spe": 58
+      },
       "moveTypes": [
         "rock",
         "dark",
@@ -2979,15 +4413,10 @@
         "grass",
         "psychic"
       ],
-      "stats": {
-        "total": 495,
-        "hp": 97,
-        "atk": 165,
-        "def": 60,
-        "spa": 65,
-        "spd": 50,
-        "spe": 58
-      }
+      "abilities": [
+        "Mold Breaker",
+        "Sheer Force"
+      ]
     },
     {
       "id": 411,
@@ -2997,6 +4426,15 @@
         "rock",
         "steel"
       ],
+      "stats": {
+        "total": 495,
+        "hp": 60,
+        "atk": 52,
+        "def": 168,
+        "spa": 47,
+        "spd": 138,
+        "spe": 30
+      },
       "moveTypes": [
         "rock",
         "ice",
@@ -3010,15 +4448,10 @@
         "electric",
         "grass"
       ],
-      "stats": {
-        "total": 495,
-        "hp": 60,
-        "atk": 52,
-        "def": 168,
-        "spa": 47,
-        "spd": 138,
-        "spe": 30
-      }
+      "abilities": [
+        "Sturdy",
+        "Soundproof"
+      ]
     },
     {
       "id": 428,
@@ -3027,6 +4460,15 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "total": 480,
+        "hp": 65,
+        "atk": 76,
+        "def": 84,
+        "spa": 54,
+        "spd": 96,
+        "spe": 105
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -3043,6 +4485,11 @@
         "ghost",
         "electric"
       ],
+      "abilities": [
+        "Cute Charm",
+        "Klutz",
+        "Limber"
+      ],
       "forms": [
         {
           "name": "Mega Lopunny",
@@ -3050,6 +4497,15 @@
             "normal",
             "fighting"
           ],
+          "stats": {
+            "total": 580,
+            "hp": 65,
+            "atk": 136,
+            "def": 94,
+            "spa": 54,
+            "spd": 96,
+            "spe": 135
+          },
           "moveTypes": [
             "flying",
             "dark",
@@ -3065,18 +4521,12 @@
             "bug",
             "ghost",
             "electric"
+          ],
+          "abilities": [
+            "Scrappy"
           ]
         }
-      ],
-      "stats": {
-        "total": 480,
-        "hp": 65,
-        "atk": 76,
-        "def": 84,
-        "spa": 54,
-        "spd": 96,
-        "spe": 105
-      }
+      ]
     },
     {
       "id": 442,
@@ -3086,6 +4536,15 @@
         "ghost",
         "dark"
       ],
+      "stats": {
+        "total": 485,
+        "hp": 50,
+        "atk": 92,
+        "def": 108,
+        "spa": 92,
+        "spd": 108,
+        "spe": 35
+      },
       "moveTypes": [
         "normal",
         "fire",
@@ -3095,15 +4554,10 @@
         "psychic",
         "rock"
       ],
-      "stats": {
-        "total": 485,
-        "hp": 50,
-        "atk": 92,
-        "def": 108,
-        "spa": 92,
-        "spd": 108,
-        "spe": 35
-      }
+      "abilities": [
+        "Pressure",
+        "Infiltrator"
+      ]
     },
     {
       "id": 445,
@@ -3113,6 +4567,15 @@
         "dragon",
         "ground"
       ],
+      "stats": {
+        "total": 600,
+        "hp": 108,
+        "atk": 130,
+        "def": 95,
+        "spa": 80,
+        "spd": 85,
+        "spe": 102
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -3128,6 +4591,10 @@
         "ghost",
         "electric"
       ],
+      "abilities": [
+        "Sand Veil",
+        "Rough Skin"
+      ],
       "forms": [
         {
           "name": "Mega Garchomp",
@@ -3135,6 +4602,15 @@
             "dragon",
             "ground"
           ],
+          "stats": {
+            "total": 700,
+            "hp": 108,
+            "atk": 170,
+            "def": 115,
+            "spa": 120,
+            "spd": 95,
+            "spe": 92
+          },
           "moveTypes": [
             "flying",
             "dark",
@@ -3149,18 +4625,12 @@
             "rock",
             "ghost",
             "electric"
+          ],
+          "abilities": [
+            "Sand Force"
           ]
         }
-      ],
-      "stats": {
-        "total": 600,
-        "hp": 108,
-        "atk": 130,
-        "def": 95,
-        "spa": 80,
-        "spd": 85,
-        "spe": 102
-      }
+      ]
     },
     {
       "id": 448,
@@ -3170,6 +4640,15 @@
         "fighting",
         "steel"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 70,
+        "atk": 110,
+        "def": 70,
+        "spa": 115,
+        "spd": 70,
+        "spe": 90
+      },
       "moveTypes": [
         "flying",
         "fighting",
@@ -3188,6 +4667,11 @@
         "grass",
         "water"
       ],
+      "abilities": [
+        "Steadfast",
+        "Inner Focus",
+        "Justified"
+      ],
       "forms": [
         {
           "name": "Mega Lucario",
@@ -3195,6 +4679,15 @@
             "fighting",
             "steel"
           ],
+          "stats": {
+            "total": 625,
+            "hp": 70,
+            "atk": 145,
+            "def": 88,
+            "spa": 140,
+            "spd": 70,
+            "spe": 112
+          },
           "moveTypes": [
             "flying",
             "fighting",
@@ -3212,18 +4705,12 @@
             "electric",
             "grass",
             "water"
+          ],
+          "abilities": [
+            "Adaptability"
           ]
         }
-      ],
-      "stats": {
-        "total": 525,
-        "hp": 70,
-        "atk": 110,
-        "def": 70,
-        "spa": 115,
-        "spd": 70,
-        "spe": 90
-      }
+      ]
     },
     {
       "id": 450,
@@ -3232,6 +4719,15 @@
       "types": [
         "ground"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 108,
+        "atk": 112,
+        "def": 118,
+        "spa": 68,
+        "spd": 72,
+        "spe": 47
+      },
       "moveTypes": [
         "dark",
         "fighting",
@@ -3244,15 +4740,10 @@
         "rock",
         "electric"
       ],
-      "stats": {
-        "total": 525,
-        "hp": 108,
-        "atk": 112,
-        "def": 118,
-        "spa": 68,
-        "spd": 72,
-        "spe": 47
-      }
+      "abilities": [
+        "Sand Stream",
+        "Sand Force"
+      ]
     },
     {
       "id": 454,
@@ -3262,6 +4753,15 @@
         "poison",
         "fighting"
       ],
+      "stats": {
+        "total": 490,
+        "hp": 83,
+        "atk": 106,
+        "def": 65,
+        "spa": 86,
+        "spd": 65,
+        "spe": 85
+      },
       "moveTypes": [
         "poison",
         "flying",
@@ -3277,15 +4777,11 @@
         "electric",
         "bug"
       ],
-      "stats": {
-        "total": 490,
-        "hp": 83,
-        "atk": 106,
-        "def": 65,
-        "spa": 86,
-        "spd": 65,
-        "spe": 85
-      }
+      "abilities": [
+        "Anticipation",
+        "Dry Skin",
+        "Poison Touch"
+      ]
     },
     {
       "id": 460,
@@ -3295,6 +4791,15 @@
         "grass",
         "ice"
       ],
+      "stats": {
+        "total": 494,
+        "hp": 90,
+        "atk": 92,
+        "def": 75,
+        "spa": 92,
+        "spd": 85,
+        "spe": 60
+      },
       "moveTypes": [
         "ice",
         "fighting",
@@ -3308,6 +4813,10 @@
         "rock",
         "ghost"
       ],
+      "abilities": [
+        "Snow Warning",
+        "Soundproof"
+      ],
       "forms": [
         {
           "name": "Mega Abomasnow",
@@ -3315,6 +4824,15 @@
             "grass",
             "ice"
           ],
+          "stats": {
+            "total": 594,
+            "hp": 90,
+            "atk": 132,
+            "def": 105,
+            "spa": 132,
+            "spd": 105,
+            "spe": 30
+          },
           "moveTypes": [
             "ice",
             "fighting",
@@ -3327,18 +4845,12 @@
             "dragon",
             "rock",
             "ghost"
+          ],
+          "abilities": [
+            "Snow Warning"
           ]
         }
-      ],
-      "stats": {
-        "total": 494,
-        "hp": 90,
-        "atk": 92,
-        "def": 75,
-        "spa": 92,
-        "spd": 85,
-        "spe": 60
-      }
+      ]
     },
     {
       "id": 461,
@@ -3348,6 +4860,15 @@
         "dark",
         "ice"
       ],
+      "stats": {
+        "total": 510,
+        "hp": 70,
+        "atk": 120,
+        "def": 65,
+        "spa": 45,
+        "spd": 85,
+        "spe": 125
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -3362,15 +4883,10 @@
         "grass",
         "bug"
       ],
-      "stats": {
-        "total": 510,
-        "hp": 70,
-        "atk": 120,
-        "def": 65,
-        "spa": 45,
-        "spd": 85,
-        "spe": 125
-      }
+      "abilities": [
+        "Pressure",
+        "Pickpocket"
+      ]
     },
     {
       "id": 464,
@@ -3380,6 +4896,15 @@
         "ground",
         "rock"
       ],
+      "stats": {
+        "total": 535,
+        "hp": 115,
+        "atk": 140,
+        "def": 130,
+        "spa": 55,
+        "spd": 55,
+        "spe": 40
+      },
       "moveTypes": [
         "ice",
         "fighting",
@@ -3396,15 +4921,11 @@
         "ghost",
         "electric"
       ],
-      "stats": {
-        "total": 535,
-        "hp": 115,
-        "atk": 140,
-        "def": 130,
-        "spa": 55,
-        "spd": 55,
-        "spe": 40
-      }
+      "abilities": [
+        "Lightning Rod",
+        "Solid Rock",
+        "Reckless"
+      ]
     },
     {
       "id": 470,
@@ -3413,6 +4934,15 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 65,
+        "atk": 110,
+        "def": 130,
+        "spa": 60,
+        "spd": 65,
+        "spe": 95
+      },
       "moveTypes": [
         "flying",
         "fairy",
@@ -3424,15 +4954,10 @@
         "psychic",
         "bug"
       ],
-      "stats": {
-        "total": 525,
-        "hp": 65,
-        "atk": 110,
-        "def": 130,
-        "spa": 60,
-        "spd": 65,
-        "spe": 95
-      }
+      "abilities": [
+        "Leaf Guard",
+        "Chlorophyll"
+      ]
     },
     {
       "id": 471,
@@ -3441,6 +4966,15 @@
       "types": [
         "ice"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 65,
+        "atk": 60,
+        "def": 110,
+        "spa": 130,
+        "spd": 95,
+        "spe": 65
+      },
       "moveTypes": [
         "fairy",
         "ice",
@@ -3452,15 +4986,10 @@
         "ghost",
         "grass"
       ],
-      "stats": {
-        "total": 525,
-        "hp": 65,
-        "atk": 60,
-        "def": 110,
-        "spa": 130,
-        "spd": 95,
-        "spe": 65
-      }
+      "abilities": [
+        "Snow Cloak",
+        "Ice Body"
+      ]
     },
     {
       "id": 472,
@@ -3470,6 +4999,15 @@
         "ground",
         "flying"
       ],
+      "stats": {
+        "total": 510,
+        "hp": 75,
+        "atk": 95,
+        "def": 125,
+        "spa": 45,
+        "spd": 75,
+        "spe": 95
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -3488,15 +5026,11 @@
         "rock",
         "electric"
       ],
-      "stats": {
-        "total": 510,
-        "hp": 75,
-        "atk": 95,
-        "def": 125,
-        "spa": 45,
-        "spd": 75,
-        "spe": 95
-      }
+      "abilities": [
+        "Hyper Cutter",
+        "Sand Veil",
+        "Poison Heal"
+      ]
     },
     {
       "id": 473,
@@ -3506,6 +5040,15 @@
         "ice",
         "ground"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 110,
+        "atk": 130,
+        "def": 80,
+        "spa": 70,
+        "spd": 60,
+        "spe": 80
+      },
       "moveTypes": [
         "rock",
         "ice",
@@ -3516,15 +5059,11 @@
         "steel",
         "grass"
       ],
-      "stats": {
-        "total": 530,
-        "hp": 110,
-        "atk": 130,
-        "def": 80,
-        "spa": 70,
-        "spd": 60,
-        "spe": 80
-      }
+      "abilities": [
+        "Oblivious",
+        "Snow Cloak",
+        "Thick Fat"
+      ]
     },
     {
       "id": 475,
@@ -3534,6 +5073,15 @@
         "psychic",
         "fighting"
       ],
+      "stats": {
+        "total": 518,
+        "hp": 68,
+        "atk": 125,
+        "def": 65,
+        "spa": 65,
+        "spd": 115,
+        "spe": 80
+      },
       "moveTypes": [
         "flying",
         "fairy",
@@ -3552,6 +5100,11 @@
         "rock",
         "bug"
       ],
+      "abilities": [
+        "Steadfast",
+        "Sharpness",
+        "Justified"
+      ],
       "forms": [
         {
           "name": "Mega Gallade",
@@ -3559,6 +5112,15 @@
             "psychic",
             "fighting"
           ],
+          "stats": {
+            "total": 618,
+            "hp": 68,
+            "atk": 165,
+            "def": 95,
+            "spa": 65,
+            "spd": 115,
+            "spe": 110
+          },
           "moveTypes": [
             "flying",
             "fairy",
@@ -3576,18 +5138,12 @@
             "poison",
             "rock",
             "bug"
+          ],
+          "abilities": [
+            "Inner Focus"
           ]
         }
-      ],
-      "stats": {
-        "total": 518,
-        "hp": 68,
-        "atk": 125,
-        "def": 65,
-        "spa": 65,
-        "spd": 115,
-        "spe": 80
-      }
+      ]
     },
     {
       "id": 478,
@@ -3597,6 +5153,15 @@
         "ice",
         "ghost"
       ],
+      "stats": {
+        "total": 480,
+        "hp": 70,
+        "atk": 80,
+        "def": 70,
+        "spa": 80,
+        "spd": 70,
+        "spe": 110
+      },
       "moveTypes": [
         "ice",
         "dark",
@@ -3608,6 +5173,10 @@
         "electric",
         "grass"
       ],
+      "abilities": [
+        "Snow Cloak",
+        "Cursed Body"
+      ],
       "forms": [
         {
           "name": "Mega Froslass",
@@ -3615,6 +5184,15 @@
             "ice",
             "ghost"
           ],
+          "stats": {
+            "total": 580,
+            "hp": 70,
+            "atk": 80,
+            "def": 70,
+            "spa": 140,
+            "spd": 100,
+            "spe": 120
+          },
           "moveTypes": [
             "ice",
             "dark",
@@ -3625,18 +5203,12 @@
             "psychic",
             "electric",
             "grass"
+          ],
+          "abilities": [
+            "Snow Warning"
           ]
         }
-      ],
-      "stats": {
-        "total": 480,
-        "hp": 70,
-        "atk": 80,
-        "def": 70,
-        "spa": 80,
-        "spd": 70,
-        "spe": 110
-      }
+      ]
     },
     {
       "id": 479,
@@ -3646,6 +5218,15 @@
         "electric",
         "ghost"
       ],
+      "stats": {
+        "total": 440,
+        "hp": 50,
+        "atk": 50,
+        "def": 77,
+        "spa": 95,
+        "spd": 77,
+        "spe": 91
+      },
       "moveTypes": [
         "electric",
         "dark",
@@ -3658,15 +5239,9 @@
         "flying",
         "grass"
       ],
-      "stats": {
-        "total": 440,
-        "hp": 50,
-        "atk": 50,
-        "def": 77,
-        "spa": 95,
-        "spd": 77,
-        "spe": 91
-      }
+      "abilities": [
+        "Levitate"
+      ]
     },
     {
       "id": 497,
@@ -3674,15 +5249,6 @@
       "nameTW": "君主蛇",
       "types": [
         "grass"
-      ],
-      "moveTypes": [
-        "flying",
-        "normal",
-        "dragon",
-        "dark",
-        "grass",
-        "steel",
-        "psychic"
       ],
       "stats": {
         "total": 528,
@@ -3692,7 +5258,20 @@
         "spa": 75,
         "spd": 95,
         "spe": 113
-      }
+      },
+      "moveTypes": [
+        "flying",
+        "normal",
+        "dragon",
+        "dark",
+        "grass",
+        "steel",
+        "psychic"
+      ],
+      "abilities": [
+        "Overgrow",
+        "Contrary"
+      ]
     },
     {
       "id": 500,
@@ -3702,6 +5281,15 @@
         "fire",
         "fighting"
       ],
+      "stats": {
+        "total": 528,
+        "hp": 110,
+        "atk": 123,
+        "def": 65,
+        "spa": 100,
+        "spd": 65,
+        "spe": 65
+      },
       "moveTypes": [
         "dark",
         "fire",
@@ -3716,6 +5304,10 @@
         "electric",
         "psychic"
       ],
+      "abilities": [
+        "Blaze",
+        "Reckless"
+      ],
       "forms": [
         {
           "name": "Mega Emboar",
@@ -3723,6 +5315,15 @@
             "fire",
             "fighting"
           ],
+          "stats": {
+            "total": 628,
+            "hp": 110,
+            "atk": 148,
+            "def": 75,
+            "spa": 110,
+            "spd": 110,
+            "spe": 75
+          },
           "moveTypes": [
             "dark",
             "fire",
@@ -3736,18 +5337,12 @@
             "water",
             "electric",
             "psychic"
+          ],
+          "abilities": [
+            "Mold Breaker"
           ]
         }
-      ],
-      "stats": {
-        "total": 528,
-        "hp": 110,
-        "atk": 123,
-        "def": 65,
-        "spa": 100,
-        "spd": 65,
-        "spe": 65
-      }
+      ]
     },
     {
       "id": 503,
@@ -3756,6 +5351,15 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "total": 528,
+        "hp": 95,
+        "atk": 100,
+        "def": 85,
+        "spa": 108,
+        "spd": 70,
+        "spe": 70
+      },
       "moveTypes": [
         "flying",
         "water",
@@ -3768,6 +5372,12 @@
         "steel",
         "bug"
       ],
+      "abilities": [
+        "Torrent",
+        "Shell Armor",
+        "Torrent",
+        "Sharpness"
+      ],
       "forms": [
         {
           "name": "Samurott",
@@ -3775,6 +5385,15 @@
             "water",
             "dark"
           ],
+          "stats": {
+            "total": 528,
+            "hp": 90,
+            "atk": 108,
+            "def": 80,
+            "spa": 100,
+            "spd": 65,
+            "spe": 85
+          },
           "moveTypes": [
             "flying",
             "water",
@@ -3786,18 +5405,15 @@
             "grass",
             "steel",
             "bug"
+          ],
+          "abilities": [
+            "Torrent",
+            "Shell Armor",
+            "Torrent",
+            "Sharpness"
           ]
         }
-      ],
-      "stats": {
-        "total": 528,
-        "hp": 95,
-        "atk": 100,
-        "def": 85,
-        "spa": 108,
-        "spd": 70,
-        "spe": 70
-      }
+      ]
     },
     {
       "id": 505,
@@ -3805,20 +5421,6 @@
       "nameTW": "步哨鼠",
       "types": [
         "normal"
-      ],
-      "moveTypes": [
-        "dark",
-        "grass",
-        "ground",
-        "normal",
-        "fire",
-        "fighting",
-        "poison",
-        "ice",
-        "steel",
-        "ghost",
-        "electric",
-        "psychic"
       ],
       "stats": {
         "total": 420,
@@ -3828,7 +5430,26 @@
         "spa": 60,
         "spd": 69,
         "spe": 77
-      }
+      },
+      "moveTypes": [
+        "dark",
+        "grass",
+        "ground",
+        "normal",
+        "fire",
+        "fighting",
+        "poison",
+        "ice",
+        "steel",
+        "ghost",
+        "electric",
+        "psychic"
+      ],
+      "abilities": [
+        "Illuminate",
+        "Keen Eye",
+        "Analytic"
+      ]
     },
     {
       "id": 510,
@@ -3836,20 +5457,6 @@
       "nameTW": "酷豹",
       "types": [
         "dark"
-      ],
-      "moveTypes": [
-        "dark",
-        "fire",
-        "normal",
-        "grass",
-        "poison",
-        "ice",
-        "steel",
-        "fairy",
-        "psychic",
-        "ghost",
-        "bug",
-        "electric"
       ],
       "stats": {
         "total": 446,
@@ -3859,7 +5466,26 @@
         "spa": 88,
         "spd": 50,
         "spe": 106
-      }
+      },
+      "moveTypes": [
+        "dark",
+        "fire",
+        "normal",
+        "grass",
+        "poison",
+        "ice",
+        "steel",
+        "fairy",
+        "psychic",
+        "ghost",
+        "bug",
+        "electric"
+      ],
+      "abilities": [
+        "Limber",
+        "Unburden",
+        "Prankster"
+      ]
     },
     {
       "id": 512,
@@ -3868,6 +5494,15 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "total": 498,
+        "hp": 75,
+        "atk": 98,
+        "def": 63,
+        "spa": 98,
+        "spd": 63,
+        "spe": 101
+      },
       "moveTypes": [
         "flying",
         "poison",
@@ -3880,15 +5515,10 @@
         "rock",
         "ghost"
       ],
-      "stats": {
-        "total": 498,
-        "hp": 75,
-        "atk": 98,
-        "def": 63,
-        "spa": 98,
-        "spd": 63,
-        "spe": 101
-      }
+      "abilities": [
+        "Gluttony",
+        "Overgrow"
+      ]
     },
     {
       "id": 514,
@@ -3897,6 +5527,15 @@
       "types": [
         "fire"
       ],
+      "stats": {
+        "total": 498,
+        "hp": 75,
+        "atk": 98,
+        "def": 63,
+        "spa": 98,
+        "spd": 63,
+        "spe": 101
+      },
       "moveTypes": [
         "flying",
         "poison",
@@ -3910,15 +5549,10 @@
         "rock",
         "ghost"
       ],
-      "stats": {
-        "total": 498,
-        "hp": 75,
-        "atk": 98,
-        "def": 63,
-        "spa": 98,
-        "spd": 63,
-        "spe": 101
-      }
+      "abilities": [
+        "Gluttony",
+        "Blaze"
+      ]
     },
     {
       "id": 516,
@@ -3927,6 +5561,15 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "total": 498,
+        "hp": 75,
+        "atk": 98,
+        "def": 63,
+        "spa": 98,
+        "spd": 63,
+        "spe": 101
+      },
       "moveTypes": [
         "flying",
         "poison",
@@ -3941,15 +5584,42 @@
         "rock",
         "ghost"
       ],
+      "abilities": [
+        "Gluttony",
+        "Torrent"
+      ]
+    },
+    {
+      "id": 518,
+      "name": "Musharna",
+      "nameTW": "夢夢蝕",
+      "types": [
+        "psychic"
+      ],
       "stats": {
-        "total": 498,
-        "hp": 75,
-        "atk": 98,
-        "def": 63,
-        "spa": 98,
-        "spd": 63,
-        "spe": 101
-      }
+        "total": 487,
+        "hp": 116,
+        "atk": 55,
+        "def": 85,
+        "spa": 107,
+        "spd": 95,
+        "spe": 29
+      },
+      "moveTypes": [
+        "electric",
+        "fairy",
+        "grass",
+        "psychic",
+        "normal",
+        "steel",
+        "rock",
+        "ghost"
+      ],
+      "abilities": [
+        "Forewarn",
+        "Synchronize",
+        "Telepathy"
+      ]
     },
     {
       "id": 530,
@@ -3959,6 +5629,15 @@
         "ground",
         "steel"
       ],
+      "stats": {
+        "total": 508,
+        "hp": 110,
+        "atk": 135,
+        "def": 60,
+        "spa": 50,
+        "spd": 65,
+        "spe": 88
+      },
       "moveTypes": [
         "flying",
         "normal",
@@ -3971,6 +5650,11 @@
         "rock",
         "ghost"
       ],
+      "abilities": [
+        "Sand Rush",
+        "Sand Force",
+        "Mold Breaker"
+      ],
       "forms": [
         {
           "name": "Mega Excadrill",
@@ -3978,6 +5662,15 @@
             "ground",
             "steel"
           ],
+          "stats": {
+            "total": 608,
+            "hp": 110,
+            "atk": 165,
+            "def": 100,
+            "spa": 65,
+            "spd": 65,
+            "spe": 103
+          },
           "moveTypes": [
             "flying",
             "normal",
@@ -3989,18 +5682,12 @@
             "poison",
             "rock",
             "ghost"
+          ],
+          "abilities": [
+            "Piercing Drill"
           ]
         }
-      ],
-      "stats": {
-        "total": 508,
-        "hp": 110,
-        "atk": 135,
-        "def": 60,
-        "spa": 50,
-        "spd": 65,
-        "spe": 88
-      }
+      ]
     },
     {
       "id": 531,
@@ -4008,45 +5695,6 @@
       "nameTW": "差不多娃娃",
       "types": [
         "normal"
-      ],
-      "moveTypes": [
-        "ice",
-        "normal",
-        "water",
-        "fairy",
-        "ground",
-        "fighting",
-        "fire",
-        "dark",
-        "grass",
-        "steel",
-        "psychic",
-        "ghost",
-        "electric"
-      ],
-      "forms": [
-        {
-          "name": "Mega Audino",
-          "types": [
-            "normal",
-            "fairy"
-          ],
-          "moveTypes": [
-            "ice",
-            "normal",
-            "water",
-            "fairy",
-            "ground",
-            "fighting",
-            "fire",
-            "dark",
-            "grass",
-            "steel",
-            "psychic",
-            "ghost",
-            "electric"
-          ]
-        }
       ],
       "stats": {
         "total": 445,
@@ -4056,7 +5704,63 @@
         "spa": 60,
         "spd": 86,
         "spe": 50
-      }
+      },
+      "moveTypes": [
+        "ice",
+        "normal",
+        "water",
+        "fairy",
+        "ground",
+        "fighting",
+        "fire",
+        "dark",
+        "grass",
+        "steel",
+        "psychic",
+        "ghost",
+        "electric"
+      ],
+      "abilities": [
+        "Healer",
+        "Regenerator",
+        "Klutz"
+      ],
+      "forms": [
+        {
+          "name": "Mega Audino",
+          "types": [
+            "normal",
+            "fairy"
+          ],
+          "stats": {
+            "total": 545,
+            "hp": 103,
+            "atk": 60,
+            "def": 126,
+            "spa": 80,
+            "spd": 126,
+            "spe": 50
+          },
+          "moveTypes": [
+            "ice",
+            "normal",
+            "water",
+            "fairy",
+            "ground",
+            "fighting",
+            "fire",
+            "dark",
+            "grass",
+            "steel",
+            "psychic",
+            "ghost",
+            "electric"
+          ],
+          "abilities": [
+            "Healer"
+          ]
+        }
+      ]
     },
     {
       "id": 534,
@@ -4064,19 +5768,6 @@
       "nameTW": "修建老匠",
       "types": [
         "fighting"
-      ],
-      "moveTypes": [
-        "normal",
-        "fighting",
-        "dark",
-        "ground",
-        "fire",
-        "grass",
-        "steel",
-        "ice",
-        "poison",
-        "rock",
-        "electric"
       ],
       "stats": {
         "total": 505,
@@ -4086,7 +5777,93 @@
         "spa": 55,
         "spd": 65,
         "spe": 45
-      }
+      },
+      "moveTypes": [
+        "normal",
+        "fighting",
+        "dark",
+        "ground",
+        "fire",
+        "grass",
+        "steel",
+        "ice",
+        "poison",
+        "rock",
+        "electric"
+      ],
+      "abilities": [
+        "Guts",
+        "Sheer Force",
+        "Iron Fist"
+      ]
+    },
+    {
+      "id": 545,
+      "name": "Scolipede",
+      "nameTW": "蜈蚣王",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "stats": {
+        "total": 485,
+        "hp": 60,
+        "atk": 100,
+        "def": 89,
+        "spa": 55,
+        "spd": 69,
+        "spe": 112
+      },
+      "moveTypes": [
+        "poison",
+        "dark",
+        "bug",
+        "ground",
+        "normal",
+        "steel",
+        "ghost",
+        "rock",
+        "grass",
+        "fighting"
+      ],
+      "abilities": [
+        "Poison Point",
+        "Swarm",
+        "Speed Boost"
+      ],
+      "forms": [
+        {
+          "name": "Mega Scolipede",
+          "types": [
+            "bug",
+            "poison"
+          ],
+          "stats": {
+            "total": 585,
+            "hp": 60,
+            "atk": 140,
+            "def": 149,
+            "spa": 75,
+            "spd": 99,
+            "spe": 62
+          },
+          "moveTypes": [
+            "poison",
+            "dark",
+            "bug",
+            "ground",
+            "normal",
+            "steel",
+            "ghost",
+            "rock",
+            "grass",
+            "fighting"
+          ],
+          "abilities": [
+            "Shell Armor"
+          ]
+        }
+      ]
     },
     {
       "id": 547,
@@ -4096,6 +5873,15 @@
         "grass",
         "fairy"
       ],
+      "stats": {
+        "total": 480,
+        "hp": 60,
+        "atk": 67,
+        "def": 85,
+        "spa": 77,
+        "spd": 75,
+        "spe": 116
+      },
       "moveTypes": [
         "dark",
         "fairy",
@@ -4106,15 +5892,11 @@
         "ghost",
         "bug"
       ],
-      "stats": {
-        "total": 480,
-        "hp": 60,
-        "atk": 67,
-        "def": 85,
-        "spa": 77,
-        "spd": 75,
-        "spe": 116
-      }
+      "abilities": [
+        "Prankster",
+        "Infiltrator",
+        "Chlorophyll"
+      ]
     },
     {
       "id": 553,
@@ -4124,6 +5906,15 @@
         "ground",
         "dark"
       ],
+      "stats": {
+        "total": 519,
+        "hp": 95,
+        "atk": 117,
+        "def": 80,
+        "spa": 65,
+        "spd": 70,
+        "spe": 92
+      },
       "moveTypes": [
         "flying",
         "water",
@@ -4141,15 +5932,85 @@
         "bug",
         "electric"
       ],
+      "abilities": [
+        "Intimidate",
+        "Moxie",
+        "Anger Point"
+      ]
+    },
+    {
+      "id": 560,
+      "name": "Scrafty",
+      "nameTW": "頭巾混混",
+      "types": [
+        "dark",
+        "fighting"
+      ],
       "stats": {
-        "total": 519,
-        "hp": 95,
-        "atk": 117,
-        "def": 80,
-        "spa": 65,
-        "spd": 70,
-        "spe": 92
-      }
+        "total": 488,
+        "hp": 65,
+        "atk": 90,
+        "def": 115,
+        "spa": 45,
+        "spd": 115,
+        "spe": 58
+      },
+      "moveTypes": [
+        "poison",
+        "dark",
+        "normal",
+        "fighting",
+        "ground",
+        "dragon",
+        "fire",
+        "grass",
+        "rock",
+        "ice",
+        "steel",
+        "electric",
+        "psychic"
+      ],
+      "abilities": [
+        "Shed Skin",
+        "Moxie",
+        "Intimidate"
+      ],
+      "forms": [
+        {
+          "name": "Mega Scrafty",
+          "types": [
+            "dark",
+            "fighting"
+          ],
+          "stats": {
+            "total": 588,
+            "hp": 65,
+            "atk": 130,
+            "def": 135,
+            "spa": 55,
+            "spd": 135,
+            "spe": 68
+          },
+          "moveTypes": [
+            "poison",
+            "dark",
+            "normal",
+            "fighting",
+            "ground",
+            "dragon",
+            "fire",
+            "grass",
+            "rock",
+            "ice",
+            "steel",
+            "electric",
+            "psychic"
+          ],
+          "abilities": [
+            "Intimidate"
+          ]
+        }
+      ]
     },
     {
       "id": 563,
@@ -4157,14 +6018,6 @@
       "nameTW": "死神棺",
       "types": [
         "ghost"
-      ],
-      "moveTypes": [
-        "fighting",
-        "dark",
-        "grass",
-        "normal",
-        "ghost",
-        "psychic"
       ],
       "stats": {
         "total": 483,
@@ -4174,7 +6027,18 @@
         "spa": 95,
         "spd": 105,
         "spe": 30
-      }
+      },
+      "moveTypes": [
+        "fighting",
+        "dark",
+        "grass",
+        "normal",
+        "ghost",
+        "psychic"
+      ],
+      "abilities": [
+        "Mummy"
+      ]
     },
     {
       "id": 569,
@@ -4182,17 +6046,6 @@
       "nameTW": "灰塵山",
       "types": [
         "poison"
-      ],
-      "moveTypes": [
-        "poison",
-        "rock",
-        "fighting",
-        "normal",
-        "dark",
-        "grass",
-        "ground",
-        "psychic",
-        "electric"
       ],
       "stats": {
         "total": 474,
@@ -4202,7 +6055,23 @@
         "spa": 60,
         "spd": 82,
         "spe": 75
-      }
+      },
+      "moveTypes": [
+        "poison",
+        "rock",
+        "fighting",
+        "normal",
+        "dark",
+        "grass",
+        "ground",
+        "psychic",
+        "electric"
+      ],
+      "abilities": [
+        "Stench",
+        "Weak Armor",
+        "Aftermath"
+      ]
     },
     {
       "id": 571,
@@ -4211,6 +6080,15 @@
       "types": [
         "dark"
       ],
+      "stats": {
+        "total": 510,
+        "hp": 60,
+        "atk": 105,
+        "def": 60,
+        "spa": 120,
+        "spd": 60,
+        "spe": 105
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -4225,6 +6103,10 @@
         "poison",
         "ice"
       ],
+      "abilities": [
+        "Illusion",
+        "Illusion"
+      ],
       "forms": [
         {
           "name": "Zoroark",
@@ -4232,6 +6114,15 @@
             "normal",
             "ghost"
           ],
+          "stats": {
+            "total": 510,
+            "hp": 55,
+            "atk": 100,
+            "def": 60,
+            "spa": 125,
+            "spd": 60,
+            "spe": 110
+          },
           "moveTypes": [
             "flying",
             "dark",
@@ -4245,18 +6136,13 @@
             "bug",
             "poison",
             "ice"
+          ],
+          "abilities": [
+            "Illusion",
+            "Illusion"
           ]
         }
-      ],
-      "stats": {
-        "total": 510,
-        "hp": 60,
-        "atk": 105,
-        "def": 60,
-        "spa": 120,
-        "spd": 60,
-        "spe": 105
-      }
+      ]
     },
     {
       "id": 579,
@@ -4265,6 +6151,15 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "total": 490,
+        "hp": 110,
+        "atk": 65,
+        "def": 75,
+        "spa": 125,
+        "spd": 85,
+        "spe": 30
+      },
       "moveTypes": [
         "normal",
         "fighting",
@@ -4278,15 +6173,11 @@
         "rock",
         "electric"
       ],
-      "stats": {
-        "total": 490,
-        "hp": 110,
-        "atk": 65,
-        "def": 75,
-        "spa": 125,
-        "spd": 85,
-        "spe": 30
-      }
+      "abilities": [
+        "Overcoat",
+        "Magic Guard",
+        "Regenerator"
+      ]
     },
     {
       "id": 584,
@@ -4294,14 +6185,6 @@
       "nameTW": "雙倍多多冰",
       "types": [
         "ice"
-      ],
-      "moveTypes": [
-        "ice",
-        "dark",
-        "water",
-        "normal",
-        "steel",
-        "psychic"
       ],
       "stats": {
         "total": 535,
@@ -4311,7 +6194,20 @@
         "spa": 110,
         "spd": 95,
         "spe": 79
-      }
+      },
+      "moveTypes": [
+        "ice",
+        "dark",
+        "water",
+        "normal",
+        "steel",
+        "psychic"
+      ],
+      "abilities": [
+        "Ice Body",
+        "Snow Warning",
+        "Weak Armor"
+      ]
     },
     {
       "id": 587,
@@ -4321,6 +6217,15 @@
         "electric",
         "flying"
       ],
+      "stats": {
+        "total": 428,
+        "hp": 55,
+        "atk": 75,
+        "def": 60,
+        "spa": 75,
+        "spd": 60,
+        "spe": 103
+      },
       "moveTypes": [
         "flying",
         "electric",
@@ -4330,15 +6235,86 @@
         "steel",
         "bug"
       ],
+      "abilities": [
+        "Static",
+        "Motor Drive"
+      ]
+    },
+    {
+      "id": 604,
+      "name": "Eelektross",
+      "nameTW": "麻麻鰻魚王",
+      "types": [
+        "electric"
+      ],
       "stats": {
-        "total": 428,
-        "hp": 55,
-        "atk": 75,
-        "def": 60,
-        "spa": 75,
-        "spd": 60,
-        "spe": 103
-      }
+        "total": 515,
+        "hp": 85,
+        "atk": 115,
+        "def": 80,
+        "spa": 105,
+        "spd": 80,
+        "spe": 50
+      },
+      "moveTypes": [
+        "poison",
+        "flying",
+        "fighting",
+        "normal",
+        "ground",
+        "electric",
+        "dark",
+        "dragon",
+        "fire",
+        "steel",
+        "grass",
+        "ghost",
+        "water",
+        "bug",
+        "psychic",
+        "rock"
+      ],
+      "abilities": [
+        "Levitate"
+      ],
+      "forms": [
+        {
+          "name": "Mega Eelektross",
+          "types": [
+            "electric"
+          ],
+          "stats": {
+            "total": 615,
+            "hp": 85,
+            "atk": 145,
+            "def": 80,
+            "spa": 135,
+            "spd": 90,
+            "spe": 80
+          },
+          "moveTypes": [
+            "poison",
+            "flying",
+            "fighting",
+            "normal",
+            "ground",
+            "electric",
+            "dark",
+            "dragon",
+            "fire",
+            "steel",
+            "grass",
+            "ghost",
+            "water",
+            "bug",
+            "psychic",
+            "rock"
+          ],
+          "abilities": [
+            "Eelevate"
+          ]
+        }
+      ]
     },
     {
       "id": 609,
@@ -4348,6 +6324,15 @@
         "ghost",
         "fire"
       ],
+      "stats": {
+        "total": 520,
+        "hp": 60,
+        "atk": 55,
+        "def": 90,
+        "spa": 145,
+        "spd": 90,
+        "spe": 80
+      },
       "moveTypes": [
         "fire",
         "poison",
@@ -4358,6 +6343,11 @@
         "psychic",
         "bug"
       ],
+      "abilities": [
+        "Flash Fire",
+        "Flame Body",
+        "Infiltrator"
+      ],
       "forms": [
         {
           "name": "Mega Chandelure",
@@ -4365,6 +6355,15 @@
             "ghost",
             "fire"
           ],
+          "stats": {
+            "total": 620,
+            "hp": 60,
+            "atk": 75,
+            "def": 110,
+            "spa": 175,
+            "spd": 110,
+            "spe": 90
+          },
           "moveTypes": [
             "fire",
             "poison",
@@ -4374,18 +6373,12 @@
             "ghost",
             "psychic",
             "bug"
+          ],
+          "abilities": [
+            "Infiltrator"
           ]
         }
-      ],
-      "stats": {
-        "total": 520,
-        "hp": 60,
-        "atk": 55,
-        "def": 90,
-        "spa": 145,
-        "spd": 90,
-        "spe": 80
-      }
+      ]
     },
     {
       "id": 614,
@@ -4393,21 +6386,6 @@
       "nameTW": "凍原熊",
       "types": [
         "ice"
-      ],
-      "moveTypes": [
-        "flying",
-        "water",
-        "dark",
-        "ice",
-        "fighting",
-        "normal",
-        "ground",
-        "grass",
-        "steel",
-        "fairy",
-        "rock",
-        "ghost",
-        "bug"
       ],
       "stats": {
         "total": 505,
@@ -4417,7 +6395,27 @@
         "spa": 70,
         "spd": 80,
         "spe": 50
-      }
+      },
+      "moveTypes": [
+        "flying",
+        "water",
+        "dark",
+        "ice",
+        "fighting",
+        "normal",
+        "ground",
+        "grass",
+        "steel",
+        "fairy",
+        "rock",
+        "ghost",
+        "bug"
+      ],
+      "abilities": [
+        "Snow Cloak",
+        "Slush Rush",
+        "Swift Swim"
+      ]
     },
     {
       "id": 618,
@@ -4427,6 +6425,15 @@
         "ground",
         "electric"
       ],
+      "stats": {
+        "total": 471,
+        "hp": 109,
+        "atk": 66,
+        "def": 84,
+        "spa": 81,
+        "spd": 99,
+        "spe": 32
+      },
       "moveTypes": [
         "flying",
         "ground",
@@ -4440,6 +6447,12 @@
         "steel",
         "ice"
       ],
+      "abilities": [
+        "Static",
+        "Limber",
+        "Sand Veil",
+        "Mimicry"
+      ],
       "forms": [
         {
           "name": "Stunfisk",
@@ -4447,6 +6460,15 @@
             "ground",
             "steel"
           ],
+          "stats": {
+            "total": 471,
+            "hp": 109,
+            "atk": 81,
+            "def": 99,
+            "spa": 66,
+            "spd": 84,
+            "spe": 32
+          },
           "moveTypes": [
             "flying",
             "ground",
@@ -4459,18 +6481,15 @@
             "fighting",
             "steel",
             "ice"
+          ],
+          "abilities": [
+            "Static",
+            "Limber",
+            "Sand Veil",
+            "Mimicry"
           ]
         }
-      ],
-      "stats": {
-        "total": 471,
-        "hp": 109,
-        "atk": 66,
-        "def": 84,
-        "spa": 81,
-        "spd": 99,
-        "spe": 32
-      }
+      ]
     },
     {
       "id": 623,
@@ -4480,6 +6499,15 @@
         "ground",
         "ghost"
       ],
+      "stats": {
+        "total": 483,
+        "hp": 89,
+        "atk": 124,
+        "def": 80,
+        "spa": 55,
+        "spd": 80,
+        "spe": 55
+      },
       "moveTypes": [
         "fighting",
         "normal",
@@ -4495,6 +6523,11 @@
         "psychic",
         "rock"
       ],
+      "abilities": [
+        "Iron Fist",
+        "Klutz",
+        "No Guard"
+      ],
       "forms": [
         {
           "name": "Mega Golurk",
@@ -4502,6 +6535,15 @@
             "ground",
             "ghost"
           ],
+          "stats": {
+            "total": 583,
+            "hp": 89,
+            "atk": 159,
+            "def": 105,
+            "spa": 70,
+            "spd": 105,
+            "spe": 55
+          },
           "moveTypes": [
             "fighting",
             "normal",
@@ -4516,18 +6558,12 @@
             "ice",
             "psychic",
             "rock"
+          ],
+          "abilities": [
+            "Unseen Fist"
           ]
         }
-      ],
-      "stats": {
-        "total": 483,
-        "hp": 89,
-        "atk": 124,
-        "def": 80,
-        "spa": 55,
-        "spd": 80,
-        "spe": 55
-      }
+      ]
     },
     {
       "id": 635,
@@ -4537,6 +6573,15 @@
         "dark",
         "dragon"
       ],
+      "stats": {
+        "total": 600,
+        "hp": 92,
+        "atk": 105,
+        "def": 90,
+        "spa": 125,
+        "spd": 90,
+        "spe": 98
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -4554,15 +6599,9 @@
         "bug",
         "psychic"
       ],
-      "stats": {
-        "total": 600,
-        "hp": 92,
-        "atk": 105,
-        "def": 90,
-        "spa": 125,
-        "spd": 90,
-        "spe": 98
-      }
+      "abilities": [
+        "Levitate"
+      ]
     },
     {
       "id": 637,
@@ -4572,6 +6611,15 @@
         "bug",
         "fire"
       ],
+      "stats": {
+        "total": 550,
+        "hp": 85,
+        "atk": 60,
+        "def": 65,
+        "spa": 135,
+        "spd": 105,
+        "spe": 100
+      },
       "moveTypes": [
         "flying",
         "normal",
@@ -4582,15 +6630,10 @@
         "psychic",
         "electric"
       ],
-      "stats": {
-        "total": 550,
-        "hp": 85,
-        "atk": 60,
-        "def": 65,
-        "spa": 135,
-        "spd": 105,
-        "spe": 100
-      }
+      "abilities": [
+        "Flame Body",
+        "Swarm"
+      ]
     },
     {
       "id": 652,
@@ -4600,6 +6643,15 @@
         "grass",
         "fighting"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 88,
+        "atk": 107,
+        "def": 122,
+        "spa": 74,
+        "spd": 75,
+        "spe": 64
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -4616,6 +6668,10 @@
         "electric",
         "psychic"
       ],
+      "abilities": [
+        "Overgrow",
+        "Bulletproof"
+      ],
       "forms": [
         {
           "name": "Mega Chesnaught",
@@ -4623,6 +6679,15 @@
             "grass",
             "fighting"
           ],
+          "stats": {
+            "total": 630,
+            "hp": 88,
+            "atk": 137,
+            "def": 172,
+            "spa": 74,
+            "spd": 115,
+            "spe": 44
+          },
           "moveTypes": [
             "flying",
             "dark",
@@ -4638,18 +6703,12 @@
             "ghost",
             "electric",
             "psychic"
+          ],
+          "abilities": [
+            "Bulletproof"
           ]
         }
-      ],
-      "stats": {
-        "total": 530,
-        "hp": 88,
-        "atk": 107,
-        "def": 122,
-        "spa": 74,
-        "spd": 75,
-        "spe": 64
-      }
+      ]
     },
     {
       "id": 655,
@@ -4659,6 +6718,15 @@
         "fire",
         "psychic"
       ],
+      "stats": {
+        "total": 534,
+        "hp": 75,
+        "atk": 69,
+        "def": 72,
+        "spa": 114,
+        "spd": 100,
+        "spe": 104
+      },
       "moveTypes": [
         "fire",
         "fairy",
@@ -4672,6 +6740,10 @@
         "ground",
         "electric"
       ],
+      "abilities": [
+        "Blaze",
+        "Magician"
+      ],
       "forms": [
         {
           "name": "Mega Delphox",
@@ -4679,6 +6751,15 @@
             "fire",
             "psychic"
           ],
+          "stats": {
+            "total": 634,
+            "hp": 75,
+            "atk": 69,
+            "def": 72,
+            "spa": 159,
+            "spd": 125,
+            "spe": 134
+          },
           "moveTypes": [
             "fire",
             "fairy",
@@ -4691,18 +6772,12 @@
             "steel",
             "ground",
             "electric"
+          ],
+          "abilities": [
+            "Levitate"
           ]
         }
-      ],
-      "stats": {
-        "total": 534,
-        "hp": 75,
-        "atk": 69,
-        "def": 72,
-        "spa": 114,
-        "spd": 100,
-        "spe": 104
-      }
+      ]
     },
     {
       "id": 658,
@@ -4712,6 +6787,15 @@
         "water",
         "dark"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 72,
+        "atk": 95,
+        "def": 67,
+        "spa": 103,
+        "spd": 71,
+        "spe": 122
+      },
       "moveTypes": [
         "flying",
         "ice",
@@ -4727,6 +6811,10 @@
         "ghost",
         "bug"
       ],
+      "abilities": [
+        "Torrent",
+        "Protean"
+      ],
       "forms": [
         {
           "name": "Mega Greninja",
@@ -4734,6 +6822,15 @@
             "water",
             "dark"
           ],
+          "stats": {
+            "total": 630,
+            "hp": 72,
+            "atk": 125,
+            "def": 77,
+            "spa": 133,
+            "spd": 81,
+            "spe": 142
+          },
           "moveTypes": [
             "flying",
             "ice",
@@ -4748,18 +6845,12 @@
             "rock",
             "ghost",
             "bug"
+          ],
+          "abilities": [
+            "Protean"
           ]
         }
-      ],
-      "stats": {
-        "total": 530,
-        "hp": 72,
-        "atk": 95,
-        "def": 67,
-        "spa": 103,
-        "spd": 71,
-        "spe": 122
-      }
+      ]
     },
     {
       "id": 660,
@@ -4769,6 +6860,15 @@
         "normal",
         "ground"
       ],
+      "stats": {
+        "total": 423,
+        "hp": 85,
+        "atk": 56,
+        "def": 77,
+        "spa": 50,
+        "spd": 77,
+        "spe": 78
+      },
       "moveTypes": [
         "normal",
         "flying",
@@ -4785,15 +6885,11 @@
         "electric",
         "bug"
       ],
-      "stats": {
-        "total": 423,
-        "hp": 85,
-        "atk": 56,
-        "def": 77,
-        "spa": 50,
-        "spd": 77,
-        "spe": 78
-      }
+      "abilities": [
+        "Pickup",
+        "Cheek Pouch",
+        "Huge Power"
+      ]
     },
     {
       "id": 663,
@@ -4803,6 +6899,15 @@
         "fire",
         "flying"
       ],
+      "stats": {
+        "total": 499,
+        "hp": 78,
+        "atk": 81,
+        "def": 71,
+        "spa": 74,
+        "spd": 69,
+        "spe": 126
+      },
       "moveTypes": [
         "flying",
         "fire",
@@ -4813,15 +6918,10 @@
         "bug",
         "fighting"
       ],
-      "stats": {
-        "total": 499,
-        "hp": 78,
-        "atk": 81,
-        "def": 71,
-        "spa": 74,
-        "spd": 69,
-        "spe": 126
-      }
+      "abilities": [
+        "Flame Body",
+        "Gale Wings"
+      ]
     },
     {
       "id": 666,
@@ -4831,6 +6931,15 @@
         "bug",
         "flying"
       ],
+      "stats": {
+        "total": 411,
+        "hp": 80,
+        "atk": 52,
+        "def": 50,
+        "spa": 90,
+        "spd": 50,
+        "spe": 89
+      },
       "moveTypes": [
         "flying",
         "bug",
@@ -4840,15 +6949,77 @@
         "psychic",
         "dark"
       ],
+      "abilities": [
+        "Shield Dust",
+        "Compoundeyes",
+        "Friend Guard"
+      ]
+    },
+    {
+      "id": 668,
+      "name": "Pyroar",
+      "nameTW": "火炎獅",
+      "types": [
+        "fire",
+        "normal"
+      ],
       "stats": {
-        "total": 411,
-        "hp": 80,
-        "atk": 52,
-        "def": 50,
-        "spa": 90,
-        "spd": 50,
-        "spe": 89
-      }
+        "total": 507,
+        "hp": 86,
+        "atk": 68,
+        "def": 72,
+        "spa": 109,
+        "spd": 66,
+        "spe": 106
+      },
+      "moveTypes": [
+        "flying",
+        "normal",
+        "ground",
+        "fire",
+        "dark",
+        "steel",
+        "psychic",
+        "grass",
+        "electric"
+      ],
+      "abilities": [
+        "Rivalry",
+        "Unnerve",
+        "Moxie"
+      ],
+      "forms": [
+        {
+          "name": "Mega Pyroar",
+          "types": [
+            "fire",
+            "normal"
+          ],
+          "stats": {
+            "total": 607,
+            "hp": 86,
+            "atk": 88,
+            "def": 92,
+            "spa": 129,
+            "spd": 86,
+            "spe": 126
+          },
+          "moveTypes": [
+            "flying",
+            "normal",
+            "ground",
+            "fire",
+            "dark",
+            "steel",
+            "psychic",
+            "grass",
+            "electric"
+          ],
+          "abilities": [
+            "Fire Mane"
+          ]
+        }
+      ]
     },
     {
       "id": 670,
@@ -4856,30 +7027,6 @@
       "nameTW": "花葉蒂",
       "types": [
         "fairy"
-      ],
-      "moveTypes": [
-        "fairy",
-        "water",
-        "normal",
-        "grass",
-        "bug",
-        "psychic"
-      ],
-      "forms": [
-        {
-          "name": "Mega Floette",
-          "types": [
-            "fairy"
-          ],
-          "moveTypes": [
-            "fairy",
-            "water",
-            "normal",
-            "grass",
-            "bug",
-            "psychic"
-          ]
-        }
       ],
       "stats": {
         "total": 551,
@@ -4889,15 +7036,7 @@
         "spa": 125,
         "spd": 128,
         "spe": 92
-      }
-    },
-    {
-      "id": 671,
-      "name": "Florges",
-      "nameTW": "花潔夫人",
-      "types": [
-        "fairy"
-      ],
+      },
       "moveTypes": [
         "fairy",
         "water",
@@ -4905,6 +7044,46 @@
         "grass",
         "bug",
         "psychic"
+      ],
+      "abilities": [
+        "Flower Veil",
+        "Symbiosis"
+      ],
+      "forms": [
+        {
+          "name": "Mega Floette",
+          "types": [
+            "fairy"
+          ],
+          "stats": {
+            "total": 651,
+            "hp": 74,
+            "atk": 85,
+            "def": 87,
+            "spa": 155,
+            "spd": 148,
+            "spe": 102
+          },
+          "moveTypes": [
+            "fairy",
+            "water",
+            "normal",
+            "grass",
+            "bug",
+            "psychic"
+          ],
+          "abilities": [
+            "Fairy Aura"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 671,
+      "name": "Florges",
+      "nameTW": "花潔夫人",
+      "types": [
+        "fairy"
       ],
       "stats": {
         "total": 552,
@@ -4914,7 +7093,19 @@
         "spa": 112,
         "spd": 154,
         "spe": 75
-      }
+      },
+      "moveTypes": [
+        "fairy",
+        "water",
+        "normal",
+        "grass",
+        "bug",
+        "psychic"
+      ],
+      "abilities": [
+        "Flower Veil",
+        "Symbiosis"
+      ]
     },
     {
       "id": 675,
@@ -4924,6 +7115,15 @@
         "fighting",
         "dark"
       ],
+      "stats": {
+        "total": 495,
+        "hp": 95,
+        "atk": 124,
+        "def": 78,
+        "spa": 69,
+        "spd": 71,
+        "spe": 58
+      },
       "moveTypes": [
         "dark",
         "normal",
@@ -4942,15 +7142,11 @@
         "bug",
         "psychic"
       ],
-      "stats": {
-        "total": 495,
-        "hp": 95,
-        "atk": 124,
-        "def": 78,
-        "spa": 69,
-        "spd": 71,
-        "spe": 58
-      }
+      "abilities": [
+        "Iron Fist",
+        "Mold Breaker",
+        "Scrappy"
+      ]
     },
     {
       "id": 676,
@@ -4959,6 +7155,15 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "total": 472,
+        "hp": 75,
+        "atk": 80,
+        "def": 60,
+        "spa": 65,
+        "spd": 90,
+        "spe": 102
+      },
       "moveTypes": [
         "dark",
         "ground",
@@ -4972,15 +7177,9 @@
         "electric",
         "bug"
       ],
-      "stats": {
-        "total": 472,
-        "hp": 75,
-        "atk": 80,
-        "def": 60,
-        "spa": 65,
-        "spd": 90,
-        "spe": 102
-      }
+      "abilities": [
+        "Fur Coat"
+      ]
     },
     {
       "id": 678,
@@ -4989,6 +7188,15 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "total": 466,
+        "hp": 74,
+        "atk": 48,
+        "def": 76,
+        "spa": 83,
+        "spd": 81,
+        "spe": 104
+      },
       "moveTypes": [
         "fairy",
         "electric",
@@ -5000,12 +7208,27 @@
         "steel",
         "ghost"
       ],
+      "abilities": [
+        "Keen Eye",
+        "Infiltrator",
+        "Prankster",
+        "Competitive"
+      ],
       "forms": [
         {
           "name": "Mega Meowstic",
           "types": [
             "psychic"
           ],
+          "stats": {
+            "total": 566,
+            "hp": 74,
+            "atk": 48,
+            "def": 76,
+            "spa": 143,
+            "spd": 101,
+            "spe": 124
+          },
           "moveTypes": [
             "fairy",
             "electric",
@@ -5016,18 +7239,12 @@
             "psychic",
             "steel",
             "ghost"
+          ],
+          "abilities": [
+            "Trace"
           ]
         }
-      ],
-      "stats": {
-        "total": 466,
-        "hp": 74,
-        "atk": 48,
-        "def": 76,
-        "spa": 83,
-        "spd": 81,
-        "spe": 104
-      }
+      ]
     },
     {
       "id": 681,
@@ -5037,6 +7254,15 @@
         "steel",
         "ghost"
       ],
+      "stats": {
+        "total": 500,
+        "hp": 60,
+        "atk": 50,
+        "def": 140,
+        "spa": 50,
+        "spd": 140,
+        "spe": 60
+      },
       "moveTypes": [
         "flying",
         "fighting",
@@ -5048,15 +7274,9 @@
         "psychic",
         "grass"
       ],
-      "stats": {
-        "total": 500,
-        "hp": 60,
-        "atk": 50,
-        "def": 140,
-        "spa": 50,
-        "spd": 140,
-        "spe": 60
-      }
+      "abilities": [
+        "Stance Change"
+      ]
     },
     {
       "id": 683,
@@ -5064,15 +7284,6 @@
       "nameTW": "芳香精",
       "types": [
         "fairy"
-      ],
-      "moveTypes": [
-        "fairy",
-        "fighting",
-        "grass",
-        "normal",
-        "steel",
-        "psychic",
-        "electric"
       ],
       "stats": {
         "total": 462,
@@ -5082,7 +7293,20 @@
         "spa": 99,
         "spd": 89,
         "spe": 29
-      }
+      },
+      "moveTypes": [
+        "fairy",
+        "fighting",
+        "grass",
+        "normal",
+        "steel",
+        "psychic",
+        "electric"
+      ],
+      "abilities": [
+        "Healer",
+        "Aroma Veil"
+      ]
     },
     {
       "id": 685,
@@ -5090,17 +7314,6 @@
       "nameTW": "胖甜妮",
       "types": [
         "fairy"
-      ],
-      "moveTypes": [
-        "fairy",
-        "fighting",
-        "normal",
-        "grass",
-        "fire",
-        "psychic",
-        "water",
-        "dark",
-        "electric"
       ],
       "stats": {
         "total": 480,
@@ -5110,7 +7323,238 @@
         "spa": 85,
         "spd": 75,
         "spe": 72
-      }
+      },
+      "moveTypes": [
+        "fairy",
+        "fighting",
+        "normal",
+        "grass",
+        "fire",
+        "psychic",
+        "water",
+        "dark",
+        "electric"
+      ],
+      "abilities": [
+        "Sweet Veil",
+        "Unburden"
+      ]
+    },
+    {
+      "id": 687,
+      "name": "Malamar",
+      "nameTW": "烏賊王",
+      "types": [
+        "dark",
+        "psychic"
+      ],
+      "stats": {
+        "total": 482,
+        "hp": 86,
+        "atk": 92,
+        "def": 88,
+        "spa": 68,
+        "spd": 75,
+        "spe": 73
+      },
+      "moveTypes": [
+        "flying",
+        "dark",
+        "normal",
+        "psychic",
+        "fire",
+        "water",
+        "bug",
+        "poison",
+        "fighting",
+        "rock",
+        "electric",
+        "grass"
+      ],
+      "abilities": [
+        "Contrary",
+        "Suction Cups",
+        "Infiltrator"
+      ],
+      "forms": [
+        {
+          "name": "Mega Malamar",
+          "types": [
+            "dark",
+            "psychic"
+          ],
+          "stats": {
+            "total": 582,
+            "hp": 86,
+            "atk": 102,
+            "def": 88,
+            "spa": 98,
+            "spd": 120,
+            "spe": 88
+          },
+          "moveTypes": [
+            "flying",
+            "dark",
+            "normal",
+            "psychic",
+            "fire",
+            "water",
+            "bug",
+            "poison",
+            "fighting",
+            "rock",
+            "electric",
+            "grass"
+          ],
+          "abilities": [
+            "Contrary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 689,
+      "name": "Barbaracle",
+      "nameTW": "龜足巨鎧",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "stats": {
+        "total": 500,
+        "hp": 72,
+        "atk": 105,
+        "def": 115,
+        "spa": 54,
+        "spd": 86,
+        "spe": 68
+      },
+      "moveTypes": [
+        "rock",
+        "water",
+        "dark",
+        "ice",
+        "fighting",
+        "ground",
+        "normal",
+        "dragon",
+        "grass",
+        "poison",
+        "ghost",
+        "bug"
+      ],
+      "abilities": [
+        "Tough Claws",
+        "Sniper",
+        "Pickpocket"
+      ],
+      "forms": [
+        {
+          "name": "Mega Barbaracle",
+          "types": [
+            "rock",
+            "fighting"
+          ],
+          "stats": {
+            "total": 600,
+            "hp": 72,
+            "atk": 140,
+            "def": 130,
+            "spa": 64,
+            "spd": 106,
+            "spe": 88
+          },
+          "moveTypes": [
+            "rock",
+            "water",
+            "dark",
+            "ice",
+            "fighting",
+            "ground",
+            "normal",
+            "dragon",
+            "grass",
+            "poison",
+            "ghost",
+            "bug"
+          ],
+          "abilities": [
+            "Tough Claws"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 691,
+      "name": "Dragalge",
+      "nameTW": "毒藻龍",
+      "types": [
+        "poison",
+        "dragon"
+      ],
+      "stats": {
+        "total": 494,
+        "hp": 65,
+        "atk": 75,
+        "def": 90,
+        "spa": 97,
+        "spd": 123,
+        "spe": 44
+      },
+      "moveTypes": [
+        "poison",
+        "water",
+        "dragon",
+        "normal",
+        "fighting",
+        "ice",
+        "steel",
+        "ground",
+        "fairy",
+        "ghost",
+        "dark",
+        "electric"
+      ],
+      "abilities": [
+        "Poison Point",
+        "Poison Touch",
+        "Adaptability"
+      ],
+      "forms": [
+        {
+          "name": "Mega Dragalge",
+          "types": [
+            "poison",
+            "dragon"
+          ],
+          "stats": {
+            "total": 594,
+            "hp": 65,
+            "atk": 85,
+            "def": 105,
+            "spa": 132,
+            "spd": 163,
+            "spe": 44
+          },
+          "moveTypes": [
+            "poison",
+            "water",
+            "dragon",
+            "normal",
+            "fighting",
+            "ice",
+            "steel",
+            "ground",
+            "fairy",
+            "ghost",
+            "dark",
+            "electric"
+          ],
+          "abilities": [
+            "Regenerator"
+          ]
+        }
+      ]
     },
     {
       "id": 693,
@@ -5118,21 +7562,6 @@
       "nameTW": "鋼炮臂蝦",
       "types": [
         "water"
-      ],
-      "moveTypes": [
-        "water",
-        "fighting",
-        "ice",
-        "normal",
-        "flying",
-        "dark",
-        "dragon",
-        "steel",
-        "ground",
-        "bug",
-        "rock",
-        "ghost",
-        "poison"
       ],
       "stats": {
         "total": 500,
@@ -5142,7 +7571,25 @@
         "spa": 120,
         "spd": 89,
         "spe": 59
-      }
+      },
+      "moveTypes": [
+        "water",
+        "fighting",
+        "ice",
+        "normal",
+        "flying",
+        "dark",
+        "dragon",
+        "steel",
+        "ground",
+        "bug",
+        "rock",
+        "ghost",
+        "poison"
+      ],
+      "abilities": [
+        "Mega Launcher"
+      ]
     },
     {
       "id": 695,
@@ -5152,6 +7599,15 @@
         "electric",
         "normal"
       ],
+      "stats": {
+        "total": 481,
+        "hp": 62,
+        "atk": 55,
+        "def": 52,
+        "spa": 109,
+        "spd": 94,
+        "spe": 109
+      },
       "moveTypes": [
         "dragon",
         "dark",
@@ -5166,15 +7622,11 @@
         "rock",
         "water"
       ],
-      "stats": {
-        "total": 481,
-        "hp": 62,
-        "atk": 55,
-        "def": 52,
-        "spa": 109,
-        "spd": 94,
-        "spe": 109
-      }
+      "abilities": [
+        "Dry Skin",
+        "Sand Veil",
+        "Solar Power"
+      ]
     },
     {
       "id": 697,
@@ -5184,6 +7636,15 @@
         "rock",
         "dragon"
       ],
+      "stats": {
+        "total": 521,
+        "hp": 82,
+        "atk": 121,
+        "def": 119,
+        "spa": 69,
+        "spd": 59,
+        "spe": 71
+      },
       "moveTypes": [
         "rock",
         "dark",
@@ -5199,15 +7660,10 @@
         "psychic",
         "electric"
       ],
-      "stats": {
-        "total": 521,
-        "hp": 82,
-        "atk": 121,
-        "def": 119,
-        "spa": 69,
-        "spd": 59,
-        "spe": 71
-      }
+      "abilities": [
+        "Strong Jaw",
+        "Rock Head"
+      ]
     },
     {
       "id": 699,
@@ -5217,6 +7673,15 @@
         "rock",
         "ice"
       ],
+      "stats": {
+        "total": 521,
+        "hp": 123,
+        "atk": 77,
+        "def": 72,
+        "spa": 99,
+        "spd": 92,
+        "spe": 58
+      },
       "moveTypes": [
         "rock",
         "ice",
@@ -5229,15 +7694,10 @@
         "psychic",
         "dragon"
       ],
-      "stats": {
-        "total": 521,
-        "hp": 123,
-        "atk": 77,
-        "def": 72,
-        "spa": 99,
-        "spd": 92,
-        "spe": 58
-      }
+      "abilities": [
+        "Refrigerate",
+        "Snow Warning"
+      ]
     },
     {
       "id": 700,
@@ -5245,16 +7705,6 @@
       "nameTW": "仙子伊布",
       "types": [
         "fairy"
-      ],
-      "moveTypes": [
-        "fairy",
-        "dark",
-        "normal",
-        "ground",
-        "fire",
-        "psychic",
-        "ghost",
-        "grass"
       ],
       "stats": {
         "total": 525,
@@ -5264,7 +7714,21 @@
         "spa": 110,
         "spd": 130,
         "spe": 60
-      }
+      },
+      "moveTypes": [
+        "fairy",
+        "dark",
+        "normal",
+        "ground",
+        "fire",
+        "psychic",
+        "ghost",
+        "grass"
+      ],
+      "abilities": [
+        "Cute Charm",
+        "Pixilate"
+      ]
     },
     {
       "id": 701,
@@ -5274,6 +7738,15 @@
         "fighting",
         "flying"
       ],
+      "stats": {
+        "total": 500,
+        "hp": 78,
+        "atk": 92,
+        "def": 75,
+        "spa": 74,
+        "spd": 63,
+        "spe": 118
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -5289,6 +7762,11 @@
         "electric",
         "psychic"
       ],
+      "abilities": [
+        "Limber",
+        "Unburden",
+        "Mold Breaker"
+      ],
       "forms": [
         {
           "name": "Mega Hawlucha",
@@ -5296,6 +7774,15 @@
             "fighting",
             "flying"
           ],
+          "stats": {
+            "total": 600,
+            "hp": 78,
+            "atk": 137,
+            "def": 100,
+            "spa": 74,
+            "spd": 93,
+            "spe": 118
+          },
           "moveTypes": [
             "flying",
             "dark",
@@ -5310,18 +7797,12 @@
             "rock",
             "electric",
             "psychic"
+          ],
+          "abilities": [
+            "No Guard"
           ]
         }
-      ],
-      "stats": {
-        "total": 500,
-        "hp": 78,
-        "atk": 92,
-        "def": 75,
-        "spa": 74,
-        "spd": 63,
-        "spe": 118
-      }
+      ]
     },
     {
       "id": 702,
@@ -5331,6 +7812,15 @@
         "electric",
         "fairy"
       ],
+      "stats": {
+        "total": 431,
+        "hp": 67,
+        "atk": 58,
+        "def": 57,
+        "spa": 81,
+        "spd": 67,
+        "spe": 101
+      },
       "moveTypes": [
         "electric",
         "normal",
@@ -5341,15 +7831,11 @@
         "steel",
         "bug"
       ],
-      "stats": {
-        "total": 431,
-        "hp": 67,
-        "atk": 58,
-        "def": 57,
-        "spa": 81,
-        "spd": 67,
-        "spe": 101
-      }
+      "abilities": [
+        "Cheek Pouch",
+        "Pickup",
+        "Plus"
+      ]
     },
     {
       "id": 706,
@@ -5357,47 +7843,6 @@
       "nameTW": "黏美龍",
       "types": [
         "dragon"
-      ],
-      "moveTypes": [
-        "poison",
-        "water",
-        "dark",
-        "ice",
-        "fighting",
-        "normal",
-        "dragon",
-        "ground",
-        "fire",
-        "grass",
-        "steel",
-        "rock",
-        "bug",
-        "electric"
-      ],
-      "forms": [
-        {
-          "name": "Goodra",
-          "types": [
-            "steel",
-            "dragon"
-          ],
-          "moveTypes": [
-            "poison",
-            "water",
-            "dark",
-            "ice",
-            "fighting",
-            "normal",
-            "dragon",
-            "ground",
-            "fire",
-            "grass",
-            "steel",
-            "rock",
-            "bug",
-            "electric"
-          ]
-        }
       ],
       "stats": {
         "total": 600,
@@ -5407,7 +7852,73 @@
         "spa": 110,
         "spd": 150,
         "spe": 80
-      }
+      },
+      "moveTypes": [
+        "poison",
+        "water",
+        "dark",
+        "ice",
+        "fighting",
+        "normal",
+        "dragon",
+        "ground",
+        "fire",
+        "grass",
+        "steel",
+        "rock",
+        "bug",
+        "electric"
+      ],
+      "abilities": [
+        "Sap Sipper",
+        "Hydration",
+        "Gooey",
+        "Sap Sipper",
+        "Shell Armor",
+        "Gooey"
+      ],
+      "forms": [
+        {
+          "name": "Goodra",
+          "types": [
+            "steel",
+            "dragon"
+          ],
+          "stats": {
+            "total": 600,
+            "hp": 80,
+            "atk": 100,
+            "def": 100,
+            "spa": 110,
+            "spd": 150,
+            "spe": 60
+          },
+          "moveTypes": [
+            "poison",
+            "water",
+            "dark",
+            "ice",
+            "fighting",
+            "normal",
+            "dragon",
+            "ground",
+            "fire",
+            "grass",
+            "steel",
+            "rock",
+            "bug",
+            "electric"
+          ],
+          "abilities": [
+            "Sap Sipper",
+            "Hydration",
+            "Gooey",
+            "Sap Sipper",
+            "Shell Armor",
+            "Gooey"
+          ]
+        }
+      ]
     },
     {
       "id": 707,
@@ -5417,14 +7928,6 @@
         "steel",
         "fairy"
       ],
-      "moveTypes": [
-        "fairy",
-        "normal",
-        "steel",
-        "dark",
-        "psychic",
-        "bug"
-      ],
       "stats": {
         "total": 470,
         "hp": 57,
@@ -5433,7 +7936,19 @@
         "spa": 80,
         "spd": 87,
         "spe": 75
-      }
+      },
+      "moveTypes": [
+        "fairy",
+        "normal",
+        "steel",
+        "dark",
+        "psychic",
+        "bug"
+      ],
+      "abilities": [
+        "Prankster",
+        "Magician"
+      ]
     },
     {
       "id": 709,
@@ -5443,6 +7958,15 @@
         "ghost",
         "grass"
       ],
+      "stats": {
+        "total": 474,
+        "hp": 85,
+        "atk": 110,
+        "def": 76,
+        "spa": 65,
+        "spd": 82,
+        "spe": 56
+      },
       "moveTypes": [
         "dark",
         "ground",
@@ -5456,15 +7980,11 @@
         "rock",
         "bug"
       ],
-      "stats": {
-        "total": 474,
-        "hp": 85,
-        "atk": 110,
-        "def": 76,
-        "spa": 65,
-        "spd": 82,
-        "spe": 56
-      }
+      "abilities": [
+        "Natural Cure",
+        "Frisk",
+        "Harvest"
+      ]
     },
     {
       "id": 711,
@@ -5474,6 +7994,15 @@
         "ghost",
         "grass"
       ],
+      "stats": {
+        "total": 494,
+        "hp": 65,
+        "atk": 90,
+        "def": 122,
+        "spa": 58,
+        "spd": 75,
+        "spe": 84
+      },
       "moveTypes": [
         "dark",
         "grass",
@@ -5488,15 +8017,11 @@
         "bug",
         "poison"
       ],
-      "stats": {
-        "total": 494,
-        "hp": 65,
-        "atk": 90,
-        "def": 122,
-        "spa": 58,
-        "spd": 75,
-        "spe": 84
-      }
+      "abilities": [
+        "Pickup",
+        "Frisk",
+        "Insomnia"
+      ]
     },
     {
       "id": 713,
@@ -5505,6 +8030,15 @@
       "types": [
         "ice"
       ],
+      "stats": {
+        "total": 514,
+        "hp": 95,
+        "atk": 117,
+        "def": 184,
+        "spa": 44,
+        "spd": 46,
+        "spe": 28
+      },
       "moveTypes": [
         "ice",
         "dark",
@@ -5516,6 +8050,14 @@
         "psychic",
         "rock"
       ],
+      "abilities": [
+        "Own Tempo",
+        "Ice Body",
+        "Sturdy",
+        "Strong Jaw",
+        "Ice Body",
+        "Sturdy"
+      ],
       "forms": [
         {
           "name": "Avalugg",
@@ -5523,6 +8065,15 @@
             "ice",
             "rock"
           ],
+          "stats": {
+            "total": 514,
+            "hp": 95,
+            "atk": 127,
+            "def": 184,
+            "spa": 34,
+            "spd": 36,
+            "spe": 38
+          },
           "moveTypes": [
             "ice",
             "dark",
@@ -5533,18 +8084,17 @@
             "steel",
             "psychic",
             "rock"
+          ],
+          "abilities": [
+            "Own Tempo",
+            "Ice Body",
+            "Sturdy",
+            "Strong Jaw",
+            "Ice Body",
+            "Sturdy"
           ]
         }
-      ],
-      "stats": {
-        "total": 514,
-        "hp": 95,
-        "atk": 117,
-        "def": 184,
-        "spa": 44,
-        "spd": 46,
-        "spe": 28
-      }
+      ]
     },
     {
       "id": 715,
@@ -5554,6 +8104,15 @@
         "flying",
         "dragon"
       ],
+      "stats": {
+        "total": 535,
+        "hp": 85,
+        "atk": 70,
+        "def": 80,
+        "spa": 97,
+        "spd": 80,
+        "spe": 123
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -5569,15 +8128,11 @@
         "water",
         "electric"
       ],
-      "stats": {
-        "total": 535,
-        "hp": 85,
-        "atk": 70,
-        "def": 80,
-        "spa": 97,
-        "spd": 80,
-        "spe": 123
-      }
+      "abilities": [
+        "Frisk",
+        "Infiltrator",
+        "Telepathy"
+      ]
     },
     {
       "id": 724,
@@ -5587,6 +8142,15 @@
         "grass",
         "ghost"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 78,
+        "atk": 107,
+        "def": 75,
+        "spa": 100,
+        "spd": 100,
+        "spe": 70
+      },
       "moveTypes": [
         "flying",
         "grass",
@@ -5599,6 +8163,12 @@
         "rock",
         "steel"
       ],
+      "abilities": [
+        "Overgrow",
+        "Long Reach",
+        "Overgrow",
+        "Scrappy"
+      ],
       "forms": [
         {
           "name": "Decidueye",
@@ -5606,6 +8176,15 @@
             "grass",
             "fighting"
           ],
+          "stats": {
+            "total": 530,
+            "hp": 88,
+            "atk": 112,
+            "def": 80,
+            "spa": 95,
+            "spd": 95,
+            "spe": 60
+          },
           "moveTypes": [
             "flying",
             "grass",
@@ -5617,18 +8196,15 @@
             "bug",
             "rock",
             "steel"
+          ],
+          "abilities": [
+            "Overgrow",
+            "Long Reach",
+            "Overgrow",
+            "Scrappy"
           ]
         }
-      ],
-      "stats": {
-        "total": 530,
-        "hp": 78,
-        "atk": 107,
-        "def": 75,
-        "spa": 100,
-        "spd": 100,
-        "spe": 70
-      }
+      ]
     },
     {
       "id": 727,
@@ -5638,6 +8214,15 @@
         "fire",
         "dark"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 95,
+        "atk": 115,
+        "def": 90,
+        "spa": 80,
+        "spd": 90,
+        "spe": 60
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -5652,15 +8237,10 @@
         "electric",
         "grass"
       ],
-      "stats": {
-        "total": 530,
-        "hp": 95,
-        "atk": 115,
-        "def": 90,
-        "spa": 80,
-        "spd": 90,
-        "spe": 60
-      }
+      "abilities": [
+        "Blaze",
+        "Intimidate"
+      ]
     },
     {
       "id": 730,
@@ -5670,6 +8250,15 @@
         "water",
         "fairy"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 80,
+        "atk": 74,
+        "def": 74,
+        "spa": 126,
+        "spd": 116,
+        "spe": 60
+      },
       "moveTypes": [
         "flying",
         "fairy",
@@ -5681,15 +8270,10 @@
         "psychic",
         "ghost"
       ],
-      "stats": {
-        "total": 530,
-        "hp": 80,
-        "atk": 74,
-        "def": 74,
-        "spa": 126,
-        "spd": 116,
-        "spe": 60
-      }
+      "abilities": [
+        "Torrent",
+        "Liquid Voice"
+      ]
     },
     {
       "id": 733,
@@ -5699,6 +8283,15 @@
         "normal",
         "flying"
       ],
+      "stats": {
+        "total": 485,
+        "hp": 80,
+        "atk": 120,
+        "def": 75,
+        "spa": 75,
+        "spd": 75,
+        "spe": 60
+      },
       "moveTypes": [
         "flying",
         "normal",
@@ -5711,15 +8304,11 @@
         "rock",
         "bug"
       ],
-      "stats": {
-        "total": 485,
-        "hp": 80,
-        "atk": 120,
-        "def": 75,
-        "spa": 75,
-        "spd": 75,
-        "spe": 60
-      }
+      "abilities": [
+        "Keen Eye",
+        "Skill Link",
+        "Sheer Force"
+      ]
     },
     {
       "id": 740,
@@ -5729,6 +8318,15 @@
         "fighting",
         "ice"
       ],
+      "stats": {
+        "total": 478,
+        "hp": 97,
+        "atk": 132,
+        "def": 77,
+        "spa": 62,
+        "spd": 67,
+        "spe": 43
+      },
       "moveTypes": [
         "ice",
         "fighting",
@@ -5742,6 +8340,11 @@
         "electric",
         "psychic"
       ],
+      "abilities": [
+        "Hyper Cutter",
+        "Iron Fist",
+        "Anger Point"
+      ],
       "forms": [
         {
           "name": "Mega Crabominable",
@@ -5749,6 +8352,15 @@
             "fighting",
             "ice"
           ],
+          "stats": {
+            "total": 578,
+            "hp": 97,
+            "atk": 157,
+            "def": 122,
+            "spa": 62,
+            "spd": 107,
+            "spe": 33
+          },
           "moveTypes": [
             "ice",
             "fighting",
@@ -5761,18 +8373,12 @@
             "rock",
             "electric",
             "psychic"
+          ],
+          "abilities": [
+            "Iron Fist"
           ]
         }
-      ],
-      "stats": {
-        "total": 478,
-        "hp": 97,
-        "atk": 132,
-        "def": 77,
-        "spa": 62,
-        "spd": 67,
-        "spe": 43
-      }
+      ]
     },
     {
       "id": 745,
@@ -5781,6 +8387,15 @@
       "types": [
         "rock"
       ],
+      "stats": {
+        "total": 487,
+        "hp": 75,
+        "atk": 115,
+        "def": 65,
+        "spa": 55,
+        "spd": 65,
+        "spe": 112
+      },
       "moveTypes": [
         "rock",
         "dark",
@@ -5796,15 +8411,15 @@
         "dragon",
         "ghost"
       ],
-      "stats": {
-        "total": 487,
-        "hp": 75,
-        "atk": 115,
-        "def": 65,
-        "spa": 55,
-        "spd": 65,
-        "spe": 112
-      }
+      "abilities": [
+        "Keen Eye",
+        "Sand Rush",
+        "Steadfast",
+        "Keen Eye",
+        "Vital Spirit",
+        "No Guard",
+        "Tough Claws"
+      ]
     },
     {
       "id": 748,
@@ -5814,6 +8429,15 @@
         "poison",
         "water"
       ],
+      "stats": {
+        "total": 495,
+        "hp": 50,
+        "atk": 63,
+        "def": 152,
+        "spa": 53,
+        "spd": 142,
+        "spe": 35
+      },
       "moveTypes": [
         "poison",
         "dark",
@@ -5825,15 +8449,11 @@
         "ground",
         "rock"
       ],
-      "stats": {
-        "total": 495,
-        "hp": 50,
-        "atk": 63,
-        "def": 152,
-        "spa": 53,
-        "spd": 142,
-        "spe": 35
-      }
+      "abilities": [
+        "Merciless",
+        "Limber",
+        "Regenerator"
+      ]
     },
     {
       "id": 750,
@@ -5841,14 +8461,6 @@
       "nameTW": "重泥挽馬",
       "types": [
         "ground"
-      ],
-      "moveTypes": [
-        "fighting",
-        "normal",
-        "ground",
-        "steel",
-        "dark",
-        "rock"
       ],
       "stats": {
         "total": 500,
@@ -5858,7 +8470,20 @@
         "spa": 55,
         "spd": 85,
         "spe": 35
-      }
+      },
+      "moveTypes": [
+        "fighting",
+        "normal",
+        "ground",
+        "steel",
+        "dark",
+        "rock"
+      ],
+      "abilities": [
+        "Own Tempo",
+        "Stamina",
+        "Inner Focus"
+      ]
     },
     {
       "id": 752,
@@ -5868,6 +8493,15 @@
         "water",
         "bug"
       ],
+      "stats": {
+        "total": 454,
+        "hp": 68,
+        "atk": 70,
+        "def": 92,
+        "spa": 50,
+        "spd": 132,
+        "spe": 42
+      },
       "moveTypes": [
         "dark",
         "ice",
@@ -5878,15 +8512,10 @@
         "psychic",
         "poison"
       ],
-      "stats": {
-        "total": 454,
-        "hp": 68,
-        "atk": 70,
-        "def": 92,
-        "spa": 50,
-        "spd": 132,
-        "spe": 42
-      }
+      "abilities": [
+        "Water Bubble",
+        "Water Absorb"
+      ]
     },
     {
       "id": 758,
@@ -5896,6 +8525,15 @@
         "poison",
         "fire"
       ],
+      "stats": {
+        "total": 480,
+        "hp": 68,
+        "atk": 64,
+        "def": 60,
+        "spa": 111,
+        "spd": 60,
+        "spe": 117
+      },
       "moveTypes": [
         "poison",
         "flying",
@@ -5909,15 +8547,10 @@
         "ghost",
         "grass"
       ],
-      "stats": {
-        "total": 480,
-        "hp": 68,
-        "atk": 64,
-        "def": 60,
-        "spa": 111,
-        "spd": 60,
-        "spe": 117
-      }
+      "abilities": [
+        "Corrosion",
+        "Oblivious"
+      ]
     },
     {
       "id": 763,
@@ -5926,6 +8559,15 @@
       "types": [
         "grass"
       ],
+      "stats": {
+        "total": 510,
+        "hp": 72,
+        "atk": 120,
+        "def": 98,
+        "spa": 50,
+        "spd": 98,
+        "spe": 72
+      },
       "moveTypes": [
         "flying",
         "grass",
@@ -5937,15 +8579,11 @@
         "bug",
         "psychic"
       ],
-      "stats": {
-        "total": 510,
-        "hp": 72,
-        "atk": 120,
-        "def": 98,
-        "spa": 50,
-        "spd": 98,
-        "spe": 72
-      }
+      "abilities": [
+        "Leaf Guard",
+        "Queenly Majesty",
+        "Sweet Veil"
+      ]
     },
     {
       "id": 765,
@@ -5955,6 +8593,15 @@
         "normal",
         "psychic"
       ],
+      "stats": {
+        "total": 490,
+        "hp": 90,
+        "atk": 60,
+        "def": 80,
+        "spa": 90,
+        "spd": 110,
+        "spe": 60
+      },
       "moveTypes": [
         "normal",
         "fighting",
@@ -5967,15 +8614,11 @@
         "rock",
         "ghost"
       ],
-      "stats": {
-        "total": 490,
-        "hp": 90,
-        "atk": 60,
-        "def": 80,
-        "spa": 90,
-        "spd": 110,
-        "spe": 60
-      }
+      "abilities": [
+        "Inner Focus",
+        "Telepathy",
+        "Symbiosis"
+      ]
     },
     {
       "id": 766,
@@ -5984,6 +8627,15 @@
       "types": [
         "fighting"
       ],
+      "stats": {
+        "total": 490,
+        "hp": 100,
+        "atk": 120,
+        "def": 90,
+        "spa": 40,
+        "spd": 60,
+        "spe": 80
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -5999,15 +8651,10 @@
         "ghost",
         "bug"
       ],
-      "stats": {
-        "total": 490,
-        "hp": 100,
-        "atk": 120,
-        "def": 90,
-        "spa": 40,
-        "spd": 60,
-        "spe": 80
-      }
+      "abilities": [
+        "Receiver",
+        "Defiant"
+      ]
     },
     {
       "id": 778,
@@ -6017,6 +8664,15 @@
         "ghost",
         "fairy"
       ],
+      "stats": {
+        "total": 476,
+        "hp": 55,
+        "atk": 90,
+        "def": 80,
+        "spa": 50,
+        "spd": 105,
+        "spe": 96
+      },
       "moveTypes": [
         "dark",
         "fire",
@@ -6029,15 +8685,9 @@
         "psychic",
         "electric"
       ],
-      "stats": {
-        "total": 476,
-        "hp": 55,
-        "atk": 90,
-        "def": 80,
-        "spa": 50,
-        "spd": 105,
-        "spe": 96
-      }
+      "abilities": [
+        "Disguise"
+      ]
     },
     {
       "id": 780,
@@ -6047,6 +8697,15 @@
         "normal",
         "dragon"
       ],
+      "stats": {
+        "total": 485,
+        "hp": 78,
+        "atk": 60,
+        "def": 85,
+        "spa": 135,
+        "spd": 91,
+        "spe": 36
+      },
       "moveTypes": [
         "ice",
         "normal",
@@ -6065,6 +8724,11 @@
         "steel",
         "electric"
       ],
+      "abilities": [
+        "Berserk",
+        "Sap Sipper",
+        "Cloud Nine"
+      ],
       "forms": [
         {
           "name": "Mega Drampa",
@@ -6072,6 +8736,15 @@
             "normal",
             "dragon"
           ],
+          "stats": {
+            "total": 585,
+            "hp": 78,
+            "atk": 85,
+            "def": 110,
+            "spa": 160,
+            "spd": 116,
+            "spe": 36
+          },
           "moveTypes": [
             "ice",
             "normal",
@@ -6089,18 +8762,12 @@
             "ghost",
             "steel",
             "electric"
+          ],
+          "abilities": [
+            "Berserk"
           ]
         }
-      ],
-      "stats": {
-        "total": 485,
-        "hp": 78,
-        "atk": 60,
-        "def": 85,
-        "spa": 135,
-        "spd": 91,
-        "spe": 36
-      }
+      ]
     },
     {
       "id": 784,
@@ -6110,6 +8777,15 @@
         "dragon",
         "fighting"
       ],
+      "stats": {
+        "total": 600,
+        "hp": 75,
+        "atk": 110,
+        "def": 125,
+        "spa": 100,
+        "spd": 105,
+        "spe": 85
+      },
       "moveTypes": [
         "flying",
         "fighting",
@@ -6126,15 +8802,11 @@
         "electric",
         "bug"
       ],
-      "stats": {
-        "total": 600,
-        "hp": 75,
-        "atk": 110,
-        "def": 125,
-        "spa": 100,
-        "spd": 105,
-        "spe": 85
-      }
+      "abilities": [
+        "Bulletproof",
+        "Soundproof",
+        "Overcoat"
+      ]
     },
     {
       "id": 823,
@@ -6144,14 +8816,6 @@
         "flying",
         "steel"
       ],
-      "moveTypes": [
-        "flying",
-        "dark",
-        "fighting",
-        "normal",
-        "steel",
-        "bug"
-      ],
       "stats": {
         "total": 495,
         "hp": 98,
@@ -6160,7 +8824,20 @@
         "spa": 53,
         "spd": 85,
         "spe": 67
-      }
+      },
+      "moveTypes": [
+        "flying",
+        "dark",
+        "fighting",
+        "normal",
+        "steel",
+        "bug"
+      ],
+      "abilities": [
+        "Pressure",
+        "Unnerve",
+        "Mirror Armor"
+      ]
     },
     {
       "id": 841,
@@ -6170,6 +8847,15 @@
         "grass",
         "dragon"
       ],
+      "stats": {
+        "total": 485,
+        "hp": 70,
+        "atk": 110,
+        "def": 80,
+        "spa": 95,
+        "spd": 60,
+        "spe": 70
+      },
       "moveTypes": [
         "poison",
         "flying",
@@ -6180,15 +8866,11 @@
         "bug",
         "dark"
       ],
-      "stats": {
-        "total": 485,
-        "hp": 70,
-        "atk": 110,
-        "def": 80,
-        "spa": 95,
-        "spd": 60,
-        "spe": 70
-      }
+      "abilities": [
+        "Ripen",
+        "Gluttony",
+        "Hustle"
+      ]
     },
     {
       "id": 842,
@@ -6198,6 +8880,15 @@
         "grass",
         "dragon"
       ],
+      "stats": {
+        "total": 485,
+        "hp": 110,
+        "atk": 85,
+        "def": 80,
+        "spa": 100,
+        "spd": 80,
+        "spe": 30
+      },
       "moveTypes": [
         "grass",
         "fighting",
@@ -6209,15 +8900,11 @@
         "dark",
         "psychic"
       ],
-      "stats": {
-        "total": 485,
-        "hp": 110,
-        "atk": 85,
-        "def": 80,
-        "spa": 100,
-        "spd": 80,
-        "spe": 30
-      }
+      "abilities": [
+        "Ripen",
+        "Gluttony",
+        "Thick Fat"
+      ]
     },
     {
       "id": 844,
@@ -6226,6 +8913,15 @@
       "types": [
         "ground"
       ],
+      "stats": {
+        "total": 510,
+        "hp": 72,
+        "atk": 107,
+        "def": 125,
+        "spa": 65,
+        "spd": 70,
+        "spe": 71
+      },
       "moveTypes": [
         "poison",
         "fighting",
@@ -6241,15 +8937,11 @@
         "electric",
         "psychic"
       ],
-      "stats": {
-        "total": 510,
-        "hp": 72,
-        "atk": 107,
-        "def": 125,
-        "spa": 65,
-        "spd": 70,
-        "spe": 71
-      }
+      "abilities": [
+        "Sand Spit",
+        "Shed Skin",
+        "Sand Veil"
+      ]
     },
     {
       "id": 855,
@@ -6257,13 +8949,6 @@
       "nameTW": "怖思壺",
       "types": [
         "ghost"
-      ],
-      "moveTypes": [
-        "dark",
-        "normal",
-        "grass",
-        "ghost",
-        "psychic"
       ],
       "stats": {
         "total": 508,
@@ -6273,7 +8958,18 @@
         "spa": 134,
         "spd": 114,
         "spe": 70
-      }
+      },
+      "moveTypes": [
+        "dark",
+        "normal",
+        "grass",
+        "ghost",
+        "psychic"
+      ],
+      "abilities": [
+        "Weak Armor",
+        "Cursed Body"
+      ]
     },
     {
       "id": 858,
@@ -6283,6 +8979,15 @@
         "psychic",
         "fairy"
       ],
+      "stats": {
+        "total": 510,
+        "hp": 57,
+        "atk": 90,
+        "def": 95,
+        "spa": 136,
+        "spd": 103,
+        "spe": 29
+      },
       "moveTypes": [
         "dark",
         "fairy",
@@ -6293,15 +8998,48 @@
         "electric",
         "ghost"
       ],
+      "abilities": [
+        "Healer",
+        "Anticipation",
+        "Magic Bounce"
+      ]
+    },
+    {
+      "id": 861,
+      "name": "Grimmsnarl",
+      "nameTW": "長毛巨魔",
+      "types": [
+        "dark",
+        "fairy"
+      ],
       "stats": {
         "total": 510,
-        "hp": 57,
-        "atk": 90,
-        "def": 95,
-        "spa": 136,
-        "spd": 103,
-        "spe": 29
-      }
+        "hp": 95,
+        "atk": 120,
+        "def": 65,
+        "spa": 95,
+        "spd": 75,
+        "spe": 60
+      },
+      "moveTypes": [
+        "dark",
+        "fighting",
+        "normal",
+        "fire",
+        "water",
+        "fairy",
+        "ice",
+        "bug",
+        "grass",
+        "ghost",
+        "ground",
+        "electric"
+      ],
+      "abilities": [
+        "Prankster",
+        "Frisk",
+        "Pickpocket"
+      ]
     },
     {
       "id": 866,
@@ -6311,6 +9049,15 @@
         "ice",
         "psychic"
       ],
+      "stats": {
+        "total": 520,
+        "hp": 80,
+        "atk": 85,
+        "def": 75,
+        "spa": 110,
+        "spd": 100,
+        "spe": 70
+      },
       "moveTypes": [
         "ice",
         "normal",
@@ -6324,15 +9071,11 @@
         "ground",
         "electric"
       ],
-      "stats": {
-        "total": 520,
-        "hp": 80,
-        "atk": 85,
-        "def": 75,
-        "spa": 110,
-        "spd": 100,
-        "spe": 70
-      }
+      "abilities": [
+        "Tangled Feet",
+        "Screen Cleaner",
+        "Ice Body"
+      ]
     },
     {
       "id": 867,
@@ -6342,6 +9085,15 @@
         "ground",
         "ghost"
       ],
+      "stats": {
+        "total": 483,
+        "hp": 58,
+        "atk": 95,
+        "def": 145,
+        "spa": 50,
+        "spd": 105,
+        "spe": 30
+      },
       "moveTypes": [
         "fighting",
         "dark",
@@ -6353,15 +9105,9 @@
         "psychic",
         "rock"
       ],
-      "stats": {
-        "total": 483,
-        "hp": 58,
-        "atk": 95,
-        "def": 145,
-        "spa": 50,
-        "spd": 105,
-        "spe": 30
-      }
+      "abilities": [
+        "Wandering Spirit"
+      ]
     },
     {
       "id": 869,
@@ -6369,15 +9115,6 @@
       "nameTW": "霜奶仙",
       "types": [
         "fairy"
-      ],
-      "moveTypes": [
-        "fairy",
-        "fighting",
-        "normal",
-        "grass",
-        "dark",
-        "fire",
-        "psychic"
       ],
       "stats": {
         "total": 495,
@@ -6387,7 +9124,85 @@
         "spa": 110,
         "spd": 121,
         "spe": 64
-      }
+      },
+      "moveTypes": [
+        "fairy",
+        "fighting",
+        "normal",
+        "grass",
+        "dark",
+        "fire",
+        "psychic"
+      ],
+      "abilities": [
+        "Sweet Veil",
+        "Aroma Veil"
+      ]
+    },
+    {
+      "id": 870,
+      "name": "Falinks",
+      "nameTW": "列陣兵",
+      "types": [
+        "fighting"
+      ],
+      "stats": {
+        "total": 470,
+        "hp": 65,
+        "atk": 100,
+        "def": 100,
+        "spa": 70,
+        "spd": 60,
+        "spe": 75
+      },
+      "moveTypes": [
+        "dark",
+        "fighting",
+        "normal",
+        "bug",
+        "ground",
+        "steel",
+        "poison",
+        "rock",
+        "grass",
+        "psychic"
+      ],
+      "abilities": [
+        "Battle Armor",
+        "Defiant"
+      ],
+      "forms": [
+        {
+          "name": "Mega Falinks",
+          "types": [
+            "fighting"
+          ],
+          "stats": {
+            "total": 570,
+            "hp": 65,
+            "atk": 135,
+            "def": 135,
+            "spa": 70,
+            "spd": 65,
+            "spe": 100
+          },
+          "moveTypes": [
+            "dark",
+            "fighting",
+            "normal",
+            "bug",
+            "ground",
+            "steel",
+            "poison",
+            "rock",
+            "grass",
+            "psychic"
+          ],
+          "abilities": [
+            "Defiant"
+          ]
+        }
+      ]
     },
     {
       "id": 877,
@@ -6397,6 +9212,15 @@
         "electric",
         "dark"
       ],
+      "stats": {
+        "total": 436,
+        "hp": 58,
+        "atk": 95,
+        "def": 58,
+        "spa": 70,
+        "spd": 58,
+        "spe": 97
+      },
       "moveTypes": [
         "dark",
         "electric",
@@ -6409,15 +9233,9 @@
         "psychic",
         "ground"
       ],
-      "stats": {
-        "total": 436,
-        "hp": 58,
-        "atk": 95,
-        "def": 58,
-        "spa": 70,
-        "spd": 58,
-        "spe": 97
-      }
+      "abilities": [
+        "Hunger Switch"
+      ]
     },
     {
       "id": 887,
@@ -6427,6 +9245,15 @@
         "dragon",
         "ghost"
       ],
+      "stats": {
+        "total": 600,
+        "hp": 88,
+        "atk": 120,
+        "def": 75,
+        "spa": 100,
+        "spd": 75,
+        "spe": 142
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -6441,15 +9268,11 @@
         "steel",
         "electric"
       ],
-      "stats": {
-        "total": 600,
-        "hp": 88,
-        "atk": 120,
-        "def": 75,
-        "spa": 100,
-        "spd": 75,
-        "spe": 142
-      }
+      "abilities": [
+        "Clear Body",
+        "Infiltrator",
+        "Cursed Body"
+      ]
     },
     {
       "id": 899,
@@ -6459,6 +9282,15 @@
         "normal",
         "psychic"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 103,
+        "atk": 105,
+        "def": 72,
+        "spa": 105,
+        "spd": 75,
+        "spe": 65
+      },
       "moveTypes": [
         "dark",
         "normal",
@@ -6469,15 +9301,11 @@
         "bug",
         "ghost"
       ],
-      "stats": {
-        "total": 525,
-        "hp": 103,
-        "atk": 105,
-        "def": 72,
-        "spa": 105,
-        "spd": 75,
-        "spe": 65
-      }
+      "abilities": [
+        "Intimidate",
+        "Frisk",
+        "Sap Sipper"
+      ]
     },
     {
       "id": 900,
@@ -6487,6 +9315,15 @@
         "bug",
         "rock"
       ],
+      "stats": {
+        "total": 500,
+        "hp": 70,
+        "atk": 135,
+        "def": 95,
+        "spa": 45,
+        "spd": 70,
+        "spe": 85
+      },
       "moveTypes": [
         "flying",
         "rock",
@@ -6496,15 +9333,11 @@
         "normal",
         "grass"
       ],
-      "stats": {
-        "total": 500,
-        "hp": 70,
-        "atk": 135,
-        "def": 95,
-        "spa": 45,
-        "spd": 70,
-        "spe": 85
-      }
+      "abilities": [
+        "Swarm",
+        "Sheer Force",
+        "Sharpness"
+      ]
     },
     {
       "id": 902,
@@ -6514,6 +9347,15 @@
         "water",
         "ghost"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 120,
+        "atk": 112,
+        "def": 65,
+        "spa": 80,
+        "spd": 75,
+        "spe": 78
+      },
       "moveTypes": [
         "water",
         "dark",
@@ -6525,15 +9367,11 @@
         "dragon",
         "psychic"
       ],
-      "stats": {
-        "total": 530,
-        "hp": 120,
-        "atk": 112,
-        "def": 65,
-        "spa": 80,
-        "spd": 75,
-        "spe": 78
-      }
+      "abilities": [
+        "Swift Swim",
+        "Adaptability",
+        "Mold Breaker"
+      ]
     },
     {
       "id": 903,
@@ -6543,6 +9381,15 @@
         "fighting",
         "poison"
       ],
+      "stats": {
+        "total": 510,
+        "hp": 80,
+        "atk": 130,
+        "def": 60,
+        "spa": 40,
+        "spd": 80,
+        "spe": 120
+      },
       "moveTypes": [
         "poison",
         "flying",
@@ -6556,15 +9403,47 @@
         "ghost",
         "bug"
       ],
+      "abilities": [
+        "Pressure",
+        "Unburden",
+        "Poison Touch"
+      ]
+    },
+    {
+      "id": 904,
+      "name": "Overqwil",
+      "nameTW": "萬針魚",
+      "types": [
+        "dark",
+        "poison"
+      ],
       "stats": {
         "total": 510,
-        "hp": 80,
-        "atk": 130,
-        "def": 60,
-        "spa": 40,
-        "spd": 80,
-        "spe": 120
-      }
+        "hp": 85,
+        "atk": 115,
+        "def": 95,
+        "spa": 65,
+        "spd": 65,
+        "spe": 85
+      },
+      "moveTypes": [
+        "poison",
+        "water",
+        "dark",
+        "ice",
+        "normal",
+        "bug",
+        "steel",
+        "ghost",
+        "ground",
+        "fighting",
+        "dragon"
+      ],
+      "abilities": [
+        "Poison Point",
+        "Swift Swim",
+        "Intimidate"
+      ]
     },
     {
       "id": 908,
@@ -6574,6 +9453,15 @@
         "grass",
         "dark"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 76,
+        "atk": 110,
+        "def": 70,
+        "spa": 81,
+        "spd": 70,
+        "spe": 123
+      },
       "moveTypes": [
         "flying",
         "fighting",
@@ -6589,15 +9477,10 @@
         "electric",
         "ice"
       ],
-      "stats": {
-        "total": 530,
-        "hp": 76,
-        "atk": 110,
-        "def": 70,
-        "spa": 81,
-        "spd": 70,
-        "spe": 123
-      }
+      "abilities": [
+        "Overgrow",
+        "Protean"
+      ]
     },
     {
       "id": 911,
@@ -6607,6 +9490,15 @@
         "fire",
         "ghost"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 104,
+        "atk": 75,
+        "def": 100,
+        "spa": 110,
+        "spd": 75,
+        "spe": 66
+      },
       "moveTypes": [
         "fairy",
         "poison",
@@ -6620,15 +9512,10 @@
         "electric",
         "psychic"
       ],
-      "stats": {
-        "total": 530,
-        "hp": 104,
-        "atk": 75,
-        "def": 100,
-        "spa": 110,
-        "spd": 75,
-        "spe": 66
-      }
+      "abilities": [
+        "Blaze",
+        "Unaware"
+      ]
     },
     {
       "id": 914,
@@ -6638,6 +9525,15 @@
         "water",
         "fighting"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 85,
+        "atk": 120,
+        "def": 80,
+        "spa": 85,
+        "spd": 75,
+        "spe": 85
+      },
       "moveTypes": [
         "flying",
         "water",
@@ -6647,15 +9543,10 @@
         "ice",
         "bug"
       ],
-      "stats": {
-        "total": 530,
-        "hp": 85,
-        "atk": 120,
-        "def": 80,
-        "spa": 85,
-        "spd": 75,
-        "spe": 85
-      }
+      "abilities": [
+        "Torrent",
+        "Moxie"
+      ]
     },
     {
       "id": 925,
@@ -6664,6 +9555,15 @@
       "types": [
         "normal"
       ],
+      "stats": {
+        "total": 470,
+        "hp": 74,
+        "atk": 75,
+        "def": 70,
+        "spa": 65,
+        "spd": 75,
+        "spe": 111
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -6676,15 +9576,11 @@
         "ghost",
         "bug"
       ],
-      "stats": {
-        "total": 470,
-        "hp": 74,
-        "atk": 75,
-        "def": 70,
-        "spa": 65,
-        "spd": 75,
-        "spe": 111
-      }
+      "abilities": [
+        "Friend Guard",
+        "Cheek Pouch",
+        "Technician"
+      ]
     },
     {
       "id": 934,
@@ -6693,6 +9589,15 @@
       "types": [
         "rock"
       ],
+      "stats": {
+        "total": 500,
+        "hp": 100,
+        "atk": 100,
+        "def": 130,
+        "spa": 45,
+        "spd": 90,
+        "spe": 35
+      },
       "moveTypes": [
         "rock",
         "ice",
@@ -6705,15 +9610,11 @@
         "electric",
         "psychic"
       ],
-      "stats": {
-        "total": 500,
-        "hp": 100,
-        "atk": 100,
-        "def": 130,
-        "spa": 45,
-        "spd": 90,
-        "spe": 35
-      }
+      "abilities": [
+        "Purifying Salt",
+        "Sturdy",
+        "Clear Body"
+      ]
     },
     {
       "id": 936,
@@ -6723,6 +9624,15 @@
         "fire",
         "psychic"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 85,
+        "atk": 60,
+        "def": 100,
+        "spa": 125,
+        "spd": 80,
+        "spe": 75
+      },
       "moveTypes": [
         "poison",
         "fire",
@@ -6737,15 +9647,10 @@
         "ghost",
         "ground"
       ],
-      "stats": {
-        "total": 525,
-        "hp": 85,
-        "atk": 60,
-        "def": 100,
-        "spa": 125,
-        "spd": 80,
-        "spe": 75
-      }
+      "abilities": [
+        "Flash Fire",
+        "Weak Armor"
+      ]
     },
     {
       "id": 937,
@@ -6755,6 +9660,15 @@
         "fire",
         "ghost"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 75,
+        "atk": 125,
+        "def": 80,
+        "spa": 60,
+        "spd": 100,
+        "spe": 85
+      },
       "moveTypes": [
         "fire",
         "fighting",
@@ -6768,15 +9682,10 @@
         "grass",
         "bug"
       ],
-      "stats": {
-        "total": 525,
-        "hp": 75,
-        "atk": 125,
-        "def": 80,
-        "spa": 60,
-        "spd": 100,
-        "spe": 85
-      }
+      "abilities": [
+        "Flash Fire",
+        "Weak Armor"
+      ]
     },
     {
       "id": 939,
@@ -6784,14 +9693,6 @@
       "nameTW": "電肚蛙",
       "types": [
         "electric"
-      ],
-      "moveTypes": [
-        "poison",
-        "electric",
-        "water",
-        "normal",
-        "ground",
-        "dark"
       ],
       "stats": {
         "total": 495,
@@ -6801,7 +9702,20 @@
         "spa": 103,
         "spd": 83,
         "spe": 45
-      }
+      },
+      "moveTypes": [
+        "poison",
+        "electric",
+        "water",
+        "normal",
+        "ground",
+        "dark"
+      ],
+      "abilities": [
+        "Electromorphosis",
+        "Static",
+        "Damp"
+      ]
     },
     {
       "id": 952,
@@ -6811,6 +9725,15 @@
         "grass",
         "fire"
       ],
+      "stats": {
+        "total": 486,
+        "hp": 65,
+        "atk": 108,
+        "def": 65,
+        "spa": 108,
+        "spd": 65,
+        "spe": 75
+      },
       "moveTypes": [
         "dark",
         "grass",
@@ -6820,6 +9743,11 @@
         "electric",
         "psychic"
       ],
+      "abilities": [
+        "Chlorophyll",
+        "Insomnia",
+        "Moody"
+      ],
       "forms": [
         {
           "name": "Mega Scovillain",
@@ -6827,6 +9755,15 @@
             "grass",
             "fire"
           ],
+          "stats": {
+            "total": 586,
+            "hp": 65,
+            "atk": 138,
+            "def": 85,
+            "spa": 138,
+            "spd": 85,
+            "spe": 75
+          },
           "moveTypes": [
             "dark",
             "grass",
@@ -6835,18 +9772,12 @@
             "ground",
             "electric",
             "psychic"
+          ],
+          "abilities": [
+            "Spicy Spray"
           ]
         }
-      ],
-      "stats": {
-        "total": 486,
-        "hp": 65,
-        "atk": 108,
-        "def": 65,
-        "spa": 108,
-        "spd": 65,
-        "spe": 75
-      }
+      ]
     },
     {
       "id": 956,
@@ -6855,6 +9786,15 @@
       "types": [
         "psychic"
       ],
+      "stats": {
+        "total": 481,
+        "hp": 95,
+        "atk": 60,
+        "def": 60,
+        "spa": 101,
+        "spd": 60,
+        "spe": 105
+      },
       "moveTypes": [
         "flying",
         "normal",
@@ -6868,15 +9808,11 @@
         "ground",
         "bug"
       ],
-      "stats": {
-        "total": 481,
-        "hp": 95,
-        "atk": 60,
-        "def": 60,
-        "spa": 101,
-        "spd": 60,
-        "spe": 105
-      }
+      "abilities": [
+        "Opportunist",
+        "Frisk",
+        "Speed Boost"
+      ]
     },
     {
       "id": 959,
@@ -6886,6 +9822,15 @@
         "fairy",
         "steel"
       ],
+      "stats": {
+        "total": 506,
+        "hp": 85,
+        "atk": 75,
+        "def": 77,
+        "spa": 70,
+        "spd": 105,
+        "spe": 94
+      },
       "moveTypes": [
         "fighting",
         "dark",
@@ -6898,15 +9843,11 @@
         "rock",
         "grass"
       ],
-      "stats": {
-        "total": 506,
-        "hp": 85,
-        "atk": 75,
-        "def": 77,
-        "spa": 70,
-        "spd": 105,
-        "spe": 94
-      }
+      "abilities": [
+        "Mold Breaker",
+        "Own Tempo",
+        "Pickpocket"
+      ]
     },
     {
       "id": 964,
@@ -6915,6 +9856,15 @@
       "types": [
         "water"
       ],
+      "stats": {
+        "total": 457,
+        "hp": 100,
+        "atk": 70,
+        "def": 72,
+        "spa": 53,
+        "spd": 62,
+        "spe": 100
+      },
       "moveTypes": [
         "flying",
         "water",
@@ -6928,15 +9878,9 @@
         "dragon",
         "psychic"
       ],
-      "stats": {
-        "total": 457,
-        "hp": 100,
-        "atk": 70,
-        "def": 72,
-        "spa": 53,
-        "spd": 62,
-        "spe": 100
-      }
+      "abilities": [
+        "Zero to Hero"
+      ]
     },
     {
       "id": 968,
@@ -6944,13 +9888,6 @@
       "nameTW": "拖拖蚓",
       "types": [
         "steel"
-      ],
-      "moveTypes": [
-        "fighting",
-        "normal",
-        "ground",
-        "steel",
-        "rock"
       ],
       "stats": {
         "total": 480,
@@ -6960,7 +9897,18 @@
         "spa": 60,
         "spd": 55,
         "spe": 65
-      }
+      },
+      "moveTypes": [
+        "fighting",
+        "normal",
+        "ground",
+        "steel",
+        "rock"
+      ],
+      "abilities": [
+        "Earth Eater",
+        "Sand Veil"
+      ]
     },
     {
       "id": 970,
@@ -6970,6 +9918,15 @@
         "rock",
         "poison"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 83,
+        "atk": 55,
+        "def": 90,
+        "spa": 130,
+        "spd": 81,
+        "spe": 86
+      },
       "moveTypes": [
         "poison",
         "rock",
@@ -6979,6 +9936,10 @@
         "normal",
         "steel"
       ],
+      "abilities": [
+        "Toxic Debris",
+        "Corrosion"
+      ],
       "forms": [
         {
           "name": "Mega Glimmora",
@@ -6986,6 +9947,15 @@
             "rock",
             "poison"
           ],
+          "stats": {
+            "total": 625,
+            "hp": 83,
+            "atk": 90,
+            "def": 105,
+            "spa": 150,
+            "spd": 96,
+            "spe": 101
+          },
           "moveTypes": [
             "poison",
             "rock",
@@ -6994,18 +9964,84 @@
             "grass",
             "normal",
             "steel"
+          ],
+          "abilities": [
+            "Adaptability"
           ]
         }
+      ]
+    },
+    {
+      "id": 972,
+      "name": "Houndstone",
+      "nameTW": "墓揚犬",
+      "types": [
+        "ghost"
       ],
       "stats": {
-        "total": 525,
-        "hp": 83,
-        "atk": 55,
-        "def": 90,
-        "spa": 130,
-        "spd": 81,
-        "spe": 86
-      }
+        "total": 488,
+        "hp": 72,
+        "atk": 101,
+        "def": 100,
+        "spa": 50,
+        "spd": 97,
+        "spe": 68
+      },
+      "moveTypes": [
+        "dark",
+        "fighting",
+        "ground",
+        "normal",
+        "fire",
+        "ghost",
+        "ice",
+        "fairy",
+        "psychic",
+        "electric"
+      ],
+      "abilities": [
+        "Sand Rush",
+        "Fluffy"
+      ]
+    },
+    {
+      "id": 979,
+      "name": "Annihilape",
+      "nameTW": "棄世猴",
+      "types": [
+        "fighting",
+        "ghost"
+      ],
+      "stats": {
+        "total": 535,
+        "hp": 110,
+        "atk": 115,
+        "def": 80,
+        "spa": 50,
+        "spd": 90,
+        "spe": 90
+      },
+      "moveTypes": [
+        "flying",
+        "dark",
+        "normal",
+        "fighting",
+        "ground",
+        "fire",
+        "poison",
+        "ice",
+        "ghost",
+        "dragon",
+        "rock",
+        "grass",
+        "electric",
+        "bug"
+      ],
+      "abilities": [
+        "Vital Spirit",
+        "Inner Focus",
+        "Defiant"
+      ]
     },
     {
       "id": 981,
@@ -7015,6 +10051,15 @@
         "normal",
         "psychic"
       ],
+      "stats": {
+        "total": 520,
+        "hp": 120,
+        "atk": 90,
+        "def": 70,
+        "spa": 110,
+        "spd": 70,
+        "spe": 60
+      },
       "moveTypes": [
         "dark",
         "normal",
@@ -7027,15 +10072,11 @@
         "fighting",
         "ghost"
       ],
-      "stats": {
-        "total": 520,
-        "hp": 120,
-        "atk": 90,
-        "def": 70,
-        "spa": 110,
-        "spd": 70,
-        "spe": 60
-      }
+      "abilities": [
+        "Cud Chew",
+        "Armor Tail",
+        "Sap Sipper"
+      ]
     },
     {
       "id": 983,
@@ -7045,6 +10086,15 @@
         "dark",
         "steel"
       ],
+      "stats": {
+        "total": 550,
+        "hp": 100,
+        "atk": 135,
+        "def": 120,
+        "spa": 60,
+        "spd": 85,
+        "spe": 50
+      },
       "moveTypes": [
         "flying",
         "dark",
@@ -7059,15 +10109,44 @@
         "bug",
         "psychic"
       ],
+      "abilities": [
+        "Defiant",
+        "Supreme Overlord",
+        "Pressure"
+      ]
+    },
+    {
+      "id": 1000,
+      "name": "Gholdengo",
+      "nameTW": "賽富豪",
+      "types": [
+        "steel",
+        "ghost"
+      ],
       "stats": {
         "total": 550,
-        "hp": 100,
-        "atk": 135,
-        "def": 120,
-        "spa": 60,
-        "spd": 85,
-        "spe": 50
-      }
+        "hp": 87,
+        "atk": 60,
+        "def": 95,
+        "spa": 133,
+        "spd": 91,
+        "spe": 84
+      },
+      "moveTypes": [
+        "electric",
+        "fairy",
+        "steel",
+        "dark",
+        "fighting",
+        "normal",
+        "ghost",
+        "rock",
+        "psychic",
+        "water"
+      ],
+      "abilities": [
+        "Good as Gold"
+      ]
     },
     {
       "id": 1013,
@@ -7077,13 +10156,6 @@
         "grass",
         "ghost"
       ],
-      "moveTypes": [
-        "grass",
-        "dark",
-        "ghost",
-        "normal",
-        "water"
-      ],
       "stats": {
         "total": 508,
         "hp": 71,
@@ -7092,7 +10164,18 @@
         "spa": 121,
         "spd": 80,
         "spe": 70
-      }
+      },
+      "moveTypes": [
+        "grass",
+        "dark",
+        "ghost",
+        "normal",
+        "water"
+      ],
+      "abilities": [
+        "Hospitality",
+        "Heatproof"
+      ]
     },
     {
       "id": 1018,
@@ -7102,6 +10185,15 @@
         "steel",
         "dragon"
       ],
+      "stats": {
+        "total": 600,
+        "hp": 90,
+        "atk": 105,
+        "def": 130,
+        "spa": 125,
+        "spd": 65,
+        "spe": 85
+      },
       "moveTypes": [
         "fighting",
         "normal",
@@ -7114,15 +10206,11 @@
         "psychic",
         "grass"
       ],
-      "stats": {
-        "total": 600,
-        "hp": 90,
-        "atk": 105,
-        "def": 130,
-        "spa": 125,
-        "spd": 65,
-        "spe": 85
-      }
+      "abilities": [
+        "Stamina",
+        "Sturdy",
+        "Stalwart"
+      ]
     },
     {
       "id": 1019,
@@ -7132,6 +10220,15 @@
         "grass",
         "dragon"
       ],
+      "stats": {
+        "total": 540,
+        "hp": 106,
+        "atk": 80,
+        "def": 110,
+        "spa": 120,
+        "spd": 80,
+        "spe": 44
+      },
       "moveTypes": [
         "fighting",
         "normal",
@@ -7143,22 +10240,18 @@
         "water",
         "dark"
       ],
-      "stats": {
-        "total": 540,
-        "hp": 106,
-        "atk": 80,
-        "def": 110,
-        "spa": 120,
-        "spd": 80,
-        "spe": 44
-      }
+      "abilities": [
+        "Supersweet Syrup",
+        "Regenerator",
+        "Sticky Hold"
+      ]
     }
   ],
   "meta": {
     "source": "serebii.net + pokeapi.co",
-    "fetchedAt": "2026-04-13",
+    "fetchedAt": "2026-07-04",
     "gameVersion": "Pokémon Champions",
-    "totalBase": 186,
-    "totalWithForms": 258
+    "totalBase": 208,
+    "totalWithForms": 296
   }
 }
