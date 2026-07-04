@@ -1,5 +1,18 @@
 # Pokex 更新日誌
 
+## v2.2 — 對應 Regulation M-B（資料整合）
+
+在既有特性系統之上，補齊《Pokémon Champions》賽制 **M-B**（2026/6/17 起）的名單與資料。
+
+- 🆕 **可用寶可夢 186 → 208 種、Mega 進化 59 → 75 個**（連同各形態共 301 筆）。
+  - 新增蜥蜴王、火炎獅、賽富豪、列陣兵… 22 種，以及 Mega 麻麻鰻魚王、Mega 火炎獅、Mega 雷丘 X/Y… 16 個新 Mega。
+- 🐛 **修正爬蟲遺漏新寶可夢**：Serebii 以 `class="fooben"` 標記新登場寶可夢，舊版 `fetch-champions-data.js` 只讀 `fooinfo` 而全數略過（已修正並帶入）。
+- ✅ **補上 Mega 形態種族值**：先前 Mega／部分形態沒有種族值，現逐形態抓取（含洛托姆 5 種家電型態）。
+- 🆕 **特性資料補齊**：`data/abilities.json` 由 186 → 200 筆，新增《Champions》限定特性 **電鰻上升（Eelevate）**、**火焰鬃毛（Fire Mane）** 等；`ABILITY_EFFECTS` 加入 Eelevate → 地面免疫。
+- 🔧 **資料管線**：`fetch-champions-data.js`（Serebii，含 fooben 修正）→ `normalize-abilities.js`（特性字串轉 `{id,isHidden,slot}` 並驗證 `abilities.json` 對應）。PokeAPI 沒有的 Champions 限定特性於 `abilities.json` 手動維護。
+
+> 註：特性只建模「改變屬性相剋」的免疫／減傷；道具（M-B 新道具）未追蹤。
+
 ## 最新更新 v2.0
 
 ### 移除功能

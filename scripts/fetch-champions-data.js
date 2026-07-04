@@ -109,9 +109,17 @@ async function fetchPokemonList() {
   const html = await fetchWithRetry(POKEMON_LIST_URL);
 
   // Structure: <td class="fooinfo"> #0003 </td> ... <a href="...">Name<br /></a> ... type gifs
-  // Use a more flexible regex that handles the nested table and <br /> in name
-  const rowRegex =
-    /<td[^>]*class="fooinfo"[^>]*>\s*#(\d+)\s*<\/td>\s*<td[^>]*class="fooinfo"[^>]*>[\s\S]*?<\/td>\s*<td[^>]*class="fooinfo"[^>]*>\s*<a\s+href="([^"]*)"[^>]*>([\s\S]*?)<\/a>\s*<\/td>\s*<td[^>]*class="fooinfo"[^>]*>([\s\S]*?)<\/td>/gi;
+  // Newly-added Pokémon (e.g. the Regulation M-B additions) are highlighted with
+  // class "fooben" instead of "fooinfo", so match either class or every new
+  // species/Mega is silently skipped.
+  const cell = '(?:fooinfo|fooben)';
+  const rowRegex = new RegExp(
+    `<td[^>]*class="${cell}"[^>]*>\\s*#(\\d+)\\s*</td>\\s*` +
+      `<td[^>]*class="${cell}"[^>]*>[\\s\\S]*?</td>\\s*` +
+      `<td[^>]*class="${cell}"[^>]*>\\s*<a\\s+href="([^"]*)"[^>]*>([\\s\\S]*?)</a>\\s*</td>\\s*` +
+      `<td[^>]*class="${cell}"[^>]*>([\\s\\S]*?)</td>`,
+    "gi"
+  );
 
   const entries = [];
   let match;
@@ -159,21 +167,46 @@ function groupEntries(entries) {
 
 // ─── Step 3: Fetch moves + stats for each pokemon from detail page ───
 
-function extractBaseStats(html) {
+// A detail page lists every form of the species in order (base first, then
+// each Mega/alternate form), each with its own "Base Stats" table and its own
+// "Abilities" block. These helpers return the per-form data in page order so
+// the assembler can pair section[0] -> base, section[i] -> forms[i-1].
+
+function extractAllStats(html) {
   // Pattern: "Base Stats - Total: 534</td>\n<td ...>78</td><td ...>84</td>..."
   const statsRegex =
-    /Base Stats\s*-\s*Total:\s*(\d+)<\/td>\s*<td[^>]*>(\d+)<\/td>\s*<td[^>]*>(\d+)<\/td>\s*<td[^>]*>(\d+)<\/td>\s*<td[^>]*>(\d+)<\/td>\s*<td[^>]*>(\d+)<\/td>\s*<td[^>]*>(\d+)<\/td>/i;
-  const m = statsRegex.exec(html);
-  if (!m) return null;
-  return {
-    total: parseInt(m[1], 10),
-    hp: parseInt(m[2], 10),
-    atk: parseInt(m[3], 10),
-    def: parseInt(m[4], 10),
-    spa: parseInt(m[5], 10),
-    spd: parseInt(m[6], 10),
-    spe: parseInt(m[7], 10),
-  };
+    /Base Stats\s*-\s*Total:\s*(\d+)<\/td>\s*<td[^>]*>(\d+)<\/td>\s*<td[^>]*>(\d+)<\/td>\s*<td[^>]*>(\d+)<\/td>\s*<td[^>]*>(\d+)<\/td>\s*<td[^>]*>(\d+)<\/td>\s*<td[^>]*>(\d+)<\/td>/gi;
+  const out = [];
+  let m;
+  while ((m = statsRegex.exec(html)) !== null) {
+    out.push({
+      total: parseInt(m[1], 10),
+      hp: parseInt(m[2], 10),
+      atk: parseInt(m[3], 10),
+      def: parseInt(m[4], 10),
+      spa: parseInt(m[5], 10),
+      spd: parseInt(m[6], 10),
+      spe: parseInt(m[7], 10),
+    });
+  }
+  return out;
+}
+
+// Each form's Abilities header cell looks like:
+//   <b>Abilities</b>: <a href="/abilitydex/blaze.shtml"><b>Blaze</b></a> ...
+// Returns an array (one entry per form section, in page order) of ability-name
+// arrays, e.g. [["Blaze","Solar Power"], ["Tough Claws"], ["Drought"]].
+function extractAbilityBlocks(html) {
+  const blockRegex = /<b>Abilities<\/b>:([\s\S]*?)<\/td>/gi;
+  const out = [];
+  let m;
+  while ((m = blockRegex.exec(html)) !== null) {
+    const names = [
+      ...m[1].matchAll(/\/abilitydex\/[a-z0-9-]+\.shtml"[^>]*>\s*<b>([^<]+)<\/b>/gi),
+    ].map((a) => a[1].replace(/&eacute;/gi, "é").trim());
+    out.push(names);
+  }
+  return out;
 }
 
 async function fetchDetailData(detailPath) {
@@ -208,13 +241,14 @@ async function fetchDetailData(detailPath) {
       }
     }
 
-    // Extract base stats
-    const stats = extractBaseStats(html);
+    // Extract per-form stats + abilities (page order: base, then each form)
+    const statsList = extractAllStats(html);
+    const abilitiesList = extractAbilityBlocks(html);
 
-    return { moveTypes: [...moveTypes], stats };
+    return { moveTypes: [...moveTypes], statsList, abilitiesList };
   } catch (e) {
     console.log(`  ⚠️ Failed to fetch detail from ${url}: ${e.message}`);
-    return { moveTypes: [], stats: null };
+    return { moveTypes: [], statsList: [], abilitiesList: [] };
   }
 }
 
@@ -261,16 +295,21 @@ async function main() {
   const uniquePaths = [...allDetailPaths];
   console.log(`🔍 Fetching moves + stats from ${uniquePaths.length} detail pages...\n`);
 
-  // Fetch move types + stats
-  const detailCache = new Map(); // detailPath -> { moveTypes, stats }
+  // Fetch move types + per-form stats/abilities
+  const detailCache = new Map(); // detailPath -> { moveTypes, statsList, abilitiesList }
   for (let i = 0; i < uniquePaths.length; i++) {
     const p = uniquePaths[i];
     const name = p.replace("/pokedex-champions/", "").replace(/\//g, "");
     process.stdout.write(`  [${i + 1}/${uniquePaths.length}] ${name}...`);
     const detail = await fetchDetailData(p);
     detailCache.set(p, detail);
-    const statsStr = detail.stats ? ` stats:${detail.stats.total}` : " no-stats";
-    console.log(` ${detail.moveTypes.length} types${statsStr}`);
+    const statsStr = detail.statsList.length
+      ? ` stats:${detail.statsList.map((s) => s.total).join("/")}`
+      : " no-stats";
+    const abilStr = detail.abilitiesList.length
+      ? ` abil:${detail.abilitiesList.length}`
+      : " no-abil";
+    console.log(` ${detail.moveTypes.length} types${statsStr}${abilStr}`);
     if (i < uniquePaths.length - 1) await sleep(REQUEST_DELAY);
   }
 
@@ -293,7 +332,8 @@ async function main() {
   for (const dexNum of dexNums) {
     const group = grouped.get(dexNum);
     const base = group.base || group.forms[0];
-    const baseDetail = detailCache.get(base.detailPath) || { moveTypes: [], stats: null };
+    const baseDetail =
+      detailCache.get(base.detailPath) || { moveTypes: [], statsList: [], abilitiesList: [] };
     const nameTW = nameCache.get(dexNum) || "";
 
     const entry = {
@@ -301,18 +341,25 @@ async function main() {
       name: base.name,
       nameTW,
       types: base.types,
-      stats: baseDetail.stats,
+      stats: baseDetail.statsList[0] || null,
       moveTypes: baseDetail.moveTypes,
+      abilities: baseDetail.abilitiesList[0] || [],
     };
 
     if (group.forms.length > 0) {
-      entry.forms = group.forms.map((f) => {
+      // Forms appear on the same detail page as the base, in list order right
+      // after the base section. When the species has no standalone base entry
+      // (forms-only group), forms[0] IS section 0, so drop the +1 offset.
+      const baseOffset = group.base ? 1 : 0;
+      entry.forms = group.forms.map((f, i) => {
         const fDetail = detailCache.get(f.detailPath) || baseDetail;
+        const secIdx = i + baseOffset;
         return {
           name: f.name,
           types: f.types,
-          stats: fDetail.stats,
+          stats: fDetail.statsList[secIdx] || fDetail.statsList[0] || null,
           moveTypes: fDetail.moveTypes || baseDetail.moveTypes,
+          abilities: fDetail.abilitiesList[secIdx] || fDetail.abilitiesList[0] || [],
         };
       });
     }

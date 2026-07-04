@@ -16,30 +16,6 @@
         "dark",
         "dragon"
       ],
-      "forms": [
-        {
-          "name": "Mega Venusaur",
-          "types": [
-            "grass",
-            "poison"
-          ],
-          "moveTypes": [
-            "poison",
-            "normal",
-            "ground",
-            "grass",
-            "dark",
-            "dragon"
-          ],
-          "abilities": [
-            {
-              "id": "thick-fat",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
-      ],
       "stats": {
         "total": 525,
         "hp": 80,
@@ -59,6 +35,39 @@
           "id": "chlorophyll",
           "isHidden": true,
           "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Venusaur",
+          "types": [
+            "grass",
+            "poison"
+          ],
+          "moveTypes": [
+            "poison",
+            "normal",
+            "ground",
+            "grass",
+            "dark",
+            "dragon"
+          ],
+          "stats": {
+            "total": 625,
+            "hp": 80,
+            "atk": 100,
+            "def": 123,
+            "spa": 122,
+            "spd": 120,
+            "spe": 80
+          },
+          "abilities": [
+            {
+              "id": "thick-fat",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -84,6 +93,27 @@
         "grass",
         "electric"
       ],
+      "stats": {
+        "total": 534,
+        "hp": 78,
+        "atk": 84,
+        "def": 78,
+        "spa": 109,
+        "spd": 85,
+        "spe": 100
+      },
+      "abilities": [
+        {
+          "id": "blaze",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "solar-power",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Charizard X",
@@ -105,6 +135,15 @@
             "grass",
             "electric"
           ],
+          "stats": {
+            "total": 634,
+            "hp": 78,
+            "atk": 130,
+            "def": 111,
+            "spa": 130,
+            "spd": 85,
+            "spe": 100
+          },
           "abilities": [
             {
               "id": "tough-claws",
@@ -133,6 +172,15 @@
             "grass",
             "electric"
           ],
+          "stats": {
+            "total": 634,
+            "hp": 78,
+            "atk": 104,
+            "def": 78,
+            "spa": 159,
+            "spd": 115,
+            "spe": 100
+          },
           "abilities": [
             {
               "id": "drought",
@@ -140,27 +188,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 534,
-        "hp": 78,
-        "atk": 84,
-        "def": 78,
-        "spa": 109,
-        "spd": 85,
-        "spe": 100
-      },
-      "abilities": [
-        {
-          "id": "blaze",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "solar-power",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -176,39 +203,12 @@
         "fighting",
         "ice",
         "dark",
-        "ground",
         "normal",
+        "ground",
         "dragon",
         "steel",
         "psychic",
         "rock"
-      ],
-      "forms": [
-        {
-          "name": "Mega Blastoise",
-          "types": [
-            "water"
-          ],
-          "moveTypes": [
-            "water",
-            "fighting",
-            "ice",
-            "dark",
-            "ground",
-            "normal",
-            "dragon",
-            "steel",
-            "psychic",
-            "rock"
-          ],
-          "abilities": [
-            {
-              "id": "mega-launcher",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
       ],
       "stats": {
         "total": 530,
@@ -229,6 +229,42 @@
           "id": "rain-dish",
           "isHidden": true,
           "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Blastoise",
+          "types": [
+            "water"
+          ],
+          "moveTypes": [
+            "water",
+            "fighting",
+            "ice",
+            "dark",
+            "normal",
+            "ground",
+            "dragon",
+            "steel",
+            "psychic",
+            "rock"
+          ],
+          "stats": {
+            "total": 630,
+            "hp": 79,
+            "atk": 103,
+            "def": 120,
+            "spa": 135,
+            "spd": 115,
+            "spe": 78
+          },
+          "abilities": [
+            {
+              "id": "mega-launcher",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -251,33 +287,6 @@
         "electric",
         "grass"
       ],
-      "forms": [
-        {
-          "name": "Mega Beedrill",
-          "types": [
-            "bug",
-            "poison"
-          ],
-          "moveTypes": [
-            "flying",
-            "dark",
-            "fighting",
-            "bug",
-            "poison",
-            "normal",
-            "ground",
-            "electric",
-            "grass"
-          ],
-          "abilities": [
-            {
-              "id": "adaptability",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
-      ],
       "stats": {
         "total": 395,
         "hp": 65,
@@ -298,6 +307,42 @@
           "isHidden": true,
           "slot": 3
         }
+      ],
+      "forms": [
+        {
+          "name": "Mega Beedrill",
+          "types": [
+            "bug",
+            "poison"
+          ],
+          "moveTypes": [
+            "flying",
+            "dark",
+            "fighting",
+            "bug",
+            "poison",
+            "normal",
+            "ground",
+            "electric",
+            "grass"
+          ],
+          "stats": {
+            "total": 495,
+            "hp": 65,
+            "atk": 150,
+            "def": 40,
+            "spa": 15,
+            "spd": 80,
+            "spe": 145
+          },
+          "abilities": [
+            {
+              "id": "adaptability",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
+        }
       ]
     },
     {
@@ -315,30 +360,6 @@
         "steel",
         "dark",
         "bug"
-      ],
-      "forms": [
-        {
-          "name": "Mega Pidgeot",
-          "types": [
-            "normal",
-            "flying"
-          ],
-          "moveTypes": [
-            "flying",
-            "normal",
-            "fire",
-            "steel",
-            "dark",
-            "bug"
-          ],
-          "abilities": [
-            {
-              "id": "no-guard",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
       ],
       "stats": {
         "total": 479,
@@ -364,6 +385,39 @@
           "id": "big-pecks",
           "isHidden": true,
           "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Pidgeot",
+          "types": [
+            "normal",
+            "flying"
+          ],
+          "moveTypes": [
+            "flying",
+            "normal",
+            "fire",
+            "steel",
+            "dark",
+            "bug"
+          ],
+          "stats": {
+            "total": 579,
+            "hp": 83,
+            "atk": 80,
+            "def": 80,
+            "spa": 135,
+            "spd": 80,
+            "spe": 121
+          },
+          "abilities": [
+            {
+              "id": "no-guard",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -475,28 +529,6 @@
         "water",
         "psychic"
       ],
-      "forms": [
-        {
-          "name": "Raichu",
-          "types": [
-            "electric",
-            "psychic"
-          ],
-          "moveTypes": [
-            "fairy",
-            "normal",
-            "fighting",
-            "dark",
-            "electric",
-            "ground",
-            "grass",
-            "steel",
-            "water",
-            "psychic"
-          ],
-          "abilities": []
-        }
-      ],
       "stats": {
         "total": 485,
         "hp": 60,
@@ -516,6 +548,126 @@
           "id": "lightning-rod",
           "isHidden": true,
           "slot": 3
+        },
+        {
+          "id": "surge-surfer",
+          "isHidden": false,
+          "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Raichu X",
+          "types": [
+            "electric"
+          ],
+          "moveTypes": [
+            "fairy",
+            "normal",
+            "fighting",
+            "dark",
+            "electric",
+            "ground",
+            "grass",
+            "steel",
+            "water",
+            "psychic"
+          ],
+          "stats": {
+            "total": 485,
+            "hp": 60,
+            "atk": 85,
+            "def": 50,
+            "spa": 95,
+            "spd": 85,
+            "spe": 110
+          },
+          "abilities": [
+            {
+              "id": "electric-surge",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
+        },
+        {
+          "name": "Mega Raichu Y",
+          "types": [
+            "electric"
+          ],
+          "moveTypes": [
+            "fairy",
+            "normal",
+            "fighting",
+            "dark",
+            "electric",
+            "ground",
+            "grass",
+            "steel",
+            "water",
+            "psychic"
+          ],
+          "stats": {
+            "total": 585,
+            "hp": 60,
+            "atk": 135,
+            "def": 95,
+            "spa": 90,
+            "spd": 95,
+            "spe": 110
+          },
+          "abilities": [
+            {
+              "id": "no-guard",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
+        },
+        {
+          "name": "Raichu",
+          "types": [
+            "electric",
+            "psychic"
+          ],
+          "moveTypes": [
+            "fairy",
+            "normal",
+            "fighting",
+            "dark",
+            "electric",
+            "ground",
+            "grass",
+            "steel",
+            "water",
+            "psychic"
+          ],
+          "stats": {
+            "total": 585,
+            "hp": 60,
+            "atk": 100,
+            "def": 55,
+            "spa": 160,
+            "spd": 80,
+            "spe": 130
+          },
+          "abilities": [
+            {
+              "id": "static",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "lightning-rod",
+              "isHidden": true,
+              "slot": 3
+            },
+            {
+              "id": "surge-surfer",
+              "isHidden": false,
+              "slot": 3
+            }
+          ]
         }
       ]
     },
@@ -543,39 +695,6 @@
         "steel",
         "ghost"
       ],
-      "forms": [
-        {
-          "name": "Mega Clefable",
-          "types": [
-            "fairy",
-            "flying"
-          ],
-          "moveTypes": [
-            "flying",
-            "fairy",
-            "ice",
-            "normal",
-            "fighting",
-            "electric",
-            "water",
-            "ground",
-            "fire",
-            "dark",
-            "psychic",
-            "grass",
-            "rock",
-            "steel",
-            "ghost"
-          ],
-          "abilities": [
-            {
-              "id": "magic-bounce",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
-      ],
       "stats": {
         "total": 483,
         "hp": 95,
@@ -601,6 +720,48 @@
           "isHidden": true,
           "slot": 3
         }
+      ],
+      "forms": [
+        {
+          "name": "Mega Clefable",
+          "types": [
+            "fairy",
+            "flying"
+          ],
+          "moveTypes": [
+            "flying",
+            "fairy",
+            "ice",
+            "normal",
+            "fighting",
+            "electric",
+            "water",
+            "ground",
+            "fire",
+            "dark",
+            "psychic",
+            "grass",
+            "rock",
+            "steel",
+            "ghost"
+          ],
+          "stats": {
+            "total": 583,
+            "hp": 95,
+            "atk": 80,
+            "def": 93,
+            "spa": 135,
+            "spd": 110,
+            "spe": 70
+          },
+          "abilities": [
+            {
+              "id": "magic-bounce",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
+        }
       ]
     },
     {
@@ -623,6 +784,37 @@
         "water",
         "fairy"
       ],
+      "stats": {
+        "total": 505,
+        "hp": 73,
+        "atk": 76,
+        "def": 75,
+        "spa": 81,
+        "spd": 100,
+        "spe": 100
+      },
+      "abilities": [
+        {
+          "id": "flash-fire",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "drought",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "snow-cloak",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "snow-warning",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
       "forms": [
         {
           "name": "Ninetales",
@@ -643,28 +835,75 @@
             "water",
             "fairy"
           ],
-          "abilities": []
+          "stats": {
+            "total": 505,
+            "hp": 73,
+            "atk": 67,
+            "def": 75,
+            "spa": 81,
+            "spd": 100,
+            "spe": 109
+          },
+          "abilities": [
+            {
+              "id": "flash-fire",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "drought",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "snow-cloak",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "snow-warning",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Vileplume",
+      "nameTW": "霸王花",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "moveTypes": [
+        "poison",
+        "normal",
+        "grass",
+        "fairy",
+        "dark",
+        "bug"
       ],
       "stats": {
-        "total": 505,
-        "hp": 73,
-        "atk": 76,
-        "def": 75,
-        "spa": 81,
-        "spd": 100,
-        "spe": 100
+        "total": 490,
+        "hp": 75,
+        "atk": 80,
+        "def": 85,
+        "spa": 110,
+        "spd": 90,
+        "spe": 50
       },
       "abilities": [
         {
-          "id": "flash-fire",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "drought",
+          "id": "chlorophyll",
           "isHidden": true,
           "slot": 3
+        },
+        {
+          "id": "effect-spore",
+          "isHidden": false,
+          "slot": 2
         }
       ]
     },
@@ -690,6 +929,47 @@
         "electric",
         "rock"
       ],
+      "stats": {
+        "total": 555,
+        "hp": 90,
+        "atk": 110,
+        "def": 80,
+        "spa": 100,
+        "spd": 80,
+        "spe": 95
+      },
+      "abilities": [
+        {
+          "id": "intimidate",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "flash-fire",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "justified",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "intimidate",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "flash-fire",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "rock-head",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
       "forms": [
         {
           "name": "Arcanine",
@@ -712,33 +992,47 @@
             "electric",
             "rock"
           ],
-          "abilities": []
-        }
-      ],
-      "stats": {
-        "total": 555,
-        "hp": 90,
-        "atk": 110,
-        "def": 80,
-        "spa": 100,
-        "spd": 80,
-        "spe": 95
-      },
-      "abilities": [
-        {
-          "id": "intimidate",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "flash-fire",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "justified",
-          "isHidden": true,
-          "slot": 3
+          "stats": {
+            "total": 555,
+            "hp": 95,
+            "atk": 115,
+            "def": 80,
+            "spa": 95,
+            "spd": 80,
+            "spe": 90
+          },
+          "abilities": [
+            {
+              "id": "intimidate",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "flash-fire",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "justified",
+              "isHidden": true,
+              "slot": 3
+            },
+            {
+              "id": "intimidate",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "flash-fire",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "rock-head",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -762,34 +1056,6 @@
         "ghost",
         "electric"
       ],
-      "forms": [
-        {
-          "name": "Mega Alakazam",
-          "types": [
-            "psychic"
-          ],
-          "moveTypes": [
-            "normal",
-            "fairy",
-            "fighting",
-            "grass",
-            "psychic",
-            "fire",
-            "dark",
-            "ice",
-            "steel",
-            "ghost",
-            "electric"
-          ],
-          "abilities": [
-            {
-              "id": "trace",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
-      ],
       "stats": {
         "total": 500,
         "hp": 55,
@@ -812,8 +1078,45 @@
         },
         {
           "id": "magic-guard",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Alakazam",
+          "types": [
+            "psychic"
+          ],
+          "moveTypes": [
+            "normal",
+            "fairy",
+            "fighting",
+            "grass",
+            "psychic",
+            "fire",
+            "dark",
+            "ice",
+            "steel",
+            "ghost",
+            "electric"
+          ],
+          "stats": {
+            "total": 600,
+            "hp": 55,
+            "atk": 50,
+            "def": 65,
+            "spa": 175,
+            "spd": 105,
+            "spe": 150
+          },
+          "abilities": [
+            {
+              "id": "trace",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -854,7 +1157,7 @@
         {
           "id": "no-guard",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "steadfast",
@@ -878,6 +1181,27 @@
         "grass",
         "dark"
       ],
+      "stats": {
+        "total": 490,
+        "hp": 80,
+        "atk": 105,
+        "def": 65,
+        "spa": 100,
+        "spd": 70,
+        "spe": 70
+      },
+      "abilities": [
+        {
+          "id": "chlorophyll",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "gluttony",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Victreebel",
@@ -892,6 +1216,15 @@
             "grass",
             "dark"
           ],
+          "stats": {
+            "total": 590,
+            "hp": 80,
+            "atk": 125,
+            "def": 85,
+            "spa": 135,
+            "spd": 95,
+            "spe": 70
+          },
           "abilities": [
             {
               "id": "innards-out",
@@ -899,27 +1232,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 490,
-        "hp": 80,
-        "atk": 105,
-        "def": 65,
-        "spa": 100,
-        "spd": 70,
-        "spe": 70
-      },
-      "abilities": [
-        {
-          "id": "chlorophyll",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "gluttony",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -946,6 +1258,47 @@
         "ghost",
         "rock"
       ],
+      "stats": {
+        "total": 490,
+        "hp": 95,
+        "atk": 75,
+        "def": 110,
+        "spa": 100,
+        "spd": 80,
+        "spe": 30
+      },
+      "abilities": [
+        {
+          "id": "oblivious",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "own-tempo",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "regenerator",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "quick-draw",
+          "isHidden": false,
+          "slot": 4
+        },
+        {
+          "id": "own-tempo",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "regenerator",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Slowbro",
@@ -968,6 +1321,15 @@
             "ghost",
             "rock"
           ],
+          "stats": {
+            "total": 490,
+            "hp": 95,
+            "atk": 100,
+            "def": 95,
+            "spa": 100,
+            "spd": 70,
+            "spe": 30
+          },
           "abilities": [
             {
               "id": "shell-armor",
@@ -997,33 +1359,47 @@
             "ghost",
             "rock"
           ],
-          "abilities": []
-        }
-      ],
-      "stats": {
-        "total": 490,
-        "hp": 95,
-        "atk": 75,
-        "def": 110,
-        "spa": 100,
-        "spd": 80,
-        "spe": 30
-      },
-      "abilities": [
-        {
-          "id": "oblivious",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "own-tempo",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "regenerator",
-          "isHidden": true,
-          "slot": 3
+          "stats": {
+            "total": 590,
+            "hp": 95,
+            "atk": 75,
+            "def": 180,
+            "spa": 130,
+            "spd": 80,
+            "spe": 30
+          },
+          "abilities": [
+            {
+              "id": "oblivious",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "own-tempo",
+              "isHidden": false,
+              "slot": 2
+            },
+            {
+              "id": "regenerator",
+              "isHidden": true,
+              "slot": 3
+            },
+            {
+              "id": "quick-draw",
+              "isHidden": false,
+              "slot": 4
+            },
+            {
+              "id": "own-tempo",
+              "isHidden": false,
+              "slot": 2
+            },
+            {
+              "id": "regenerator",
+              "isHidden": true,
+              "slot": 3
+            }
+          ]
         }
       ]
     },
@@ -1049,6 +1425,22 @@
         "bug",
         "electric"
       ],
+      "stats": {
+        "total": 500,
+        "hp": 60,
+        "atk": 65,
+        "def": 60,
+        "spa": 130,
+        "spd": 75,
+        "spe": 110
+      },
+      "abilities": [
+        {
+          "id": "cursed-body",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
       "forms": [
         {
           "name": "Mega Gengar",
@@ -1070,6 +1462,15 @@
             "bug",
             "electric"
           ],
+          "stats": {
+            "total": 600,
+            "hp": 60,
+            "atk": 65,
+            "def": 80,
+            "spa": 170,
+            "spd": 95,
+            "spe": 130
+          },
           "abilities": [
             {
               "id": "shadow-tag",
@@ -1077,22 +1478,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 500,
-        "hp": 60,
-        "atk": 65,
-        "def": 60,
-        "spa": 130,
-        "spd": 75,
-        "spe": 110
-      },
-      "abilities": [
-        {
-          "id": "cursed-body",
-          "isHidden": false,
-          "slot": 1
         }
       ]
     },
@@ -1118,36 +1503,6 @@
         "grass",
         "electric"
       ],
-      "forms": [
-        {
-          "name": "Mega Kangaskhan",
-          "types": [
-            "normal"
-          ],
-          "moveTypes": [
-            "dark",
-            "ice",
-            "normal",
-            "fighting",
-            "ground",
-            "fire",
-            "water",
-            "steel",
-            "dragon",
-            "rock",
-            "ghost",
-            "grass",
-            "electric"
-          ],
-          "abilities": [
-            {
-              "id": "parental-bond",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
-      ],
       "stats": {
         "total": 490,
         "hp": 105,
@@ -1170,8 +1525,47 @@
         },
         {
           "id": "inner-focus",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Kangaskhan",
+          "types": [
+            "normal"
+          ],
+          "moveTypes": [
+            "dark",
+            "ice",
+            "normal",
+            "fighting",
+            "ground",
+            "fire",
+            "water",
+            "steel",
+            "dragon",
+            "rock",
+            "ghost",
+            "grass",
+            "electric"
+          ],
+          "stats": {
+            "total": 590,
+            "hp": 105,
+            "atk": 125,
+            "def": 100,
+            "spa": 60,
+            "spd": 100,
+            "spe": 100
+          },
+          "abilities": [
+            {
+              "id": "parental-bond",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -1193,33 +1587,6 @@
         "psychic",
         "steel",
         "grass"
-      ],
-      "forms": [
-        {
-          "name": "Mega Starmie",
-          "types": [
-            "water",
-            "psychic"
-          ],
-          "moveTypes": [
-            "rock",
-            "water",
-            "ice",
-            "electric",
-            "fairy",
-            "normal",
-            "psychic",
-            "steel",
-            "grass"
-          ],
-          "abilities": [
-            {
-              "id": "huge-power",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
       ],
       "stats": {
         "total": 520,
@@ -1246,6 +1613,42 @@
           "isHidden": true,
           "slot": 3
         }
+      ],
+      "forms": [
+        {
+          "name": "Mega Starmie",
+          "types": [
+            "water",
+            "psychic"
+          ],
+          "moveTypes": [
+            "rock",
+            "water",
+            "ice",
+            "electric",
+            "fairy",
+            "normal",
+            "psychic",
+            "steel",
+            "grass"
+          ],
+          "stats": {
+            "total": 620,
+            "hp": 60,
+            "atk": 100,
+            "def": 105,
+            "spa": 130,
+            "spd": 105,
+            "spe": 120
+          },
+          "abilities": [
+            {
+              "id": "huge-power",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
+        }
       ]
     },
     {
@@ -1264,32 +1667,6 @@
         "ground",
         "steel",
         "rock"
-      ],
-      "forms": [
-        {
-          "name": "Mega Pinsir",
-          "types": [
-            "bug",
-            "flying"
-          ],
-          "moveTypes": [
-            "flying",
-            "normal",
-            "fighting",
-            "dark",
-            "bug",
-            "ground",
-            "steel",
-            "rock"
-          ],
-          "abilities": [
-            {
-              "id": "aerilate",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
       ],
       "stats": {
         "total": 500,
@@ -1315,6 +1692,41 @@
           "id": "moxie",
           "isHidden": true,
           "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Pinsir",
+          "types": [
+            "bug",
+            "flying"
+          ],
+          "moveTypes": [
+            "flying",
+            "normal",
+            "fighting",
+            "dark",
+            "bug",
+            "ground",
+            "steel",
+            "rock"
+          ],
+          "stats": {
+            "total": 600,
+            "hp": 65,
+            "atk": 155,
+            "def": 120,
+            "spa": 65,
+            "spd": 90,
+            "spe": 105
+          },
+          "abilities": [
+            {
+              "id": "aerilate",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -1342,32 +1754,6 @@
         "electric",
         "psychic"
       ],
-      "forms": [
-        {
-          "name": "Tauros",
-          "types": [
-            "fighting"
-          ],
-          "moveTypes": [
-            "dark",
-            "ice",
-            "normal",
-            "ground",
-            "fighting",
-            "fire",
-            "steel",
-            "bug",
-            "dragon",
-            "rock",
-            "ghost",
-            "grass",
-            "water",
-            "electric",
-            "psychic"
-          ],
-          "abilities": []
-        }
-      ],
       "stats": {
         "total": 490,
         "hp": 75,
@@ -1392,6 +1778,87 @@
           "id": "sheer-force",
           "isHidden": true,
           "slot": 3
+        },
+        {
+          "id": "intimidate",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "anger-point",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "cud-chew",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
+      "forms": [
+        {
+          "name": "Tauros",
+          "types": [
+            "fighting"
+          ],
+          "moveTypes": [
+            "dark",
+            "ice",
+            "normal",
+            "ground",
+            "fighting",
+            "fire",
+            "steel",
+            "bug",
+            "dragon",
+            "rock",
+            "ghost",
+            "grass",
+            "water",
+            "electric",
+            "psychic"
+          ],
+          "stats": {
+            "total": 490,
+            "hp": 75,
+            "atk": 110,
+            "def": 105,
+            "spa": 30,
+            "spd": 70,
+            "spe": 100
+          },
+          "abilities": [
+            {
+              "id": "intimidate",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "anger-point",
+              "isHidden": false,
+              "slot": 2
+            },
+            {
+              "id": "sheer-force",
+              "isHidden": true,
+              "slot": 3
+            },
+            {
+              "id": "intimidate",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "anger-point",
+              "isHidden": false,
+              "slot": 2
+            },
+            {
+              "id": "cud-chew",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -1417,6 +1884,27 @@
         "rock",
         "electric"
       ],
+      "stats": {
+        "total": 540,
+        "hp": 95,
+        "atk": 125,
+        "def": 79,
+        "spa": 60,
+        "spd": 100,
+        "spe": 81
+      },
+      "abilities": [
+        {
+          "id": "intimidate",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "moxie",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Gyarados",
@@ -1438,34 +1926,22 @@
             "rock",
             "electric"
           ],
+          "stats": {
+            "total": 640,
+            "hp": 95,
+            "atk": 155,
+            "def": 109,
+            "spa": 70,
+            "spd": 130,
+            "spe": 81
+          },
           "abilities": [
             {
               "id": "mold-breaker",
               "isHidden": false,
-              "slot": 1
+              "slot": 2
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 540,
-        "hp": 95,
-        "atk": 125,
-        "def": 79,
-        "spa": 60,
-        "spd": 100,
-        "spe": 81
-      },
-      "abilities": [
-        {
-          "id": "intimidate",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "moxie",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -1617,8 +2093,8 @@
         },
         {
           "id": "guts",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -1642,35 +2118,6 @@
         "steel",
         "psychic",
         "electric"
-      ],
-      "forms": [
-        {
-          "name": "Mega Aerodactyl",
-          "types": [
-            "rock",
-            "flying"
-          ],
-          "moveTypes": [
-            "flying",
-            "rock",
-            "dark",
-            "ground",
-            "dragon",
-            "normal",
-            "fire",
-            "ice",
-            "steel",
-            "psychic",
-            "electric"
-          ],
-          "abilities": [
-            {
-              "id": "tough-claws",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
       ],
       "stats": {
         "total": 515,
@@ -1696,6 +2143,44 @@
           "id": "unnerve",
           "isHidden": true,
           "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Aerodactyl",
+          "types": [
+            "rock",
+            "flying"
+          ],
+          "moveTypes": [
+            "flying",
+            "rock",
+            "dark",
+            "ground",
+            "dragon",
+            "normal",
+            "fire",
+            "ice",
+            "steel",
+            "psychic",
+            "electric"
+          ],
+          "stats": {
+            "total": 615,
+            "hp": 80,
+            "atk": 135,
+            "def": 85,
+            "spa": 70,
+            "spd": 95,
+            "spe": 150
+          },
+          "abilities": [
+            {
+              "id": "tough-claws",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -1741,7 +2226,7 @@
         {
           "id": "thick-fat",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "gluttony",
@@ -1772,6 +2257,27 @@
         "rock",
         "electric"
       ],
+      "stats": {
+        "total": 600,
+        "hp": 91,
+        "atk": 134,
+        "def": 95,
+        "spa": 100,
+        "spd": 100,
+        "spe": 80
+      },
+      "abilities": [
+        {
+          "id": "inner-focus",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "multiscale",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Dragonite",
@@ -1793,34 +2299,22 @@
             "rock",
             "electric"
           ],
+          "stats": {
+            "total": 700,
+            "hp": 91,
+            "atk": 124,
+            "def": 115,
+            "spa": 145,
+            "spd": 125,
+            "spe": 100
+          },
           "abilities": [
             {
               "id": "multiscale",
-              "isHidden": false,
-              "slot": 1
+              "isHidden": true,
+              "slot": 3
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 600,
-        "hp": 91,
-        "atk": 134,
-        "def": 95,
-        "spa": 100,
-        "spd": 100,
-        "spe": 80
-      },
-      "abilities": [
-        {
-          "id": "inner-focus",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "multiscale",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -1844,6 +2338,27 @@
         "bug",
         "psychic"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 80,
+        "atk": 82,
+        "def": 100,
+        "spa": 83,
+        "spd": 100,
+        "spe": 80
+      },
+      "abilities": [
+        {
+          "id": "overgrow",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "leaf-guard",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Meganium",
@@ -1864,6 +2379,15 @@
             "bug",
             "psychic"
           ],
+          "stats": {
+            "total": 625,
+            "hp": 80,
+            "atk": 92,
+            "def": 115,
+            "spa": 143,
+            "spd": 115,
+            "spe": 80
+          },
           "abilities": [
             {
               "id": "mega-sol",
@@ -1871,27 +2395,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 525,
-        "hp": 80,
-        "atk": 82,
-        "def": 100,
-        "spa": 83,
-        "spd": 100,
-        "spe": 80
-      },
-      "abilities": [
-        {
-          "id": "overgrow",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "leaf-guard",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -1917,6 +2420,37 @@
         "grass",
         "electric"
       ],
+      "stats": {
+        "total": 534,
+        "hp": 78,
+        "atk": 84,
+        "def": 78,
+        "spa": 109,
+        "spd": 85,
+        "spe": 100
+      },
+      "abilities": [
+        {
+          "id": "blaze",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "flash-fire",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "blaze",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "frisk",
+          "isHidden": false,
+          "slot": 2
+        }
+      ],
       "forms": [
         {
           "name": "Typhlosion",
@@ -1939,28 +2473,37 @@
             "grass",
             "electric"
           ],
-          "abilities": []
-        }
-      ],
-      "stats": {
-        "total": 534,
-        "hp": 78,
-        "atk": 84,
-        "def": 78,
-        "spa": 109,
-        "spd": 85,
-        "spe": 100
-      },
-      "abilities": [
-        {
-          "id": "blaze",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "flash-fire",
-          "isHidden": true,
-          "slot": 3
+          "stats": {
+            "total": 534,
+            "hp": 73,
+            "atk": 84,
+            "def": 78,
+            "spa": 119,
+            "spd": 85,
+            "spe": 95
+          },
+          "abilities": [
+            {
+              "id": "blaze",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "flash-fire",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "blaze",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "frisk",
+              "isHidden": false,
+              "slot": 2
+            }
+          ]
         }
       ]
     },
@@ -1986,6 +2529,27 @@
         "ghost",
         "grass"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 85,
+        "atk": 105,
+        "def": 100,
+        "spa": 79,
+        "spd": 83,
+        "spe": 78
+      },
+      "abilities": [
+        {
+          "id": "torrent",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "sheer-force",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Feraligatr",
@@ -2008,6 +2572,15 @@
             "ghost",
             "grass"
           ],
+          "stats": {
+            "total": 630,
+            "hp": 85,
+            "atk": 160,
+            "def": 125,
+            "spa": 89,
+            "spd": 93,
+            "spe": 78
+          },
           "abilities": [
             {
               "id": "dragonize",
@@ -2015,27 +2588,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 530,
-        "hp": 85,
-        "atk": 105,
-        "def": 100,
-        "spa": 79,
-        "spd": 83,
-        "spe": 78
-      },
-      "abilities": [
-        {
-          "id": "torrent",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "sheer-force",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -2108,6 +2660,27 @@
         "rock",
         "grass"
       ],
+      "stats": {
+        "total": 510,
+        "hp": 90,
+        "atk": 75,
+        "def": 85,
+        "spa": 115,
+        "spd": 90,
+        "spe": 55
+      },
+      "abilities": [
+        {
+          "id": "static",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "plus",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Ampharos",
@@ -2129,34 +2702,22 @@
             "rock",
             "grass"
           ],
+          "stats": {
+            "total": 610,
+            "hp": 90,
+            "atk": 95,
+            "def": 105,
+            "spa": 165,
+            "spd": 110,
+            "spe": 45
+          },
           "abilities": [
             {
               "id": "mold-breaker",
               "isHidden": false,
-              "slot": 1
+              "slot": 2
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 510,
-        "hp": 90,
-        "atk": 75,
-        "def": 85,
-        "spa": 115,
-        "spd": 90,
-        "spe": 55
-      },
-      "abilities": [
-        {
-          "id": "static",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "plus",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -2199,7 +2760,7 @@
         {
           "id": "huge-power",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "sap-sipper",
@@ -2286,8 +2847,8 @@
         },
         {
           "id": "magic-bounce",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -2324,8 +2885,8 @@
         },
         {
           "id": "inner-focus",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
         }
       ]
     },
@@ -2353,32 +2914,6 @@
         "ghost",
         "electric"
       ],
-      "forms": [
-        {
-          "name": "Slowking",
-          "types": [
-            "poison",
-            "psychic"
-          ],
-          "moveTypes": [
-            "ice",
-            "poison",
-            "normal",
-            "fighting",
-            "ground",
-            "water",
-            "psychic",
-            "fire",
-            "dark",
-            "grass",
-            "steel",
-            "rock",
-            "ghost",
-            "electric"
-          ],
-          "abilities": []
-        }
-      ],
       "stats": {
         "total": 490,
         "hp": 95,
@@ -2403,6 +2938,87 @@
           "id": "regenerator",
           "isHidden": true,
           "slot": 3
+        },
+        {
+          "id": "curious-medicine",
+          "isHidden": false,
+          "slot": 4
+        },
+        {
+          "id": "own-tempo",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "regenerator",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Slowking",
+          "types": [
+            "poison",
+            "psychic"
+          ],
+          "moveTypes": [
+            "ice",
+            "poison",
+            "normal",
+            "fighting",
+            "ground",
+            "water",
+            "psychic",
+            "fire",
+            "dark",
+            "grass",
+            "steel",
+            "rock",
+            "ghost",
+            "electric"
+          ],
+          "stats": {
+            "total": 490,
+            "hp": 95,
+            "atk": 65,
+            "def": 80,
+            "spa": 110,
+            "spd": 110,
+            "spe": 30
+          },
+          "abilities": [
+            {
+              "id": "oblivious",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "own-tempo",
+              "isHidden": false,
+              "slot": 2
+            },
+            {
+              "id": "regenerator",
+              "isHidden": true,
+              "slot": 3
+            },
+            {
+              "id": "curious-medicine",
+              "isHidden": false,
+              "slot": 4
+            },
+            {
+              "id": "own-tempo",
+              "isHidden": false,
+              "slot": 2
+            },
+            {
+              "id": "regenerator",
+              "isHidden": true,
+              "slot": 3
+            }
+          ]
         }
       ]
     },
@@ -2470,6 +3086,32 @@
         "psychic",
         "electric"
       ],
+      "stats": {
+        "total": 510,
+        "hp": 75,
+        "atk": 85,
+        "def": 200,
+        "spa": 55,
+        "spd": 65,
+        "spe": 30
+      },
+      "abilities": [
+        {
+          "id": "rock-head",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "sturdy",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "sheer-force",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Steelix",
@@ -2490,6 +3132,15 @@
             "psychic",
             "electric"
           ],
+          "stats": {
+            "total": 610,
+            "hp": 75,
+            "atk": 125,
+            "def": 230,
+            "spa": 55,
+            "spd": 95,
+            "spe": 30
+          },
           "abilities": [
             {
               "id": "sand-force",
@@ -2498,31 +3149,53 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "id": 211,
+      "name": "Qwilfish",
+      "nameTW": "千針魚",
+      "types": [
+        "water",
+        "poison"
+      ],
+      "moveTypes": [
+        "poison",
+        "water",
+        "dark",
+        "ice",
+        "normal",
+        "bug",
+        "steel",
+        "ghost",
+        "ground",
+        "fighting",
+        "dragon"
       ],
       "stats": {
-        "total": 510,
-        "hp": 75,
-        "atk": 85,
-        "def": 200,
+        "total": 440,
+        "hp": 65,
+        "atk": 95,
+        "def": 85,
         "spa": 55,
-        "spd": 65,
-        "spe": 30
+        "spd": 55,
+        "spe": 85
       },
       "abilities": [
         {
-          "id": "rock-head",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "sturdy",
+          "id": "poison-point",
           "isHidden": false,
           "slot": 2
         },
         {
-          "id": "sheer-force",
+          "id": "swift-swim",
           "isHidden": true,
           "slot": 3
+        },
+        {
+          "id": "intimidate",
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -2543,32 +3216,6 @@
         "normal",
         "psychic",
         "grass"
-      ],
-      "forms": [
-        {
-          "name": "Mega Scizor",
-          "types": [
-            "bug",
-            "steel"
-          ],
-          "moveTypes": [
-            "flying",
-            "dark",
-            "fighting",
-            "bug",
-            "steel",
-            "normal",
-            "psychic",
-            "grass"
-          ],
-          "abilities": [
-            {
-              "id": "technician",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
       ],
       "stats": {
         "total": 500,
@@ -2595,6 +3242,41 @@
           "isHidden": true,
           "slot": 3
         }
+      ],
+      "forms": [
+        {
+          "name": "Mega Scizor",
+          "types": [
+            "bug",
+            "steel"
+          ],
+          "moveTypes": [
+            "flying",
+            "dark",
+            "fighting",
+            "bug",
+            "steel",
+            "normal",
+            "psychic",
+            "grass"
+          ],
+          "stats": {
+            "total": 600,
+            "hp": 70,
+            "atk": 150,
+            "def": 140,
+            "spa": 65,
+            "spd": 100,
+            "spe": 75
+          },
+          "abilities": [
+            {
+              "id": "technician",
+              "isHidden": false,
+              "slot": 2
+            }
+          ]
+        }
       ]
     },
     {
@@ -2617,6 +3299,32 @@
         "ghost",
         "steel"
       ],
+      "stats": {
+        "total": 500,
+        "hp": 80,
+        "atk": 125,
+        "def": 75,
+        "spa": 40,
+        "spd": 95,
+        "spe": 85
+      },
+      "abilities": [
+        {
+          "id": "swarm",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "guts",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "moxie",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Heracross",
@@ -2636,6 +3344,15 @@
             "ghost",
             "steel"
           ],
+          "stats": {
+            "total": 600,
+            "hp": 80,
+            "atk": 185,
+            "def": 115,
+            "spa": 40,
+            "spd": 105,
+            "spe": 75
+          },
           "abilities": [
             {
               "id": "skill-link",
@@ -2643,32 +3360,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 500,
-        "hp": 80,
-        "atk": 125,
-        "def": 75,
-        "spa": 40,
-        "spd": 95,
-        "spe": 85
-      },
-      "abilities": [
-        {
-          "id": "swarm",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "guts",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "moxie",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -2691,33 +3382,6 @@
         "rock",
         "bug"
       ],
-      "forms": [
-        {
-          "name": "Mega Skarmory",
-          "types": [
-            "steel",
-            "flying"
-          ],
-          "moveTypes": [
-            "flying",
-            "dark",
-            "fighting",
-            "ground",
-            "normal",
-            "steel",
-            "ice",
-            "rock",
-            "bug"
-          ],
-          "abilities": [
-            {
-              "id": "stalwart",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
-      ],
       "stats": {
         "total": 465,
         "hp": 65,
@@ -2736,12 +3400,48 @@
         {
           "id": "sturdy",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "weak-armor",
           "isHidden": true,
           "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Skarmory",
+          "types": [
+            "steel",
+            "flying"
+          ],
+          "moveTypes": [
+            "flying",
+            "dark",
+            "fighting",
+            "ground",
+            "normal",
+            "steel",
+            "ice",
+            "rock",
+            "bug"
+          ],
+          "stats": {
+            "total": 565,
+            "hp": 65,
+            "atk": 140,
+            "def": 110,
+            "spa": 40,
+            "spd": 100,
+            "spe": 110
+          },
+          "abilities": [
+            {
+              "id": "stalwart",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -2766,6 +3466,32 @@
         "grass",
         "electric"
       ],
+      "stats": {
+        "total": 500,
+        "hp": 75,
+        "atk": 90,
+        "def": 50,
+        "spa": 110,
+        "spd": 80,
+        "spe": 95
+      },
+      "abilities": [
+        {
+          "id": "early-bird",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "flash-fire",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "unnerve",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Houndoom",
@@ -2786,39 +3512,22 @@
             "grass",
             "electric"
           ],
+          "stats": {
+            "total": 600,
+            "hp": 75,
+            "atk": 90,
+            "def": 90,
+            "spa": 140,
+            "spd": 90,
+            "spe": 115
+          },
           "abilities": [
             {
               "id": "solar-power",
-              "isHidden": false,
-              "slot": 1
+              "isHidden": true,
+              "slot": 3
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 500,
-        "hp": 75,
-        "atk": 90,
-        "def": 50,
-        "spa": 110,
-        "spd": 80,
-        "spe": 95
-      },
-      "abilities": [
-        {
-          "id": "early-bird",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "flash-fire",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "unnerve",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -2845,6 +3554,27 @@
         "ghost",
         "electric"
       ],
+      "stats": {
+        "total": 600,
+        "hp": 100,
+        "atk": 134,
+        "def": 110,
+        "spa": 95,
+        "spd": 100,
+        "spe": 61
+      },
+      "abilities": [
+        {
+          "id": "sand-stream",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "unnerve",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Tyranitar",
@@ -2867,6 +3597,15 @@
             "ghost",
             "electric"
           ],
+          "stats": {
+            "total": 700,
+            "hp": 100,
+            "atk": 164,
+            "def": 150,
+            "spa": 95,
+            "spd": 120,
+            "spe": 71
+          },
           "abilities": [
             {
               "id": "sand-stream",
@@ -2875,26 +3614,251 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "id": 254,
+      "name": "Sceptile",
+      "nameTW": "蜥蜴王",
+      "types": [
+        "grass"
+      ],
+      "moveTypes": [
+        "flying",
+        "dark",
+        "normal",
+        "dragon",
+        "fighting",
+        "ground",
+        "grass",
+        "poison",
+        "steel",
+        "rock",
+        "electric",
+        "bug"
       ],
       "stats": {
-        "total": 600,
-        "hp": 100,
-        "atk": 134,
-        "def": 110,
-        "spa": 95,
-        "spd": 100,
-        "spe": 61
+        "total": 530,
+        "hp": 70,
+        "atk": 85,
+        "def": 65,
+        "spa": 105,
+        "spd": 85,
+        "spe": 120
       },
       "abilities": [
         {
-          "id": "sand-stream",
+          "id": "overgrow",
           "isHidden": false,
           "slot": 1
         },
         {
-          "id": "unnerve",
+          "id": "unburden",
+          "isHidden": false,
+          "slot": 2
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Sceptile",
+          "types": [
+            "grass",
+            "dragon"
+          ],
+          "moveTypes": [
+            "flying",
+            "dark",
+            "normal",
+            "dragon",
+            "fighting",
+            "ground",
+            "grass",
+            "poison",
+            "steel",
+            "rock",
+            "electric",
+            "bug"
+          ],
+          "stats": {
+            "total": 630,
+            "hp": 70,
+            "atk": 110,
+            "def": 75,
+            "spa": 145,
+            "spd": 85,
+            "spe": 145
+          },
+          "abilities": [
+            {
+              "id": "lightning-rod",
+              "isHidden": true,
+              "slot": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 257,
+      "name": "Blaziken",
+      "nameTW": "火焰雞",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "moveTypes": [
+        "flying",
+        "dark",
+        "fighting",
+        "fire",
+        "normal",
+        "ground",
+        "poison",
+        "rock",
+        "ghost",
+        "grass",
+        "electric",
+        "bug"
+      ],
+      "stats": {
+        "total": 530,
+        "hp": 80,
+        "atk": 120,
+        "def": 70,
+        "spa": 110,
+        "spd": 70,
+        "spe": 80
+      },
+      "abilities": [
+        {
+          "id": "blaze",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "speed-boost",
           "isHidden": true,
           "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Blaziken",
+          "types": [
+            "fire",
+            "fighting"
+          ],
+          "moveTypes": [
+            "flying",
+            "dark",
+            "fighting",
+            "fire",
+            "normal",
+            "ground",
+            "poison",
+            "rock",
+            "ghost",
+            "grass",
+            "electric",
+            "bug"
+          ],
+          "stats": {
+            "total": 630,
+            "hp": 80,
+            "atk": 160,
+            "def": 80,
+            "spa": 130,
+            "spd": 80,
+            "spe": 100
+          },
+          "abilities": [
+            {
+              "id": "speed-boost",
+              "isHidden": true,
+              "slot": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 260,
+      "name": "Swampert",
+      "nameTW": "巨沼怪",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "moveTypes": [
+        "rock",
+        "ice",
+        "dark",
+        "fighting",
+        "normal",
+        "ground",
+        "water",
+        "steel",
+        "psychic",
+        "dragon",
+        "poison"
+      ],
+      "stats": {
+        "total": 535,
+        "hp": 100,
+        "atk": 110,
+        "def": 90,
+        "spa": 85,
+        "spd": 90,
+        "spe": 60
+      },
+      "abilities": [
+        {
+          "id": "torrent",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "damp",
+          "isHidden": false,
+          "slot": 2
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Swampert",
+          "types": [
+            "water",
+            "ground"
+          ],
+          "moveTypes": [
+            "rock",
+            "ice",
+            "dark",
+            "fighting",
+            "normal",
+            "ground",
+            "water",
+            "steel",
+            "psychic",
+            "dragon",
+            "poison"
+          ],
+          "stats": {
+            "total": 635,
+            "hp": 100,
+            "atk": 150,
+            "def": 110,
+            "spa": 95,
+            "spd": 110,
+            "spe": 70
+          },
+          "abilities": [
+            {
+              "id": "swift-swim",
+              "isHidden": true,
+              "slot": 3
+            }
+          ]
         }
       ]
     },
@@ -2934,8 +3898,8 @@
         },
         {
           "id": "drizzle",
-          "isHidden": false,
-          "slot": 2
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "rain-dish",
@@ -2964,6 +3928,32 @@
         "ice",
         "ghost"
       ],
+      "stats": {
+        "total": 518,
+        "hp": 68,
+        "atk": 65,
+        "def": 65,
+        "spa": 125,
+        "spd": 115,
+        "spe": 80
+      },
+      "abilities": [
+        {
+          "id": "synchronize",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "trace",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "telepathy",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Gardevoir",
@@ -2983,6 +3973,15 @@
             "ice",
             "ghost"
           ],
+          "stats": {
+            "total": 618,
+            "hp": 68,
+            "atk": 85,
+            "def": 65,
+            "spa": 165,
+            "spd": 135,
+            "spe": 100
+          },
           "abilities": [
             {
               "id": "pixilate",
@@ -2990,32 +3989,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 518,
-        "hp": 68,
-        "atk": 65,
-        "def": 65,
-        "spa": 125,
-        "spd": 115,
-        "spe": 80
-      },
-      "abilities": [
-        {
-          "id": "synchronize",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "trace",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "telepathy",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -3045,6 +4018,32 @@
         "bug",
         "electric"
       ],
+      "stats": {
+        "total": 380,
+        "hp": 50,
+        "atk": 75,
+        "def": 75,
+        "spa": 65,
+        "spd": 65,
+        "spe": 50
+      },
+      "abilities": [
+        {
+          "id": "keen-eye",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "stall",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "prankster",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Sableye",
@@ -3070,6 +4069,15 @@
             "bug",
             "electric"
           ],
+          "stats": {
+            "total": 480,
+            "hp": 50,
+            "atk": 85,
+            "def": 125,
+            "spa": 85,
+            "spd": 115,
+            "spe": 20
+          },
           "abilities": [
             {
               "id": "magic-bounce",
@@ -3078,31 +4086,95 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "id": 303,
+      "name": "Mawile",
+      "nameTW": "大嘴娃",
+      "types": [
+        "steel",
+        "fairy"
+      ],
+      "moveTypes": [
+        "rock",
+        "dark",
+        "normal",
+        "fighting",
+        "fairy",
+        "fire",
+        "steel",
+        "grass",
+        "ice",
+        "poison",
+        "psychic",
+        "ghost",
+        "electric"
       ],
       "stats": {
         "total": 380,
         "hp": 50,
-        "atk": 75,
-        "def": 75,
-        "spa": 65,
-        "spd": 65,
+        "atk": 85,
+        "def": 85,
+        "spa": 55,
+        "spd": 55,
         "spe": 50
       },
       "abilities": [
         {
-          "id": "keen-eye",
+          "id": "hyper-cutter",
           "isHidden": false,
           "slot": 1
         },
         {
-          "id": "stall",
+          "id": "intimidate",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
-          "id": "prankster",
+          "id": "sheer-force",
           "isHidden": true,
           "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Mawile",
+          "types": [
+            "steel",
+            "fairy"
+          ],
+          "moveTypes": [
+            "rock",
+            "dark",
+            "normal",
+            "fighting",
+            "fairy",
+            "fire",
+            "steel",
+            "grass",
+            "ice",
+            "poison",
+            "psychic",
+            "ghost",
+            "electric"
+          ],
+          "stats": {
+            "total": 480,
+            "hp": 50,
+            "atk": 105,
+            "def": 125,
+            "spa": 55,
+            "spd": 95,
+            "spe": 50
+          },
+          "abilities": [
+            {
+              "id": "huge-power",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -3129,6 +4201,32 @@
         "grass",
         "electric"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 70,
+        "atk": 110,
+        "def": 180,
+        "spa": 60,
+        "spd": 60,
+        "spe": 50
+      },
+      "abilities": [
+        {
+          "id": "sturdy",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "rock-head",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "heavy-metal",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Aggron",
@@ -3150,6 +4248,15 @@
             "grass",
             "electric"
           ],
+          "stats": {
+            "total": 630,
+            "hp": 70,
+            "atk": 140,
+            "def": 230,
+            "spa": 60,
+            "spd": 80,
+            "spe": 50
+          },
           "abilities": [
             {
               "id": "filter",
@@ -3157,32 +4264,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 530,
-        "hp": 70,
-        "atk": 110,
-        "def": 180,
-        "spa": 60,
-        "spd": 60,
-        "spe": 50
-      },
-      "abilities": [
-        {
-          "id": "sturdy",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "rock-head",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "heavy-metal",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -3209,6 +4290,27 @@
         "rock",
         "electric"
       ],
+      "stats": {
+        "total": 410,
+        "hp": 60,
+        "atk": 60,
+        "def": 75,
+        "spa": 60,
+        "spd": 75,
+        "spe": 80
+      },
+      "abilities": [
+        {
+          "id": "pure-power",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "telepathy",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Medicham",
@@ -3231,6 +4333,15 @@
             "rock",
             "electric"
           ],
+          "stats": {
+            "total": 510,
+            "hp": 60,
+            "atk": 100,
+            "def": 85,
+            "spa": 80,
+            "spd": 85,
+            "spe": 100
+          },
           "abilities": [
             {
               "id": "pure-power",
@@ -3238,27 +4349,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 410,
-        "hp": 60,
-        "atk": 60,
-        "def": 75,
-        "spa": 60,
-        "spd": 75,
-        "spe": 80
-      },
-      "abilities": [
-        {
-          "id": "pure-power",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "telepathy",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -3280,32 +4370,6 @@
         "psychic",
         "grass"
       ],
-      "forms": [
-        {
-          "name": "Mega Manectric",
-          "types": [
-            "electric"
-          ],
-          "moveTypes": [
-            "dark",
-            "normal",
-            "electric",
-            "fire",
-            "ice",
-            "steel",
-            "bug",
-            "psychic",
-            "grass"
-          ],
-          "abilities": [
-            {
-              "id": "intimidate",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
-      ],
       "stats": {
         "total": 475,
         "hp": 70,
@@ -3323,13 +4387,48 @@
         },
         {
           "id": "lightning-rod",
-          "isHidden": false,
-          "slot": 2
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "minus",
           "isHidden": true,
           "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Manectric",
+          "types": [
+            "electric"
+          ],
+          "moveTypes": [
+            "dark",
+            "normal",
+            "electric",
+            "fire",
+            "ice",
+            "steel",
+            "bug",
+            "psychic",
+            "grass"
+          ],
+          "stats": {
+            "total": 575,
+            "hp": 70,
+            "atk": 75,
+            "def": 80,
+            "spa": 135,
+            "spd": 80,
+            "spe": 135
+          },
+          "abilities": [
+            {
+              "id": "intimidate",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -3354,6 +4453,27 @@
         "psychic",
         "dragon"
       ],
+      "stats": {
+        "total": 460,
+        "hp": 70,
+        "atk": 120,
+        "def": 40,
+        "spa": 95,
+        "spd": 40,
+        "spe": 95
+      },
+      "abilities": [
+        {
+          "id": "rough-skin",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "speed-boost",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Sharpedo",
@@ -3374,6 +4494,15 @@
             "psychic",
             "dragon"
           ],
+          "stats": {
+            "total": 560,
+            "hp": 70,
+            "atk": 140,
+            "def": 70,
+            "spa": 110,
+            "spd": 65,
+            "spe": 105
+          },
           "abilities": [
             {
               "id": "strong-jaw",
@@ -3381,27 +4510,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 460,
-        "hp": 70,
-        "atk": 120,
-        "def": 40,
-        "spa": 95,
-        "spd": 40,
-        "spe": 95
-      },
-      "abilities": [
-        {
-          "id": "rough-skin",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "speed-boost",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -3423,33 +4531,6 @@
         "dark",
         "grass",
         "psychic"
-      ],
-      "forms": [
-        {
-          "name": "Mega Camerupt",
-          "types": [
-            "fire",
-            "ground"
-          ],
-          "moveTypes": [
-            "rock",
-            "fighting",
-            "normal",
-            "ground",
-            "fire",
-            "steel",
-            "dark",
-            "grass",
-            "psychic"
-          ],
-          "abilities": [
-            {
-              "id": "sheer-force",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
       ],
       "stats": {
         "total": 460,
@@ -3473,8 +4554,44 @@
         },
         {
           "id": "anger-point",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Camerupt",
+          "types": [
+            "fire",
+            "ground"
+          ],
+          "moveTypes": [
+            "rock",
+            "fighting",
+            "normal",
+            "ground",
+            "fire",
+            "steel",
+            "dark",
+            "grass",
+            "psychic"
+          ],
+          "stats": {
+            "total": 560,
+            "hp": 70,
+            "atk": 120,
+            "def": 100,
+            "spa": 145,
+            "spd": 105,
+            "spe": 20
+          },
+          "abilities": [
+            {
+              "id": "sheer-force",
+              "isHidden": true,
+              "slot": 3
+            }
+          ]
         }
       ]
     },
@@ -3514,12 +4631,12 @@
         {
           "id": "drought",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "shell-armor",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -3543,6 +4660,27 @@
         "steel",
         "dark"
       ],
+      "stats": {
+        "total": 490,
+        "hp": 75,
+        "atk": 70,
+        "def": 90,
+        "spa": 70,
+        "spd": 105,
+        "spe": 80
+      },
+      "abilities": [
+        {
+          "id": "natural-cure",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "cloud-nine",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Altaria",
@@ -3562,6 +4700,15 @@
             "steel",
             "dark"
           ],
+          "stats": {
+            "total": 590,
+            "hp": 75,
+            "atk": 110,
+            "def": 110,
+            "spa": 110,
+            "spd": 105,
+            "spe": 80
+          },
           "abilities": [
             {
               "id": "pixilate",
@@ -3569,27 +4716,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 490,
-        "hp": 75,
-        "atk": 70,
-        "def": 90,
-        "spa": 70,
-        "spd": 105,
-        "spe": 80
-      },
-      "abilities": [
-        {
-          "id": "natural-cure",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "cloud-nine",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -3634,8 +4760,8 @@
         },
         {
           "id": "cute-charm",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -3695,6 +4821,32 @@
         "psychic",
         "grass"
       ],
+      "stats": {
+        "total": 455,
+        "hp": 64,
+        "atk": 115,
+        "def": 65,
+        "spa": 83,
+        "spd": 63,
+        "spe": 65
+      },
+      "abilities": [
+        {
+          "id": "insomnia",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "frisk",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "cursed-body",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
       "forms": [
         {
           "name": "Mega Banette",
@@ -3714,39 +4866,22 @@
             "psychic",
             "grass"
           ],
+          "stats": {
+            "total": 555,
+            "hp": 64,
+            "atk": 165,
+            "def": 75,
+            "spa": 93,
+            "spd": 83,
+            "spe": 75
+          },
           "abilities": [
             {
               "id": "prankster",
-              "isHidden": false,
-              "slot": 1
+              "isHidden": true,
+              "slot": 3
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 455,
-        "hp": 64,
-        "atk": 115,
-        "def": 65,
-        "spa": 83,
-        "spd": 63,
-        "spe": 65
-      },
-      "abilities": [
-        {
-          "id": "insomnia",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "frisk",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "cursed-body",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -3768,6 +4903,22 @@
         "dark",
         "ghost"
       ],
+      "stats": {
+        "total": 455,
+        "hp": 75,
+        "atk": 50,
+        "def": 80,
+        "spa": 95,
+        "spd": 90,
+        "spe": 65
+      },
+      "abilities": [
+        {
+          "id": "levitate",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
       "forms": [
         {
           "name": "Mega Chimecho",
@@ -3786,6 +4937,15 @@
             "dark",
             "ghost"
           ],
+          "stats": {
+            "total": 555,
+            "hp": 75,
+            "atk": 50,
+            "def": 110,
+            "spa": 135,
+            "spd": 120,
+            "spe": 65
+          },
           "abilities": [
             {
               "id": "levitate",
@@ -3793,22 +4953,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 455,
-        "hp": 75,
-        "atk": 50,
-        "def": 80,
-        "spa": 95,
-        "spd": 90,
-        "spe": 65
-      },
-      "abilities": [
-        {
-          "id": "levitate",
-          "isHidden": false,
-          "slot": 1
         }
       ]
     },
@@ -3835,6 +4979,32 @@
         "electric",
         "grass"
       ],
+      "stats": {
+        "total": 465,
+        "hp": 65,
+        "atk": 130,
+        "def": 60,
+        "spa": 75,
+        "spd": 60,
+        "spe": 75
+      },
+      "abilities": [
+        {
+          "id": "pressure",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "super-luck",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "justified",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Absol",
@@ -3857,6 +5027,15 @@
             "electric",
             "grass"
           ],
+          "stats": {
+            "total": 565,
+            "hp": 65,
+            "atk": 150,
+            "def": 60,
+            "spa": 115,
+            "spd": 60,
+            "spe": 115
+          },
           "abilities": [
             {
               "id": "magic-bounce",
@@ -3864,32 +5043,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 465,
-        "hp": 65,
-        "atk": 130,
-        "def": 60,
-        "spa": 75,
-        "spd": 60,
-        "spe": 75
-      },
-      "abilities": [
-        {
-          "id": "pressure",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "super-luck",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "justified",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -3910,6 +5063,32 @@
         "ghost",
         "grass"
       ],
+      "stats": {
+        "total": 480,
+        "hp": 80,
+        "atk": 80,
+        "def": 80,
+        "spa": 80,
+        "spd": 80,
+        "spe": 80
+      },
+      "abilities": [
+        {
+          "id": "inner-focus",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "ice-body",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "moody",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Glalie",
@@ -3926,6 +5105,15 @@
             "ghost",
             "grass"
           ],
+          "stats": {
+            "total": 580,
+            "hp": 80,
+            "atk": 120,
+            "def": 80,
+            "spa": 120,
+            "spd": 80,
+            "spe": 100
+          },
           "abilities": [
             {
               "id": "refrigerate",
@@ -3934,31 +5122,90 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "id": 376,
+      "name": "Metagross",
+      "nameTW": "巨金怪",
+      "types": [
+        "steel",
+        "psychic"
+      ],
+      "moveTypes": [
+        "flying",
+        "fighting",
+        "normal",
+        "dark",
+        "ground",
+        "steel",
+        "psychic",
+        "grass",
+        "ice",
+        "rock",
+        "ghost",
+        "poison",
+        "electric"
       ],
       "stats": {
-        "total": 480,
+        "total": 600,
         "hp": 80,
-        "atk": 80,
-        "def": 80,
-        "spa": 80,
-        "spd": 80,
-        "spe": 80
+        "atk": 135,
+        "def": 130,
+        "spa": 95,
+        "spd": 90,
+        "spe": 70
       },
       "abilities": [
         {
-          "id": "inner-focus",
+          "id": "clear-body",
           "isHidden": false,
           "slot": 1
         },
         {
-          "id": "ice-body",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "moody",
+          "id": "light-metal",
           "isHidden": true,
           "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Metagross",
+          "types": [
+            "steel",
+            "psychic"
+          ],
+          "moveTypes": [
+            "flying",
+            "fighting",
+            "normal",
+            "dark",
+            "ground",
+            "steel",
+            "psychic",
+            "grass",
+            "ice",
+            "rock",
+            "ghost",
+            "poison",
+            "electric"
+          ],
+          "stats": {
+            "total": 700,
+            "hp": 80,
+            "atk": 145,
+            "def": 150,
+            "spa": 105,
+            "spd": 110,
+            "spe": 110
+          },
+          "abilities": [
+            {
+              "id": "tough-claws",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -3998,8 +5245,8 @@
         },
         {
           "id": "shell-armor",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -4087,8 +5334,81 @@
         },
         {
           "id": "competitive",
+          "isHidden": false,
+          "slot": 2
+        }
+      ]
+    },
+    {
+      "id": 398,
+      "name": "Staraptor",
+      "nameTW": "姆克鷹",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "moveTypes": [
+        "flying",
+        "fire",
+        "fighting",
+        "normal",
+        "steel",
+        "dark",
+        "bug"
+      ],
+      "stats": {
+        "total": 485,
+        "hp": 85,
+        "atk": 120,
+        "def": 70,
+        "spa": 50,
+        "spd": 60,
+        "spe": 100
+      },
+      "abilities": [
+        {
+          "id": "intimidate",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "reckless",
           "isHidden": true,
           "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Staraptor",
+          "types": [
+            "fighting",
+            "flying"
+          ],
+          "moveTypes": [
+            "flying",
+            "fire",
+            "fighting",
+            "normal",
+            "steel",
+            "dark",
+            "bug"
+          ],
+          "stats": {
+            "total": 585,
+            "hp": 85,
+            "atk": 140,
+            "def": 100,
+            "spa": 60,
+            "spd": 90,
+            "spe": 110
+          },
+          "abilities": [
+            {
+              "id": "contrary",
+              "isHidden": true,
+              "slot": 3
+            }
+          ]
         }
       ]
     },
@@ -4129,12 +5449,12 @@
         {
           "id": "intimidate",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "guts",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -4168,7 +5488,7 @@
         {
           "id": "natural-cure",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "poison-point",
@@ -4177,8 +5497,8 @@
         },
         {
           "id": "technician",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
         }
       ]
     },
@@ -4217,7 +5537,7 @@
         {
           "id": "mold-breaker",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "sheer-force",
@@ -4292,6 +5612,32 @@
         "ghost",
         "electric"
       ],
+      "stats": {
+        "total": 480,
+        "hp": 65,
+        "atk": 76,
+        "def": 84,
+        "spa": 54,
+        "spd": 96,
+        "spe": 105
+      },
+      "abilities": [
+        {
+          "id": "cute-charm",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "klutz",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "limber",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
       "forms": [
         {
           "name": "Mega Lopunny",
@@ -4315,39 +5661,22 @@
             "ghost",
             "electric"
           ],
+          "stats": {
+            "total": 580,
+            "hp": 65,
+            "atk": 136,
+            "def": 94,
+            "spa": 54,
+            "spd": 96,
+            "spe": 135
+          },
           "abilities": [
             {
               "id": "scrappy",
               "isHidden": false,
-              "slot": 1
+              "slot": 2
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 480,
-        "hp": 65,
-        "atk": 76,
-        "def": 84,
-        "spa": 54,
-        "spd": 96,
-        "spe": 105
-      },
-      "abilities": [
-        {
-          "id": "cute-charm",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "klutz",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "limber",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -4381,7 +5710,7 @@
         {
           "id": "pressure",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "infiltrator",
@@ -4413,6 +5742,27 @@
         "ghost",
         "electric"
       ],
+      "stats": {
+        "total": 600,
+        "hp": 108,
+        "atk": 130,
+        "def": 95,
+        "spa": 80,
+        "spd": 85,
+        "spe": 102
+      },
+      "abilities": [
+        {
+          "id": "sand-veil",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "rough-skin",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
       "forms": [
         {
           "name": "Mega Garchomp",
@@ -4435,6 +5785,15 @@
             "ghost",
             "electric"
           ],
+          "stats": {
+            "total": 700,
+            "hp": 108,
+            "atk": 170,
+            "def": 115,
+            "spa": 120,
+            "spd": 95,
+            "spe": 92
+          },
           "abilities": [
             {
               "id": "sand-force",
@@ -4442,27 +5801,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 600,
-        "hp": 108,
-        "atk": 130,
-        "def": 95,
-        "spa": 80,
-        "spd": 85,
-        "spe": 102
-      },
-      "abilities": [
-        {
-          "id": "sand-veil",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "rough-skin",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -4492,6 +5830,32 @@
         "grass",
         "water"
       ],
+      "stats": {
+        "total": 525,
+        "hp": 70,
+        "atk": 110,
+        "def": 70,
+        "spa": 115,
+        "spd": 70,
+        "spe": 90
+      },
+      "abilities": [
+        {
+          "id": "steadfast",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "inner-focus",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "justified",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Lucario",
@@ -4517,6 +5881,15 @@
             "grass",
             "water"
           ],
+          "stats": {
+            "total": 625,
+            "hp": 70,
+            "atk": 145,
+            "def": 88,
+            "spa": 140,
+            "spd": 70,
+            "spe": 112
+          },
           "abilities": [
             {
               "id": "adaptability",
@@ -4524,32 +5897,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 525,
-        "hp": 70,
-        "atk": 110,
-        "def": 70,
-        "spa": 115,
-        "spd": 70,
-        "spe": 90
-      },
-      "abilities": [
-        {
-          "id": "steadfast",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "inner-focus",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "justified",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -4589,8 +5936,8 @@
         },
         {
           "id": "sand-force",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -4665,6 +6012,27 @@
         "rock",
         "ghost"
       ],
+      "stats": {
+        "total": 494,
+        "hp": 90,
+        "atk": 92,
+        "def": 75,
+        "spa": 92,
+        "spd": 85,
+        "spe": 60
+      },
+      "abilities": [
+        {
+          "id": "snow-warning",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "soundproof",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Abomasnow",
@@ -4685,6 +6053,15 @@
             "rock",
             "ghost"
           ],
+          "stats": {
+            "total": 594,
+            "hp": 90,
+            "atk": 132,
+            "def": 105,
+            "spa": 132,
+            "spd": 105,
+            "spe": 30
+          },
           "abilities": [
             {
               "id": "snow-warning",
@@ -4692,27 +6069,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 494,
-        "hp": 90,
-        "atk": 92,
-        "def": 75,
-        "spa": 92,
-        "spd": 85,
-        "spe": 60
-      },
-      "abilities": [
-        {
-          "id": "snow-warning",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "soundproof",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -4751,7 +6107,7 @@
         {
           "id": "pressure",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "pickpocket",
@@ -4796,8 +6152,8 @@
       "abilities": [
         {
           "id": "lightning-rod",
-          "isHidden": false,
-          "slot": 1
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "solid-rock",
@@ -4841,8 +6197,8 @@
       "abilities": [
         {
           "id": "leaf-guard",
-          "isHidden": false,
-          "slot": 1
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "chlorophyll",
@@ -4886,8 +6242,8 @@
         },
         {
           "id": "ice-body",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
         }
       ]
     },
@@ -4935,7 +6291,7 @@
         {
           "id": "sand-veil",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "poison-heal",
@@ -4980,12 +6336,12 @@
         {
           "id": "snow-cloak",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "thick-fat",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -5015,6 +6371,32 @@
         "rock",
         "bug"
       ],
+      "stats": {
+        "total": 518,
+        "hp": 68,
+        "atk": 125,
+        "def": 65,
+        "spa": 65,
+        "spd": 115,
+        "spe": 80
+      },
+      "abilities": [
+        {
+          "id": "steadfast",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "sharpness",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "justified",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Gallade",
@@ -5040,39 +6422,22 @@
             "rock",
             "bug"
           ],
+          "stats": {
+            "total": 618,
+            "hp": 68,
+            "atk": 165,
+            "def": 95,
+            "spa": 65,
+            "spd": 115,
+            "spe": 110
+          },
           "abilities": [
             {
               "id": "inner-focus",
               "isHidden": false,
-              "slot": 1
+              "slot": 2
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 518,
-        "hp": 68,
-        "atk": 125,
-        "def": 65,
-        "spa": 65,
-        "spd": 115,
-        "spe": 80
-      },
-      "abilities": [
-        {
-          "id": "steadfast",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "sharpness",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "justified",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -5095,6 +6460,27 @@
         "electric",
         "grass"
       ],
+      "stats": {
+        "total": 480,
+        "hp": 70,
+        "atk": 80,
+        "def": 70,
+        "spa": 80,
+        "spd": 70,
+        "spe": 110
+      },
+      "abilities": [
+        {
+          "id": "snow-cloak",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "cursed-body",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
       "forms": [
         {
           "name": "Mega Froslass",
@@ -5113,6 +6499,15 @@
             "electric",
             "grass"
           ],
+          "stats": {
+            "total": 580,
+            "hp": 70,
+            "atk": 80,
+            "def": 70,
+            "spa": 140,
+            "spd": 100,
+            "spe": 120
+          },
           "abilities": [
             {
               "id": "snow-warning",
@@ -5120,27 +6515,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 480,
-        "hp": 70,
-        "atk": 80,
-        "def": 70,
-        "spa": 80,
-        "spd": 70,
-        "spe": 110
-      },
-      "abilities": [
-        {
-          "id": "snow-cloak",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "cursed-body",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -5163,6 +6537,22 @@
         "ice",
         "flying",
         "grass"
+      ],
+      "stats": {
+        "total": 440,
+        "hp": 50,
+        "atk": 50,
+        "def": 77,
+        "spa": 95,
+        "spd": 77,
+        "spe": 91
+      },
+      "abilities": [
+        {
+          "id": "levitate",
+          "isHidden": false,
+          "slot": 1
+        }
       ],
       "forms": [
         {
@@ -5323,22 +6713,6 @@
             }
           ]
         }
-      ],
-      "stats": {
-        "total": 440,
-        "hp": 50,
-        "atk": 50,
-        "def": 77,
-        "spa": 95,
-        "spd": 77,
-        "spe": 91
-      },
-      "abilities": [
-        {
-          "id": "levitate",
-          "isHidden": false,
-          "slot": 1
-        }
       ]
     },
     {
@@ -5401,6 +6775,27 @@
         "electric",
         "psychic"
       ],
+      "stats": {
+        "total": 528,
+        "hp": 110,
+        "atk": 123,
+        "def": 65,
+        "spa": 100,
+        "spd": 65,
+        "spe": 65
+      },
+      "abilities": [
+        {
+          "id": "blaze",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "reckless",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Emboar",
@@ -5422,34 +6817,22 @@
             "electric",
             "psychic"
           ],
+          "stats": {
+            "total": 628,
+            "hp": 110,
+            "atk": 148,
+            "def": 75,
+            "spa": 110,
+            "spd": 110,
+            "spe": 75
+          },
           "abilities": [
             {
               "id": "mold-breaker",
               "isHidden": false,
-              "slot": 1
+              "slot": 2
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 528,
-        "hp": 110,
-        "atk": 123,
-        "def": 65,
-        "spa": 100,
-        "spd": 65,
-        "spe": 65
-      },
-      "abilities": [
-        {
-          "id": "blaze",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "reckless",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -5472,6 +6855,37 @@
         "steel",
         "bug"
       ],
+      "stats": {
+        "total": 528,
+        "hp": 95,
+        "atk": 100,
+        "def": 85,
+        "spa": 108,
+        "spd": 70,
+        "spe": 70
+      },
+      "abilities": [
+        {
+          "id": "torrent",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "shell-armor",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "torrent",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "sharpness",
+          "isHidden": false,
+          "slot": 2
+        }
+      ],
       "forms": [
         {
           "name": "Samurott",
@@ -5491,28 +6905,37 @@
             "steel",
             "bug"
           ],
-          "abilities": []
-        }
-      ],
-      "stats": {
-        "total": 528,
-        "hp": 95,
-        "atk": 100,
-        "def": 85,
-        "spa": 108,
-        "spd": 70,
-        "spe": 70
-      },
-      "abilities": [
-        {
-          "id": "torrent",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "shell-armor",
-          "isHidden": true,
-          "slot": 3
+          "stats": {
+            "total": 528,
+            "hp": 90,
+            "atk": 108,
+            "def": 80,
+            "spa": 100,
+            "spd": 65,
+            "spe": 85
+          },
+          "abilities": [
+            {
+              "id": "torrent",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "shell-armor",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "torrent",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "sharpness",
+              "isHidden": false,
+              "slot": 2
+            }
+          ]
         }
       ]
     },
@@ -5555,7 +6978,7 @@
         {
           "id": "keen-eye",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "analytic",
@@ -5643,13 +7066,13 @@
       "abilities": [
         {
           "id": "gluttony",
-          "isHidden": false,
-          "slot": 1
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "overgrow",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -5685,13 +7108,13 @@
       "abilities": [
         {
           "id": "gluttony",
-          "isHidden": false,
-          "slot": 1
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "blaze",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -5728,11 +7151,55 @@
       "abilities": [
         {
           "id": "gluttony",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "torrent",
+          "isHidden": false,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "id": 518,
+      "name": "Musharna",
+      "nameTW": "夢夢蝕",
+      "types": [
+        "psychic"
+      ],
+      "moveTypes": [
+        "electric",
+        "fairy",
+        "grass",
+        "psychic",
+        "normal",
+        "steel",
+        "rock",
+        "ghost"
+      ],
+      "stats": {
+        "total": 487,
+        "hp": 116,
+        "atk": 55,
+        "def": 85,
+        "spa": 107,
+        "spd": 95,
+        "spe": 29
+      },
+      "abilities": [
+        {
+          "id": "forewarn",
           "isHidden": false,
           "slot": 1
         },
         {
-          "id": "torrent",
+          "id": "synchronize",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "telepathy",
           "isHidden": true,
           "slot": 3
         }
@@ -5758,6 +7225,32 @@
         "rock",
         "ghost"
       ],
+      "stats": {
+        "total": 508,
+        "hp": 110,
+        "atk": 135,
+        "def": 60,
+        "spa": 50,
+        "spd": 65,
+        "spe": 88
+      },
+      "abilities": [
+        {
+          "id": "sand-rush",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "sand-force",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "mold-breaker",
+          "isHidden": false,
+          "slot": 2
+        }
+      ],
       "forms": [
         {
           "name": "Mega Excadrill",
@@ -5777,6 +7270,15 @@
             "rock",
             "ghost"
           ],
+          "stats": {
+            "total": 608,
+            "hp": 110,
+            "atk": 165,
+            "def": 100,
+            "spa": 65,
+            "spd": 65,
+            "spe": 103
+          },
           "abilities": [
             {
               "id": "piercing-drill",
@@ -5784,32 +7286,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 508,
-        "hp": 110,
-        "atk": 135,
-        "def": 60,
-        "spa": 50,
-        "spd": 65,
-        "spe": 88
-      },
-      "abilities": [
-        {
-          "id": "sand-rush",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "sand-force",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "mold-breaker",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -5835,6 +7311,32 @@
         "ghost",
         "electric"
       ],
+      "stats": {
+        "total": 445,
+        "hp": 103,
+        "atk": 60,
+        "def": 86,
+        "spa": 60,
+        "spd": 86,
+        "spe": 50
+      },
+      "abilities": [
+        {
+          "id": "healer",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "regenerator",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "klutz",
+          "isHidden": false,
+          "slot": 2
+        }
+      ],
       "forms": [
         {
           "name": "Mega Audino",
@@ -5857,6 +7359,15 @@
             "ghost",
             "electric"
           ],
+          "stats": {
+            "total": 545,
+            "hp": 103,
+            "atk": 60,
+            "def": 126,
+            "spa": 80,
+            "spd": 126,
+            "spe": 50
+          },
           "abilities": [
             {
               "id": "healer",
@@ -5864,32 +7375,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 445,
-        "hp": 103,
-        "atk": 60,
-        "def": 86,
-        "spa": 60,
-        "spd": 86,
-        "spe": 50
-      },
-      "abilities": [
-        {
-          "id": "healer",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "regenerator",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "klutz",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -5930,13 +7415,97 @@
         },
         {
           "id": "sheer-force",
-          "isHidden": false,
-          "slot": 2
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "iron-fist",
           "isHidden": true,
           "slot": 3
+        }
+      ]
+    },
+    {
+      "id": 545,
+      "name": "Scolipede",
+      "nameTW": "蜈蚣王",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "moveTypes": [
+        "poison",
+        "dark",
+        "bug",
+        "ground",
+        "normal",
+        "steel",
+        "ghost",
+        "rock",
+        "grass",
+        "fighting"
+      ],
+      "stats": {
+        "total": 485,
+        "hp": 60,
+        "atk": 100,
+        "def": 89,
+        "spa": 55,
+        "spd": 69,
+        "spe": 112
+      },
+      "abilities": [
+        {
+          "id": "poison-point",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "swarm",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "speed-boost",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Scolipede",
+          "types": [
+            "bug",
+            "poison"
+          ],
+          "moveTypes": [
+            "poison",
+            "dark",
+            "bug",
+            "ground",
+            "normal",
+            "steel",
+            "ghost",
+            "rock",
+            "grass",
+            "fighting"
+          ],
+          "stats": {
+            "total": 585,
+            "hp": 60,
+            "atk": 140,
+            "def": 149,
+            "spa": 75,
+            "spd": 99,
+            "spe": 62
+          },
+          "abilities": [
+            {
+              "id": "shell-armor",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -5970,13 +7539,13 @@
       "abilities": [
         {
           "id": "prankster",
-          "isHidden": false,
-          "slot": 1
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "infiltrator",
-          "isHidden": false,
-          "slot": 2
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "chlorophyll",
@@ -6027,13 +7596,103 @@
         },
         {
           "id": "moxie",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "anger-point",
+          "isHidden": false,
+          "slot": 2
+        }
+      ]
+    },
+    {
+      "id": 560,
+      "name": "Scrafty",
+      "nameTW": "頭巾混混",
+      "types": [
+        "dark",
+        "fighting"
+      ],
+      "moveTypes": [
+        "poison",
+        "dark",
+        "normal",
+        "fighting",
+        "ground",
+        "dragon",
+        "fire",
+        "grass",
+        "rock",
+        "ice",
+        "steel",
+        "electric",
+        "psychic"
+      ],
+      "stats": {
+        "total": 488,
+        "hp": 65,
+        "atk": 90,
+        "def": 115,
+        "spa": 45,
+        "spd": 115,
+        "spe": 58
+      },
+      "abilities": [
+        {
+          "id": "shed-skin",
           "isHidden": false,
           "slot": 2
         },
         {
-          "id": "anger-point",
+          "id": "moxie",
           "isHidden": true,
           "slot": 3
+        },
+        {
+          "id": "intimidate",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Scrafty",
+          "types": [
+            "dark",
+            "fighting"
+          ],
+          "moveTypes": [
+            "poison",
+            "dark",
+            "normal",
+            "fighting",
+            "ground",
+            "dragon",
+            "fire",
+            "grass",
+            "rock",
+            "ice",
+            "steel",
+            "electric",
+            "psychic"
+          ],
+          "stats": {
+            "total": 588,
+            "hp": 65,
+            "atk": 130,
+            "def": 135,
+            "spa": 55,
+            "spd": 135,
+            "spe": 68
+          },
+          "abilities": [
+            {
+              "id": "intimidate",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -6104,8 +7763,8 @@
         },
         {
           "id": "weak-armor",
-          "isHidden": false,
-          "slot": 2
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "aftermath",
@@ -6135,6 +7794,27 @@
         "poison",
         "ice"
       ],
+      "stats": {
+        "total": 510,
+        "hp": 60,
+        "atk": 105,
+        "def": 60,
+        "spa": 120,
+        "spd": 60,
+        "spe": 105
+      },
+      "abilities": [
+        {
+          "id": "illusion",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "illusion",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
       "forms": [
         {
           "name": "Zoroark",
@@ -6156,23 +7836,27 @@
             "poison",
             "ice"
           ],
-          "abilities": []
-        }
-      ],
-      "stats": {
-        "total": 510,
-        "hp": 60,
-        "atk": 105,
-        "def": 60,
-        "spa": 120,
-        "spd": 60,
-        "spe": 105
-      },
-      "abilities": [
-        {
-          "id": "illusion",
-          "isHidden": false,
-          "slot": 1
+          "stats": {
+            "total": 510,
+            "hp": 55,
+            "atk": 100,
+            "def": 60,
+            "spa": 125,
+            "spd": 60,
+            "spe": 110
+          },
+          "abilities": [
+            {
+              "id": "illusion",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "illusion",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -6208,8 +7892,8 @@
       "abilities": [
         {
           "id": "overcoat",
-          "isHidden": false,
-          "slot": 1
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "magic-guard",
@@ -6251,12 +7935,12 @@
         {
           "id": "ice-body",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "snow-warning",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "weak-armor",
@@ -6305,6 +7989,90 @@
       ]
     },
     {
+      "id": 604,
+      "name": "Eelektross",
+      "nameTW": "麻麻鰻魚王",
+      "types": [
+        "electric"
+      ],
+      "moveTypes": [
+        "poison",
+        "flying",
+        "fighting",
+        "normal",
+        "ground",
+        "electric",
+        "dark",
+        "dragon",
+        "fire",
+        "steel",
+        "grass",
+        "ghost",
+        "water",
+        "bug",
+        "psychic",
+        "rock"
+      ],
+      "stats": {
+        "total": 515,
+        "hp": 85,
+        "atk": 115,
+        "def": 80,
+        "spa": 105,
+        "spd": 80,
+        "spe": 50
+      },
+      "abilities": [
+        {
+          "id": "levitate",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Eelektross",
+          "types": [
+            "electric"
+          ],
+          "moveTypes": [
+            "poison",
+            "flying",
+            "fighting",
+            "normal",
+            "ground",
+            "electric",
+            "dark",
+            "dragon",
+            "fire",
+            "steel",
+            "grass",
+            "ghost",
+            "water",
+            "bug",
+            "psychic",
+            "rock"
+          ],
+          "stats": {
+            "total": 615,
+            "hp": 85,
+            "atk": 145,
+            "def": 80,
+            "spa": 135,
+            "spd": 90,
+            "spe": 80
+          },
+          "abilities": [
+            {
+              "id": "eelevate",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 609,
       "name": "Chandelure",
       "nameTW": "水晶燈火靈",
@@ -6321,32 +8089,6 @@
         "ghost",
         "psychic",
         "bug"
-      ],
-      "forms": [
-        {
-          "name": "Mega Chandelure",
-          "types": [
-            "ghost",
-            "fire"
-          ],
-          "moveTypes": [
-            "fire",
-            "poison",
-            "dark",
-            "grass",
-            "normal",
-            "ghost",
-            "psychic",
-            "bug"
-          ],
-          "abilities": [
-            {
-              "id": "infiltrator",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
       ],
       "stats": {
         "total": 520,
@@ -6372,6 +8114,41 @@
           "id": "infiltrator",
           "isHidden": true,
           "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Chandelure",
+          "types": [
+            "ghost",
+            "fire"
+          ],
+          "moveTypes": [
+            "fire",
+            "poison",
+            "dark",
+            "grass",
+            "normal",
+            "ghost",
+            "psychic",
+            "bug"
+          ],
+          "stats": {
+            "total": 620,
+            "hp": 60,
+            "atk": 75,
+            "def": 110,
+            "spa": 175,
+            "spd": 110,
+            "spe": 90
+          },
+          "abilities": [
+            {
+              "id": "infiltrator",
+              "isHidden": true,
+              "slot": 3
+            }
+          ]
         }
       ]
     },
@@ -6445,6 +8222,37 @@
         "steel",
         "ice"
       ],
+      "stats": {
+        "total": 471,
+        "hp": 109,
+        "atk": 66,
+        "def": 84,
+        "spa": 81,
+        "spd": 99,
+        "spe": 32
+      },
+      "abilities": [
+        {
+          "id": "static",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "limber",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "sand-veil",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "mimicry",
+          "isHidden": false,
+          "slot": 4
+        }
+      ],
       "forms": [
         {
           "name": "Stunfisk",
@@ -6465,33 +8273,37 @@
             "steel",
             "ice"
           ],
-          "abilities": []
-        }
-      ],
-      "stats": {
-        "total": 471,
-        "hp": 109,
-        "atk": 66,
-        "def": 84,
-        "spa": 81,
-        "spd": 99,
-        "spe": 32
-      },
-      "abilities": [
-        {
-          "id": "static",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "limber",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "sand-veil",
-          "isHidden": true,
-          "slot": 3
+          "stats": {
+            "total": 471,
+            "hp": 109,
+            "atk": 81,
+            "def": 99,
+            "spa": 66,
+            "spd": 84,
+            "spe": 32
+          },
+          "abilities": [
+            {
+              "id": "static",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "limber",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "sand-veil",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "mimicry",
+              "isHidden": false,
+              "slot": 4
+            }
+          ]
         }
       ]
     },
@@ -6518,6 +8330,32 @@
         "psychic",
         "rock"
       ],
+      "stats": {
+        "total": 483,
+        "hp": 89,
+        "atk": 124,
+        "def": 80,
+        "spa": 55,
+        "spd": 80,
+        "spe": 55
+      },
+      "abilities": [
+        {
+          "id": "iron-fist",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "klutz",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "no-guard",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
       "forms": [
         {
           "name": "Mega Golurk",
@@ -6540,6 +8378,15 @@
             "psychic",
             "rock"
           ],
+          "stats": {
+            "total": 583,
+            "hp": 89,
+            "atk": 159,
+            "def": 105,
+            "spa": 70,
+            "spd": 105,
+            "spe": 55
+          },
           "abilities": [
             {
               "id": "unseen-fist",
@@ -6547,32 +8394,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 483,
-        "hp": 89,
-        "atk": 124,
-        "def": 80,
-        "spa": 55,
-        "spd": 80,
-        "spe": 55
-      },
-      "abilities": [
-        {
-          "id": "iron-fist",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "klutz",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "no-guard",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -6649,12 +8470,12 @@
         {
           "id": "flame-body",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "swarm",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -6682,6 +8503,27 @@
         "electric",
         "psychic"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 88,
+        "atk": 107,
+        "def": 122,
+        "spa": 74,
+        "spd": 75,
+        "spe": 64
+      },
+      "abilities": [
+        {
+          "id": "overgrow",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "bulletproof",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Chesnaught",
@@ -6705,34 +8547,22 @@
             "electric",
             "psychic"
           ],
+          "stats": {
+            "total": 630,
+            "hp": 88,
+            "atk": 137,
+            "def": 172,
+            "spa": 74,
+            "spd": 115,
+            "spe": 44
+          },
           "abilities": [
             {
               "id": "bulletproof",
-              "isHidden": false,
-              "slot": 1
+              "isHidden": true,
+              "slot": 3
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 530,
-        "hp": 88,
-        "atk": 107,
-        "def": 122,
-        "spa": 74,
-        "spd": 75,
-        "spe": 64
-      },
-      "abilities": [
-        {
-          "id": "overgrow",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "bulletproof",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -6757,6 +8587,27 @@
         "ground",
         "electric"
       ],
+      "stats": {
+        "total": 534,
+        "hp": 75,
+        "atk": 69,
+        "def": 72,
+        "spa": 114,
+        "spd": 100,
+        "spe": 104
+      },
+      "abilities": [
+        {
+          "id": "blaze",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "magician",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Delphox",
@@ -6777,6 +8628,15 @@
             "ground",
             "electric"
           ],
+          "stats": {
+            "total": 634,
+            "hp": 75,
+            "atk": 69,
+            "def": 72,
+            "spa": 159,
+            "spd": 125,
+            "spe": 134
+          },
           "abilities": [
             {
               "id": "levitate",
@@ -6784,27 +8644,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 534,
-        "hp": 75,
-        "atk": 69,
-        "def": 72,
-        "spa": 114,
-        "spd": 100,
-        "spe": 104
-      },
-      "abilities": [
-        {
-          "id": "blaze",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "magician",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -6831,6 +8670,27 @@
         "ghost",
         "bug"
       ],
+      "stats": {
+        "total": 530,
+        "hp": 72,
+        "atk": 95,
+        "def": 67,
+        "spa": 103,
+        "spd": 71,
+        "spe": 122
+      },
+      "abilities": [
+        {
+          "id": "torrent",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "protean",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Greninja",
@@ -6853,34 +8713,22 @@
             "ghost",
             "bug"
           ],
+          "stats": {
+            "total": 630,
+            "hp": 72,
+            "atk": 125,
+            "def": 77,
+            "spa": 133,
+            "spd": 81,
+            "spe": 142
+          },
           "abilities": [
             {
               "id": "protean",
-              "isHidden": false,
-              "slot": 1
+              "isHidden": true,
+              "slot": 3
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 530,
-        "hp": 72,
-        "atk": 95,
-        "def": 67,
-        "spa": 103,
-        "spd": 71,
-        "spe": 122
-      },
-      "abilities": [
-        {
-          "id": "torrent",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "protean",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -6930,8 +8778,8 @@
         },
         {
           "id": "huge-power",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -6966,7 +8814,7 @@
         {
           "id": "flame-body",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "gale-wings",
@@ -7020,6 +8868,88 @@
       ]
     },
     {
+      "id": 668,
+      "name": "Pyroar",
+      "nameTW": "火炎獅",
+      "types": [
+        "fire",
+        "normal"
+      ],
+      "moveTypes": [
+        "flying",
+        "normal",
+        "ground",
+        "fire",
+        "dark",
+        "steel",
+        "psychic",
+        "grass",
+        "electric"
+      ],
+      "stats": {
+        "total": 507,
+        "hp": 86,
+        "atk": 68,
+        "def": 72,
+        "spa": 109,
+        "spd": 66,
+        "spe": 106
+      },
+      "abilities": [
+        {
+          "id": "rivalry",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "unnerve",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "moxie",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Pyroar",
+          "types": [
+            "fire",
+            "normal"
+          ],
+          "moveTypes": [
+            "flying",
+            "normal",
+            "ground",
+            "fire",
+            "dark",
+            "steel",
+            "psychic",
+            "grass",
+            "electric"
+          ],
+          "stats": {
+            "total": 607,
+            "hp": 86,
+            "atk": 88,
+            "def": 92,
+            "spa": 129,
+            "spd": 86,
+            "spe": 126
+          },
+          "abilities": [
+            {
+              "id": "fire-mane",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 670,
       "name": "Floette",
       "nameTW": "花葉蒂",
@@ -7033,29 +8963,6 @@
         "grass",
         "bug",
         "psychic"
-      ],
-      "forms": [
-        {
-          "name": "Mega Floette",
-          "types": [
-            "fairy"
-          ],
-          "moveTypes": [
-            "fairy",
-            "water",
-            "normal",
-            "grass",
-            "bug",
-            "psychic"
-          ],
-          "abilities": [
-            {
-              "id": "fairy-aura",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
       ],
       "stats": {
         "total": 551,
@@ -7076,6 +8983,38 @@
           "id": "symbiosis",
           "isHidden": true,
           "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Floette",
+          "types": [
+            "fairy"
+          ],
+          "moveTypes": [
+            "fairy",
+            "water",
+            "normal",
+            "grass",
+            "bug",
+            "psychic"
+          ],
+          "stats": {
+            "total": 651,
+            "hp": 74,
+            "atk": 85,
+            "def": 87,
+            "spa": 155,
+            "spd": 148,
+            "spe": 102
+          },
+          "abilities": [
+            {
+              "id": "fairy-aura",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -7154,8 +9093,8 @@
       "abilities": [
         {
           "id": "iron-fist",
-          "isHidden": false,
-          "slot": 1
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "mold-breaker",
@@ -7164,8 +9103,8 @@
         },
         {
           "id": "scrappy",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
         }
       ]
     },
@@ -7224,32 +9163,6 @@
         "steel",
         "ghost"
       ],
-      "forms": [
-        {
-          "name": "Mega Meowstic",
-          "types": [
-            "psychic"
-          ],
-          "moveTypes": [
-            "fairy",
-            "electric",
-            "normal",
-            "dark",
-            "ground",
-            "grass",
-            "psychic",
-            "steel",
-            "ghost"
-          ],
-          "abilities": [
-            {
-              "id": "trace",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
-      ],
       "stats": {
         "total": 466,
         "hp": 74,
@@ -7267,13 +9180,53 @@
         },
         {
           "id": "infiltrator",
-          "isHidden": false,
-          "slot": 2
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "prankster",
           "isHidden": true,
           "slot": 3
+        },
+        {
+          "id": "competitive",
+          "isHidden": false,
+          "slot": 2
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Meowstic",
+          "types": [
+            "psychic"
+          ],
+          "moveTypes": [
+            "fairy",
+            "electric",
+            "normal",
+            "dark",
+            "ground",
+            "grass",
+            "psychic",
+            "steel",
+            "ghost"
+          ],
+          "stats": {
+            "total": 566,
+            "hp": 74,
+            "atk": 48,
+            "def": 76,
+            "spa": 143,
+            "spd": 101,
+            "spe": 124
+          },
+          "abilities": [
+            {
+              "id": "trace",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -7386,8 +9339,272 @@
         },
         {
           "id": "unburden",
+          "isHidden": false,
+          "slot": 2
+        }
+      ]
+    },
+    {
+      "id": 687,
+      "name": "Malamar",
+      "nameTW": "烏賊王",
+      "types": [
+        "dark",
+        "psychic"
+      ],
+      "moveTypes": [
+        "flying",
+        "dark",
+        "normal",
+        "psychic",
+        "fire",
+        "water",
+        "bug",
+        "poison",
+        "fighting",
+        "rock",
+        "electric",
+        "grass"
+      ],
+      "stats": {
+        "total": 482,
+        "hp": 86,
+        "atk": 92,
+        "def": 88,
+        "spa": 68,
+        "spd": 75,
+        "spe": 73
+      },
+      "abilities": [
+        {
+          "id": "contrary",
           "isHidden": true,
           "slot": 3
+        },
+        {
+          "id": "suction-cups",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "infiltrator",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Malamar",
+          "types": [
+            "dark",
+            "psychic"
+          ],
+          "moveTypes": [
+            "flying",
+            "dark",
+            "normal",
+            "psychic",
+            "fire",
+            "water",
+            "bug",
+            "poison",
+            "fighting",
+            "rock",
+            "electric",
+            "grass"
+          ],
+          "stats": {
+            "total": 582,
+            "hp": 86,
+            "atk": 102,
+            "def": 88,
+            "spa": 98,
+            "spd": 120,
+            "spe": 88
+          },
+          "abilities": [
+            {
+              "id": "contrary",
+              "isHidden": true,
+              "slot": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 689,
+      "name": "Barbaracle",
+      "nameTW": "龜足巨鎧",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "moveTypes": [
+        "rock",
+        "water",
+        "dark",
+        "ice",
+        "fighting",
+        "ground",
+        "normal",
+        "dragon",
+        "grass",
+        "poison",
+        "ghost",
+        "bug"
+      ],
+      "stats": {
+        "total": 500,
+        "hp": 72,
+        "atk": 105,
+        "def": 115,
+        "spa": 54,
+        "spd": 86,
+        "spe": 68
+      },
+      "abilities": [
+        {
+          "id": "tough-claws",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "sniper",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "pickpocket",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Barbaracle",
+          "types": [
+            "rock",
+            "fighting"
+          ],
+          "moveTypes": [
+            "rock",
+            "water",
+            "dark",
+            "ice",
+            "fighting",
+            "ground",
+            "normal",
+            "dragon",
+            "grass",
+            "poison",
+            "ghost",
+            "bug"
+          ],
+          "stats": {
+            "total": 600,
+            "hp": 72,
+            "atk": 140,
+            "def": 130,
+            "spa": 64,
+            "spd": 106,
+            "spe": 88
+          },
+          "abilities": [
+            {
+              "id": "tough-claws",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 691,
+      "name": "Dragalge",
+      "nameTW": "毒藻龍",
+      "types": [
+        "poison",
+        "dragon"
+      ],
+      "moveTypes": [
+        "poison",
+        "water",
+        "dragon",
+        "normal",
+        "fighting",
+        "ice",
+        "steel",
+        "ground",
+        "fairy",
+        "ghost",
+        "dark",
+        "electric"
+      ],
+      "stats": {
+        "total": 494,
+        "hp": 65,
+        "atk": 75,
+        "def": 90,
+        "spa": 97,
+        "spd": 123,
+        "spe": 44
+      },
+      "abilities": [
+        {
+          "id": "poison-point",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "poison-touch",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "adaptability",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Dragalge",
+          "types": [
+            "poison",
+            "dragon"
+          ],
+          "moveTypes": [
+            "poison",
+            "water",
+            "dragon",
+            "normal",
+            "fighting",
+            "ice",
+            "steel",
+            "ground",
+            "fairy",
+            "ghost",
+            "dark",
+            "electric"
+          ],
+          "stats": {
+            "total": 594,
+            "hp": 65,
+            "atk": 85,
+            "def": 105,
+            "spa": 132,
+            "spd": 163,
+            "spe": 44
+          },
+          "abilities": [
+            {
+              "id": "regenerator",
+              "isHidden": true,
+              "slot": 3
+            }
+          ]
         }
       ]
     },
@@ -7465,12 +9682,12 @@
         {
           "id": "dry-skin",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "sand-veil",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "solar-power",
@@ -7519,8 +9736,8 @@
         },
         {
           "id": "rock-head",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -7561,8 +9778,8 @@
         },
         {
           "id": "snow-warning",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -7600,8 +9817,8 @@
         },
         {
           "id": "pixilate",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -7628,37 +9845,6 @@
         "electric",
         "psychic"
       ],
-      "forms": [
-        {
-          "name": "Mega Hawlucha",
-          "types": [
-            "fighting",
-            "flying"
-          ],
-          "moveTypes": [
-            "flying",
-            "dark",
-            "fighting",
-            "normal",
-            "ground",
-            "fire",
-            "grass",
-            "steel",
-            "bug",
-            "poison",
-            "rock",
-            "electric",
-            "psychic"
-          ],
-          "abilities": [
-            {
-              "id": "no-guard",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
-      ],
       "stats": {
         "total": 500,
         "hp": 78,
@@ -7681,8 +9867,48 @@
         },
         {
           "id": "mold-breaker",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Hawlucha",
+          "types": [
+            "fighting",
+            "flying"
+          ],
+          "moveTypes": [
+            "flying",
+            "dark",
+            "fighting",
+            "normal",
+            "ground",
+            "fire",
+            "grass",
+            "steel",
+            "bug",
+            "poison",
+            "rock",
+            "electric",
+            "psychic"
+          ],
+          "stats": {
+            "total": 600,
+            "hp": 78,
+            "atk": 137,
+            "def": 100,
+            "spa": 74,
+            "spd": 93,
+            "spe": 118
+          },
+          "abilities": [
+            {
+              "id": "no-guard",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -7717,12 +9943,12 @@
         {
           "id": "cheek-pouch",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "pickup",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "plus",
@@ -7754,6 +9980,47 @@
         "bug",
         "electric"
       ],
+      "stats": {
+        "total": 600,
+        "hp": 90,
+        "atk": 100,
+        "def": 70,
+        "spa": 110,
+        "spd": 150,
+        "spe": 80
+      },
+      "abilities": [
+        {
+          "id": "sap-sipper",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "hydration",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "gooey",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "sap-sipper",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "shell-armor",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "gooey",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Goodra",
@@ -7777,33 +10044,47 @@
             "bug",
             "electric"
           ],
-          "abilities": []
-        }
-      ],
-      "stats": {
-        "total": 600,
-        "hp": 90,
-        "atk": 100,
-        "def": 70,
-        "spa": 110,
-        "spd": 150,
-        "spe": 80
-      },
-      "abilities": [
-        {
-          "id": "sap-sipper",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "hydration",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "gooey",
-          "isHidden": true,
-          "slot": 3
+          "stats": {
+            "total": 600,
+            "hp": 80,
+            "atk": 100,
+            "def": 100,
+            "spa": 110,
+            "spd": 150,
+            "spe": 60
+          },
+          "abilities": [
+            {
+              "id": "sap-sipper",
+              "isHidden": true,
+              "slot": 3
+            },
+            {
+              "id": "hydration",
+              "isHidden": true,
+              "slot": 3
+            },
+            {
+              "id": "gooey",
+              "isHidden": true,
+              "slot": 3
+            },
+            {
+              "id": "sap-sipper",
+              "isHidden": true,
+              "slot": 3
+            },
+            {
+              "id": "shell-armor",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "gooey",
+              "isHidden": true,
+              "slot": 3
+            }
+          ]
         }
       ]
     },
@@ -7835,8 +10116,8 @@
       "abilities": [
         {
           "id": "prankster",
-          "isHidden": false,
-          "slot": 1
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "magician",
@@ -7879,7 +10160,7 @@
         {
           "id": "natural-cure",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "frisk",
@@ -7937,8 +10218,8 @@
         },
         {
           "id": "insomnia",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
         }
       ]
     },
@@ -7960,6 +10241,47 @@
         "psychic",
         "rock"
       ],
+      "stats": {
+        "total": 514,
+        "hp": 95,
+        "atk": 117,
+        "def": 184,
+        "spa": 44,
+        "spd": 46,
+        "spe": 28
+      },
+      "abilities": [
+        {
+          "id": "own-tempo",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "ice-body",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "sturdy",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "strong-jaw",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "ice-body",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "sturdy",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
       "forms": [
         {
           "name": "Avalugg",
@@ -7978,33 +10300,47 @@
             "psychic",
             "rock"
           ],
-          "abilities": []
-        }
-      ],
-      "stats": {
-        "total": 514,
-        "hp": 95,
-        "atk": 117,
-        "def": 184,
-        "spa": 44,
-        "spd": 46,
-        "spe": 28
-      },
-      "abilities": [
-        {
-          "id": "own-tempo",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "ice-body",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "sturdy",
-          "isHidden": true,
-          "slot": 3
+          "stats": {
+            "total": 514,
+            "hp": 95,
+            "atk": 127,
+            "def": 184,
+            "spa": 34,
+            "spd": 36,
+            "spe": 38
+          },
+          "abilities": [
+            {
+              "id": "own-tempo",
+              "isHidden": false,
+              "slot": 2
+            },
+            {
+              "id": "ice-body",
+              "isHidden": false,
+              "slot": 2
+            },
+            {
+              "id": "sturdy",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "strong-jaw",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "ice-body",
+              "isHidden": false,
+              "slot": 2
+            },
+            {
+              "id": "sturdy",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
         }
       ]
     },
@@ -8044,12 +10380,12 @@
         {
           "id": "frisk",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "infiltrator",
-          "isHidden": false,
-          "slot": 2
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "telepathy",
@@ -8078,28 +10414,6 @@
         "rock",
         "steel"
       ],
-      "forms": [
-        {
-          "name": "Decidueye",
-          "types": [
-            "grass",
-            "fighting"
-          ],
-          "moveTypes": [
-            "flying",
-            "grass",
-            "normal",
-            "ghost",
-            "dark",
-            "fighting",
-            "psychic",
-            "bug",
-            "rock",
-            "steel"
-          ],
-          "abilities": []
-        }
-      ],
       "stats": {
         "total": 530,
         "hp": 78,
@@ -8119,6 +10433,68 @@
           "id": "long-reach",
           "isHidden": true,
           "slot": 3
+        },
+        {
+          "id": "overgrow",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "scrappy",
+          "isHidden": false,
+          "slot": 2
+        }
+      ],
+      "forms": [
+        {
+          "name": "Decidueye",
+          "types": [
+            "grass",
+            "fighting"
+          ],
+          "moveTypes": [
+            "flying",
+            "grass",
+            "normal",
+            "ghost",
+            "dark",
+            "fighting",
+            "psychic",
+            "bug",
+            "rock",
+            "steel"
+          ],
+          "stats": {
+            "total": 530,
+            "hp": 88,
+            "atk": 112,
+            "def": 80,
+            "spa": 95,
+            "spd": 95,
+            "spe": 60
+          },
+          "abilities": [
+            {
+              "id": "overgrow",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "long-reach",
+              "isHidden": true,
+              "slot": 3
+            },
+            {
+              "id": "overgrow",
+              "isHidden": false,
+              "slot": 1
+            },
+            {
+              "id": "scrappy",
+              "isHidden": false,
+              "slot": 2
+            }
+          ]
         }
       ]
     },
@@ -8161,8 +10537,8 @@
         },
         {
           "id": "intimidate",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -8245,7 +10621,7 @@
         {
           "id": "skill-link",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "sheer-force",
@@ -8275,6 +10651,32 @@
         "electric",
         "psychic"
       ],
+      "stats": {
+        "total": 478,
+        "hp": 97,
+        "atk": 132,
+        "def": 77,
+        "spa": 62,
+        "spd": 67,
+        "spe": 43
+      },
+      "abilities": [
+        {
+          "id": "hyper-cutter",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "iron-fist",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "anger-point",
+          "isHidden": false,
+          "slot": 2
+        }
+      ],
       "forms": [
         {
           "name": "Mega Crabominable",
@@ -8295,39 +10697,22 @@
             "electric",
             "psychic"
           ],
+          "stats": {
+            "total": 578,
+            "hp": 97,
+            "atk": 157,
+            "def": 122,
+            "spa": 62,
+            "spd": 107,
+            "spe": 33
+          },
           "abilities": [
             {
               "id": "iron-fist",
-              "isHidden": false,
-              "slot": 1
+              "isHidden": true,
+              "slot": 3
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 478,
-        "hp": 97,
-        "atk": 132,
-        "def": 77,
-        "spa": 62,
-        "spd": 67,
-        "spe": 43
-      },
-      "abilities": [
-        {
-          "id": "hyper-cutter",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "iron-fist",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "anger-point",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -8371,12 +10756,32 @@
         {
           "id": "sand-rush",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "steadfast",
           "isHidden": true,
           "slot": 3
+        },
+        {
+          "id": "keen-eye",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "vital-spirit",
+          "isHidden": false,
+          "slot": 5
+        },
+        {
+          "id": "no-guard",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "tough-claws",
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -8417,7 +10822,7 @@
         {
           "id": "limber",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "regenerator",
@@ -8454,7 +10859,7 @@
         {
           "id": "own-tempo",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "stamina",
@@ -8463,8 +10868,8 @@
         },
         {
           "id": "inner-focus",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
         }
       ]
     },
@@ -8503,8 +10908,8 @@
         },
         {
           "id": "water-absorb",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -8546,8 +10951,8 @@
         },
         {
           "id": "oblivious",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -8581,8 +10986,8 @@
       "abilities": [
         {
           "id": "leaf-guard",
-          "isHidden": false,
-          "slot": 1
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "queenly-majesty",
@@ -8591,8 +10996,8 @@
         },
         {
           "id": "sweet-veil",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -8629,12 +11034,12 @@
         {
           "id": "inner-focus",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "telepathy",
-          "isHidden": false,
-          "slot": 2
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "symbiosis",
@@ -8750,6 +11155,32 @@
         "steel",
         "electric"
       ],
+      "stats": {
+        "total": 485,
+        "hp": 78,
+        "atk": 60,
+        "def": 85,
+        "spa": 135,
+        "spd": 91,
+        "spe": 36
+      },
+      "abilities": [
+        {
+          "id": "berserk",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "sap-sipper",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "cloud-nine",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Drampa",
@@ -8775,6 +11206,15 @@
             "steel",
             "electric"
           ],
+          "stats": {
+            "total": 585,
+            "hp": 78,
+            "atk": 85,
+            "def": 110,
+            "spa": 160,
+            "spd": 116,
+            "spe": 36
+          },
           "abilities": [
             {
               "id": "berserk",
@@ -8782,32 +11222,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 485,
-        "hp": 78,
-        "atk": 60,
-        "def": 85,
-        "spa": 135,
-        "spd": 91,
-        "spe": 36
-      },
-      "abilities": [
-        {
-          "id": "berserk",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "sap-sipper",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "cloud-nine",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -8847,13 +11261,13 @@
       "abilities": [
         {
           "id": "bulletproof",
-          "isHidden": false,
-          "slot": 1
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "soundproof",
-          "isHidden": false,
-          "slot": 2
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "overcoat",
@@ -8891,12 +11305,12 @@
         {
           "id": "pressure",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "unnerve",
-          "isHidden": false,
-          "slot": 2
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "mirror-armor",
@@ -8940,8 +11354,8 @@
         },
         {
           "id": "gluttony",
-          "isHidden": false,
-          "slot": 2
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "hustle",
@@ -8986,13 +11400,13 @@
         },
         {
           "id": "gluttony",
-          "isHidden": false,
-          "slot": 2
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "thick-fat",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -9040,8 +11454,8 @@
         },
         {
           "id": "sand-veil",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -9071,13 +11485,13 @@
       "abilities": [
         {
           "id": "weak-armor",
-          "isHidden": false,
-          "slot": 1
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "cursed-body",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -9117,10 +11531,59 @@
         {
           "id": "anticipation",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "magic-bounce",
+          "isHidden": false,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "id": 861,
+      "name": "Grimmsnarl",
+      "nameTW": "長毛巨魔",
+      "types": [
+        "dark",
+        "fairy"
+      ],
+      "moveTypes": [
+        "dark",
+        "fighting",
+        "normal",
+        "fire",
+        "water",
+        "fairy",
+        "ice",
+        "bug",
+        "grass",
+        "ghost",
+        "ground",
+        "electric"
+      ],
+      "stats": {
+        "total": 510,
+        "hp": 95,
+        "atk": 120,
+        "def": 65,
+        "spa": 95,
+        "spd": 75,
+        "spe": 60
+      },
+      "abilities": [
+        {
+          "id": "prankster",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "frisk",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "pickpocket",
           "isHidden": true,
           "slot": 3
         }
@@ -9160,7 +11623,7 @@
         {
           "id": "tangled-feet",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "screen-cleaner",
@@ -9169,8 +11632,8 @@
         },
         {
           "id": "ice-body",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
         }
       ]
     },
@@ -9245,6 +11708,83 @@
           "id": "aroma-veil",
           "isHidden": true,
           "slot": 3
+        }
+      ]
+    },
+    {
+      "id": 870,
+      "name": "Falinks",
+      "nameTW": "列陣兵",
+      "types": [
+        "fighting"
+      ],
+      "moveTypes": [
+        "dark",
+        "fighting",
+        "normal",
+        "bug",
+        "ground",
+        "steel",
+        "poison",
+        "rock",
+        "grass",
+        "psychic"
+      ],
+      "stats": {
+        "total": 470,
+        "hp": 65,
+        "atk": 100,
+        "def": 100,
+        "spa": 70,
+        "spd": 60,
+        "spe": 75
+      },
+      "abilities": [
+        {
+          "id": "battle-armor",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "defiant",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Falinks",
+          "types": [
+            "fighting"
+          ],
+          "moveTypes": [
+            "dark",
+            "fighting",
+            "normal",
+            "bug",
+            "ground",
+            "steel",
+            "poison",
+            "rock",
+            "grass",
+            "psychic"
+          ],
+          "stats": {
+            "total": 570,
+            "hp": 65,
+            "atk": 135,
+            "def": 135,
+            "spa": 70,
+            "spd": 65,
+            "spe": 100
+          },
+          "abilities": [
+            {
+              "id": "defiant",
+              "isHidden": true,
+              "slot": 3
+            }
+          ]
         }
       ]
     },
@@ -9324,13 +11864,13 @@
         },
         {
           "id": "infiltrator",
-          "isHidden": false,
-          "slot": 2
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "cursed-body",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -9413,13 +11953,13 @@
         },
         {
           "id": "sheer-force",
-          "isHidden": false,
-          "slot": 2
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "sharpness",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
         }
       ]
     },
@@ -9454,18 +11994,18 @@
       "abilities": [
         {
           "id": "swift-swim",
-          "isHidden": false,
-          "slot": 1
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "adaptability",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "mold-breaker",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
         }
       ]
     },
@@ -9503,7 +12043,7 @@
         {
           "id": "pressure",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "unburden",
@@ -9514,6 +12054,54 @@
           "id": "poison-touch",
           "isHidden": true,
           "slot": 3
+        }
+      ]
+    },
+    {
+      "id": 904,
+      "name": "Overqwil",
+      "nameTW": "萬針魚",
+      "types": [
+        "dark",
+        "poison"
+      ],
+      "moveTypes": [
+        "poison",
+        "water",
+        "dark",
+        "ice",
+        "normal",
+        "bug",
+        "steel",
+        "ghost",
+        "ground",
+        "fighting",
+        "dragon"
+      ],
+      "stats": {
+        "total": 510,
+        "hp": 85,
+        "atk": 115,
+        "def": 95,
+        "spa": 65,
+        "spd": 65,
+        "spe": 85
+      },
+      "abilities": [
+        {
+          "id": "poison-point",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "swift-swim",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "intimidate",
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -9675,8 +12263,8 @@
       "abilities": [
         {
           "id": "friend-guard",
-          "isHidden": false,
-          "slot": 1
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "cheek-pouch",
@@ -9685,8 +12273,8 @@
         },
         {
           "id": "technician",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
         }
       ]
     },
@@ -9727,12 +12315,12 @@
         {
           "id": "sturdy",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "clear-body",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -9856,12 +12444,12 @@
         {
           "id": "static",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "damp",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
         }
       ]
     },
@@ -9882,6 +12470,32 @@
         "electric",
         "psychic"
       ],
+      "stats": {
+        "total": 486,
+        "hp": 65,
+        "atk": 108,
+        "def": 65,
+        "spa": 108,
+        "spd": 65,
+        "spe": 75
+      },
+      "abilities": [
+        {
+          "id": "chlorophyll",
+          "isHidden": true,
+          "slot": 3
+        },
+        {
+          "id": "insomnia",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "moody",
+          "isHidden": true,
+          "slot": 3
+        }
+      ],
       "forms": [
         {
           "name": "Mega Scovillain",
@@ -9898,6 +12512,15 @@
             "electric",
             "psychic"
           ],
+          "stats": {
+            "total": 586,
+            "hp": 65,
+            "atk": 138,
+            "def": 85,
+            "spa": 138,
+            "spd": 85,
+            "spe": 75
+          },
           "abilities": [
             {
               "id": "spicy-spray",
@@ -9905,32 +12528,6 @@
               "slot": 1
             }
           ]
-        }
-      ],
-      "stats": {
-        "total": 486,
-        "hp": 65,
-        "atk": 108,
-        "def": 65,
-        "spa": 108,
-        "spd": 65,
-        "spe": 75
-      },
-      "abilities": [
-        {
-          "id": "chlorophyll",
-          "isHidden": false,
-          "slot": 1
-        },
-        {
-          "id": "insomnia",
-          "isHidden": false,
-          "slot": 2
-        },
-        {
-          "id": "moody",
-          "isHidden": true,
-          "slot": 3
         }
       ]
     },
@@ -10014,7 +12611,7 @@
         {
           "id": "mold-breaker",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "own-tempo",
@@ -10096,8 +12693,8 @@
         },
         {
           "id": "sand-veil",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -10118,31 +12715,6 @@
         "normal",
         "steel"
       ],
-      "forms": [
-        {
-          "name": "Mega Glimmora",
-          "types": [
-            "rock",
-            "poison"
-          ],
-          "moveTypes": [
-            "poison",
-            "rock",
-            "fairy",
-            "ground",
-            "grass",
-            "normal",
-            "steel"
-          ],
-          "abilities": [
-            {
-              "id": "adaptability",
-              "isHidden": false,
-              "slot": 1
-            }
-          ]
-        }
-      ],
       "stats": {
         "total": 525,
         "hp": 83,
@@ -10160,6 +12732,132 @@
         },
         {
           "id": "corrosion",
+          "isHidden": false,
+          "slot": 1
+        }
+      ],
+      "forms": [
+        {
+          "name": "Mega Glimmora",
+          "types": [
+            "rock",
+            "poison"
+          ],
+          "moveTypes": [
+            "poison",
+            "rock",
+            "fairy",
+            "ground",
+            "grass",
+            "normal",
+            "steel"
+          ],
+          "stats": {
+            "total": 625,
+            "hp": 83,
+            "atk": 90,
+            "def": 105,
+            "spa": 150,
+            "spd": 96,
+            "spe": 101
+          },
+          "abilities": [
+            {
+              "id": "adaptability",
+              "isHidden": false,
+              "slot": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 972,
+      "name": "Houndstone",
+      "nameTW": "墓揚犬",
+      "types": [
+        "ghost"
+      ],
+      "moveTypes": [
+        "dark",
+        "fighting",
+        "ground",
+        "normal",
+        "fire",
+        "ghost",
+        "ice",
+        "fairy",
+        "psychic",
+        "electric"
+      ],
+      "stats": {
+        "total": 488,
+        "hp": 72,
+        "atk": 101,
+        "def": 100,
+        "spa": 50,
+        "spd": 97,
+        "spe": 68
+      },
+      "abilities": [
+        {
+          "id": "sand-rush",
+          "isHidden": false,
+          "slot": 1
+        },
+        {
+          "id": "fluffy",
+          "isHidden": false,
+          "slot": 2
+        }
+      ]
+    },
+    {
+      "id": 979,
+      "name": "Annihilape",
+      "nameTW": "棄世猴",
+      "types": [
+        "fighting",
+        "ghost"
+      ],
+      "moveTypes": [
+        "flying",
+        "dark",
+        "normal",
+        "fighting",
+        "ground",
+        "fire",
+        "poison",
+        "ice",
+        "ghost",
+        "dragon",
+        "rock",
+        "grass",
+        "electric",
+        "bug"
+      ],
+      "stats": {
+        "total": 535,
+        "hp": 110,
+        "atk": 115,
+        "def": 80,
+        "spa": 50,
+        "spd": 90,
+        "spe": 90
+      },
+      "abilities": [
+        {
+          "id": "vital-spirit",
+          "isHidden": false,
+          "slot": 5
+        },
+        {
+          "id": "inner-focus",
+          "isHidden": false,
+          "slot": 2
+        },
+        {
+          "id": "defiant",
           "isHidden": true,
           "slot": 3
         }
@@ -10246,8 +12944,8 @@
       "abilities": [
         {
           "id": "defiant",
-          "isHidden": false,
-          "slot": 1
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "supreme-overlord",
@@ -10256,8 +12954,45 @@
         },
         {
           "id": "pressure",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 2
+        }
+      ]
+    },
+    {
+      "id": 1000,
+      "name": "Gholdengo",
+      "nameTW": "賽富豪",
+      "types": [
+        "steel",
+        "ghost"
+      ],
+      "moveTypes": [
+        "electric",
+        "fairy",
+        "steel",
+        "dark",
+        "fighting",
+        "normal",
+        "ghost",
+        "rock",
+        "psychic",
+        "water"
+      ],
+      "stats": {
+        "total": 550,
+        "hp": 87,
+        "atk": 60,
+        "def": 95,
+        "spa": 133,
+        "spd": 91,
+        "spe": 84
+      },
+      "abilities": [
+        {
+          "id": "good-as-gold",
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -10331,17 +13066,17 @@
         {
           "id": "stamina",
           "isHidden": false,
-          "slot": 1
+          "slot": 2
         },
         {
           "id": "sturdy",
           "isHidden": false,
-          "slot": 2
+          "slot": 1
         },
         {
           "id": "stalwart",
-          "isHidden": true,
-          "slot": 3
+          "isHidden": false,
+          "slot": 1
         }
       ]
     },
@@ -10381,8 +13116,8 @@
         },
         {
           "id": "regenerator",
-          "isHidden": false,
-          "slot": 2
+          "isHidden": true,
+          "slot": 3
         },
         {
           "id": "sticky-hold",
@@ -10393,10 +13128,10 @@
     }
   ],
   "meta": {
-    "source": "serebii.net + pokeapi.co",
-    "fetchedAt": "2026-04-13",
-    "gameVersion": "Pokémon Champions",
-    "totalBase": 186,
-    "totalWithForms": 258
+    "source": "serebii.net (roster/abilities/stats) + pokeapi.co (names/ability metadata)",
+    "fetchedAt": "2026-07-04",
+    "gameVersion": "Pokémon Champions (Regulation M-B)",
+    "totalBase": 208,
+    "totalWithForms": 301
   }
 }

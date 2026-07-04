@@ -55,6 +55,13 @@
     "descTW": "可防住向自己和同伴發出的心靈攻擊。",
     "descEN": "Protects allies against moves that affect their mental state."
   },
+  "battle-armor": {
+    "id": "battle-armor",
+    "nameTW": "戰鬥盔甲",
+    "nameEN": "Battle Armor",
+    "descTW": "被堅硬的甲殼守護著，不會被對手的攻擊擊中要害。",
+    "descEN": "Protects against critical hits."
+  },
   "berserk": {
     "id": "berserk",
     "nameTW": "怒火沖天",
@@ -146,6 +153,13 @@
     "descTW": "1 回合內吃下了樹果的話，會在下回合結束時將樹果從胃裡吐出再吃 1 次。",
     "descEN": "Causes the Pokémon to reuse an already consumed Berry at the end of the next turn."
   },
+  "curious-medicine": {
+    "id": "curious-medicine",
+    "nameTW": "怪藥",
+    "nameEN": "Curious Medicine",
+    "descTW": "出場時，會從貝殼撒藥，將我方的能力變化復原。",
+    "descEN": "Resets all stat changes upon entering battlefield."
+  },
   "cursed-body": {
     "id": "cursed-body",
     "nameTW": "詛咒之軀",
@@ -223,6 +237,27 @@
     "descTW": "受到地面屬性招式攻擊時不會受到傷害，反而能回復ＨＰ。",
     "descEN": "Restores HP when hit by a Ground-type move."
   },
+  "eelevate": {
+    "id": "eelevate",
+    "nameTW": "電鰻上升",
+    "nameEN": "Eelevate",
+    "descTW": "漂浮在空中，不受地面屬性招式影響；擊倒對手後最高的能力會提升一階。",
+    "descEN": "Immune to Ground-type moves; raises its highest stat by one stage after knocking out a Pokémon."
+  },
+  "effect-spore": {
+    "id": "effect-spore",
+    "nameTW": "孢子",
+    "nameEN": "Effect Spore",
+    "descTW": "受到攻擊時，有時會讓接觸到自己的對手陷入中毒、麻痺或睡眠狀態。",
+    "descEN": "Has a 30% chance of inflcting either paralysis, poison, or sleep on attacking Pokémon on contact."
+  },
+  "electric-surge": {
+    "id": "electric-surge",
+    "nameTW": "電氣製造者",
+    "nameEN": "Electric Surge",
+    "descTW": "出場時，會布下電氣場地。",
+    "descEN": "When this Pokémon enters battle, it changes the terrain to Electric Terrain."
+  },
   "electromorphosis": {
     "id": "electromorphosis",
     "nameTW": "電力轉換",
@@ -243,6 +278,13 @@
     "nameEN": "Filter",
     "descTW": "受到效果絕佳的攻擊時，可減弱其威力。",
     "descEN": "Decreases damage taken from super-effective moves by 1/4."
+  },
+  "fire-mane": {
+    "id": "fire-mane",
+    "nameTW": "火焰鬃毛",
+    "nameEN": "Fire Mane",
+    "descTW": "火屬性招式的威力會提高。",
+    "descEN": "Boosts the power of the Pokémon's Fire-type moves by 50%."
   },
   "flame-body": {
     "id": "flame-body",
@@ -265,12 +307,26 @@
     "descTW": "我方的草屬性寶可夢能力不會降低。也不會陷入異常狀態。",
     "descEN": "Protects friendly Grass Pokémon from having their stats lowered by other Pokémon."
   },
+  "fluffy": {
+    "id": "fluffy",
+    "nameTW": "毛茸茸",
+    "nameEN": "Fluffy",
+    "descTW": "會將對手所給予的接觸類招式的傷害減半，但火屬性招式的傷害會變為２倍。",
+    "descEN": "Damage from contact moves is halved.  Damage from Fire moves is doubled."
+  },
   "forecast": {
     "id": "forecast",
     "nameTW": "陰晴不定",
     "nameEN": "Forecast",
     "descTW": "在天氣的影響下，會變成水屬性、火屬性或冰屬性之中的一種。",
     "descEN": "Changes Castform's type and form to match the weather."
+  },
+  "forewarn": {
+    "id": "forewarn",
+    "nameTW": "預知夢",
+    "nameEN": "Forewarn",
+    "descTW": "出場時，預見１個對手持有的招式。",
+    "descEN": "Reveals the opponents' strongest move upon entering battle."
   },
   "friend-guard": {
     "id": "friend-guard",
@@ -306,6 +362,13 @@
     "nameEN": "Gluttony",
     "descTW": "原本ＨＰ變得很少時才會吃的樹果，在ＨＰ還有一半時就會把它吃掉。",
     "descEN": "Makes the Pokémon eat any held Berry triggered by low HP below 1/2 its max HP."
+  },
+  "good-as-gold": {
+    "id": "good-as-gold",
+    "nameTW": "黃金之軀",
+    "nameEN": "Good as Gold",
+    "descTW": "Gives immunity to status moves.",
+    "descEN": "Gives immunity to status moves."
   },
   "gooey": {
     "id": "gooey",
@@ -594,6 +657,13 @@
     "descTW": "攻擊中毒狀態的對手時，必定會擊中要害。",
     "descEN": "This Pokémon's moves critical hit against poisoned targets."
   },
+  "mimicry": {
+    "id": "mimicry",
+    "nameTW": "擬態",
+    "nameEN": "Mimicry",
+    "descTW": "寶可夢的屬性會隨著場地的狀態而改變。",
+    "descEN": "Changes type depending on the terrain."
+  },
   "minus": {
     "id": "minus",
     "nameTW": "負電",
@@ -803,6 +873,13 @@
     "nameEN": "Queenly Majesty",
     "descTW": "向對手施加威懾力，使其無法對我方使出先制招式。",
     "descEN": "Opposing Pokémon cannot use priority attacks."
+  },
+  "quick-draw": {
+    "id": "quick-draw",
+    "nameTW": "速擊",
+    "nameEN": "Quick Draw",
+    "descTW": "有時能比對手先一步行動。",
+    "descEN": "Enables the Pokémon to move first occasionally."
   },
   "quick-feet": {
     "id": "quick-feet",
@@ -1112,6 +1189,13 @@
     "descTW": "受到對手的招式攻擊時不會被一擊打倒。一擊必殺的招式也沒有效果。",
     "descEN": "Prevents being KOed from full HP, leaving 1 HP instead.  Protects against the one-hit KO moves regardless of HP."
   },
+  "suction-cups": {
+    "id": "suction-cups",
+    "nameTW": "吸盤",
+    "nameEN": "Suction Cups",
+    "descTW": "用吸盤將自己牢牢吸附在地面上，讓替換寶可夢的招式和道具失效。",
+    "descEN": "Prevents being forced out of battle by other Pokémon's moves."
+  },
   "super-luck": {
     "id": "super-luck",
     "nameTW": "超幸運",
@@ -1132,6 +1216,13 @@
     "nameEN": "Supreme Overlord",
     "descTW": "出場時，每有 1 隻同伴在這場對戰中倒下，自己的攻擊和特攻就會稍微提高。",
     "descEN": "Attack and Special Attack are boosted for each party Pokémon that has been defeated."
+  },
+  "surge-surfer": {
+    "id": "surge-surfer",
+    "nameTW": "衝浪之尾",
+    "nameEN": "Surge Surfer",
+    "descTW": "電氣場地時，速度會變為２倍。",
+    "descEN": "Doubles this Pokémon's Speed on Electric Terrain."
   },
   "swarm": {
     "id": "swarm",
@@ -1251,6 +1342,13 @@
     "nameEN": "Unseen Fist",
     "descTW": "只要是接觸到對手的招式，就可以無視對手的防守效果進行攻擊。",
     "descEN": "Contact moves can strike through Protect/Detect."
+  },
+  "vital-spirit": {
+    "id": "vital-spirit",
+    "nameTW": "幹勁",
+    "nameEN": "Vital Spirit",
+    "descTW": "透過激發出幹勁，不會陷入睡眠狀態。",
+    "descEN": "Prevents sleep."
   },
   "volt-absorb": {
     "id": "volt-absorb",

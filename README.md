@@ -48,7 +48,8 @@ serve .
 - 18 種屬性的攻防倍率表完整內建（`DEFENSE` / `OFFENSE` 矩陣）
 - 繁體中文介面、Mobile-first RWD
 - 資料持久化使用 `localStorage`（key: `poke-teams`，支援舊格式自動升級）
-- 寶可夢資料庫：`data/champions-pokemon.json`（含種族值、可學招式屬性、Mega/區域形態）
+- 寶可夢資料庫：`data/champions-pokemon.json`（賽制 **M-B**：208 種、75 個 Mega，含種族值、可學招式屬性、Mega/區域形態、特性）
+- 特性資料庫：`data/abilities.json`（中英文名與說明，200 筆）；`ABILITY_EFFECTS` 內建會改變相剋的免疫／減傷特性
 
 ## 檔案結構
 
