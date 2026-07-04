@@ -1,4 +1,4 @@
-const CACHE_NAME = 'poke-search-v5';
+const CACHE_NAME = 'poke-search-v6';
 const ASSETS = [
   './',
   './index.html',
@@ -11,6 +11,7 @@ const ASSETS = [
   './vendor/marked.min.js',
   './使用者說明書.md',
 ];
+const NETWORK_FIRST_PATTERNS = [/\/data\/champions-pokemon\.js$/, /\/data\/abilities\.js$/];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
@@ -29,6 +30,21 @@ self.addEventListener('activate', (e) => {
 });
 
 self.addEventListener('fetch', (e) => {
+  const isNetworkFirst = NETWORK_FIRST_PATTERNS.some((re) => re.test(e.request.url));
+
+  if (isNetworkFirst) {
+    e.respondWith(
+      fetch(e.request)
+        .then((response) => {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(e.request, copy));
+          return response;
+        })
+        .catch(() => caches.match(e.request))
+    );
+    return;
+  }
+
   e.respondWith(
     caches.match(e.request).then((cached) => cached || fetch(e.request))
   );
