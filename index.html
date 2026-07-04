@@ -11,6 +11,12 @@
       content="查詢寶可夢屬性弱點、建立隊伍並取得對戰建議"
     />
     <meta name="theme-color" content="#1a1a2e" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="icons/icon-192.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Pokex" />
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
     <meta http-equiv="Pragma" content="no-cache" />
     <meta http-equiv="Expires" content="0" />
@@ -167,6 +173,14 @@
         opacity: 0.15;
         filter: grayscale(0.6);
         pointer-events: none;
+      }
+      .type-btn.replaceable {
+        opacity: 0.5;
+        filter: grayscale(0.3);
+        /* 仍可點擊：點下去會頂掉最舊那個已選屬性 */
+      }
+      .type-btn.replaceable:hover {
+        opacity: 0.85;
       }
 
       .selected-display {
@@ -924,6 +938,217 @@
         border-top: 1px solid var(--border-secondary);
         margin: 8px 0;
       }
+
+      /* ===== Ability Chips ===== */
+      .ability-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 4px;
+        margin-top: 6px;
+      }
+      .ability-label {
+        font-size: 0.75rem;
+        color: var(--text-muted);
+        margin-right: 2px;
+      }
+      .ability-chip {
+        background: var(--bg-muted);
+        color: var(--text-secondary);
+        border: 1px solid var(--border-input);
+        padding: 3px 8px;
+        border-radius: 12px;
+        font-size: 0.78rem;
+        cursor: pointer;
+        transition: all 0.15s ease;
+        line-height: 1.2;
+      }
+      .ability-chip:hover {
+        background: var(--bg-secondary);
+        color: var(--text-white);
+      }
+      .ability-chip.active {
+        background: var(--accent-gold);
+        color: var(--bg-primary);
+        border-color: var(--accent-gold);
+        font-weight: 600;
+      }
+      .ability-chip.affects-calc::before {
+        content: "✦ ";
+        color: var(--color-resist);
+      }
+      .ability-chip.active.affects-calc::before {
+        color: var(--bg-primary);
+      }
+      .ability-desc {
+        font-size: 0.78rem;
+        color: var(--text-muted);
+        margin-top: 4px;
+        line-height: 1.5;
+        padding-left: 4px;
+        border-left: 2px solid var(--border-secondary);
+        margin-left: 2px;
+      }
+
+      /* ===== Help FAB + Modal ===== */
+      .help-fab {
+        position: fixed;
+        right: calc(16px + env(safe-area-inset-right));
+        bottom: calc(16px + env(safe-area-inset-bottom));
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        border: 1px solid var(--border-primary);
+        background: var(--bg-card);
+        color: var(--text-white);
+        font-size: 22px;
+        cursor: pointer;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+        z-index: 900;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.15s ease, background 0.15s ease;
+      }
+      .help-fab:hover,
+      .help-fab:focus {
+        background: var(--bg-secondary);
+        transform: translateY(-2px);
+        outline: none;
+      }
+      .help-fab:active {
+        transform: translateY(0);
+      }
+
+      .help-modal-backdrop {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.65);
+        z-index: 1000;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+      }
+      .help-modal {
+        background: var(--bg-card);
+        border: 1px solid var(--border-primary);
+        border-radius: 12px;
+        width: min(720px, 100%);
+        max-height: min(90vh, 800px);
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+      }
+      .help-modal-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px 18px;
+        border-bottom: 1px solid var(--border-primary);
+        color: var(--accent-gold);
+        font-weight: 700;
+        font-size: 1rem;
+        flex-shrink: 0;
+      }
+      .help-modal-close {
+        background: transparent;
+        border: none;
+        color: var(--text-secondary);
+        font-size: 1.6rem;
+        line-height: 1;
+        cursor: pointer;
+        padding: 0 6px;
+      }
+      .help-modal-close:hover {
+        color: var(--text-white);
+      }
+      .help-modal-body {
+        padding: 16px 18px 20px;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        color: var(--text-primary);
+        font-size: 0.9rem;
+        line-height: 1.65;
+      }
+      .help-modal-body h1,
+      .help-modal-body h2,
+      .help-modal-body h3,
+      .help-modal-body h4 {
+        color: var(--text-white);
+        margin: 16px 0 8px;
+        line-height: 1.3;
+      }
+      .help-modal-body h1 { font-size: 1.25rem; }
+      .help-modal-body h2 { font-size: 1.1rem; color: var(--accent-gold); border-bottom: 1px solid var(--border-secondary); padding-bottom: 4px; }
+      .help-modal-body h3 { font-size: 1rem; }
+      .help-modal-body p { margin: 8px 0; }
+      .help-modal-body ul,
+      .help-modal-body ol { padding-left: 22px; margin: 8px 0; }
+      .help-modal-body li { margin: 3px 0; }
+      .help-modal-body a { color: #7cb4ff; }
+      .help-modal-body code {
+        background: var(--bg-primary);
+        padding: 1px 6px;
+        border-radius: 4px;
+        font-size: 0.85em;
+      }
+      .help-modal-body pre {
+        background: var(--bg-primary);
+        border: 1px solid var(--border-secondary);
+        padding: 10px 12px;
+        border-radius: 6px;
+        overflow-x: auto;
+        font-size: 0.82rem;
+        margin: 10px 0;
+      }
+      .help-modal-body pre code {
+        background: transparent;
+        padding: 0;
+      }
+      .help-modal-body blockquote {
+        border-left: 3px solid var(--accent-gold);
+        padding: 4px 12px;
+        margin: 10px 0;
+        color: var(--text-secondary);
+        background: rgba(255, 212, 59, 0.06);
+      }
+      .help-modal-body table {
+        border-collapse: collapse;
+        width: 100%;
+        margin: 10px 0;
+        font-size: 0.85rem;
+      }
+      .help-modal-body th,
+      .help-modal-body td {
+        border: 1px solid var(--border-primary);
+        padding: 6px 10px;
+        text-align: left;
+      }
+      .help-modal-body th {
+        background: var(--bg-primary);
+        color: var(--text-white);
+      }
+      .help-modal-body hr {
+        border: none;
+        border-top: 1px solid var(--border-secondary);
+        margin: 16px 0;
+      }
+
+      @media (max-width: 640px) {
+        .help-fab {
+          width: 46px;
+          height: 46px;
+          font-size: 20px;
+        }
+        .help-modal-backdrop { padding: 0; }
+        .help-modal {
+          width: 100%;
+          max-height: 100vh;
+          height: 100vh;
+          border-radius: 0;
+        }
+      }
     </style>
   </head>
   <body>
@@ -976,18 +1201,25 @@
       <div class="team-panel" id="teamPanel">
         <div class="team-tabs" id="teamTabs"></div>
 
-        <div style="display: flex; gap: 8px; margin-bottom: 16px">
+        <div style="display: flex; gap: 6px; margin-bottom: 16px">
           <button
             class="btn-clear"
             id="btnExportTeam"
-            style="flex: 1; font-size: 0.85rem; min-height: 36px"
+            style="flex: 1; font-size: 0.8rem; min-height: 36px; padding: 6px 4px"
           >
-            📋 複製隊伍
+            📋 複製本隊
+          </button>
+          <button
+            class="btn-clear"
+            id="btnExportAllTeams"
+            style="flex: 1; font-size: 0.8rem; min-height: 36px; padding: 6px 4px"
+          >
+            📦 匯出全部
           </button>
           <button
             class="btn-clear"
             id="btnImportTeam"
-            style="flex: 1; font-size: 0.85rem; min-height: 36px"
+            style="flex: 1; font-size: 0.8rem; min-height: 36px; padding: 6px 4px"
           >
             📥 匯入隊伍
           </button>
@@ -1093,7 +1325,41 @@
       </div>
     </div>
 
+    <button class="help-fab" id="helpFab" aria-label="開啟使用說明書" title="使用說明">📖</button>
+    <div class="help-modal-backdrop" id="helpBackdrop" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+      <div class="help-modal">
+        <div class="help-modal-header">
+          <span id="helpTitle">📖 使用者說明書</span>
+          <button class="help-modal-close" id="helpClose" aria-label="關閉">&times;</button>
+        </div>
+        <div class="help-modal-body" id="helpBody">載入中…</div>
+      </div>
+    </div>
+
+    <div class="help-modal-backdrop" id="importBackdrop" role="dialog" aria-modal="true">
+      <div class="help-modal">
+        <div class="help-modal-header">
+          <span>📥 匯入隊伍</span>
+          <button class="help-modal-close" id="importClose" aria-label="關閉">&times;</button>
+        </div>
+        <div class="help-modal-body" style="padding:14px 18px;gap:10px;display:flex;flex-direction:column">
+          <p style="margin:0;font-size:0.85rem;color:var(--text-muted)">
+            貼上隊伍 JSON（單隊或全部 3 隊），手機長 JSON 也沒問題。
+          </p>
+          <textarea id="importTextarea" rows="14" spellcheck="false"
+            style="flex:1;min-height:200px;width:100%;box-sizing:border-box;background:var(--bg-primary);color:var(--text-primary);border:1px solid var(--border-primary);border-radius:6px;padding:8px;font-family:ui-monospace,monospace;font-size:0.78rem;resize:vertical"
+            placeholder='[ ... ] 或 [[ ... ], [ ... ], [ ... ]]'></textarea>
+          <div style="display:flex;gap:8px;justify-content:flex-end">
+            <button class="btn-clear" id="importCancel" style="min-height:36px;padding:6px 16px">取消</button>
+            <button class="btn-clear" id="importConfirm" style="min-height:36px;padding:6px 16px;background:var(--accent-gold);color:var(--bg-primary);font-weight:600">確認匯入</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <script src="data/champions-pokemon.js"></script>
+    <script src="data/abilities.js"></script>
+    <script src="vendor/marked.min.js"></script>
     <script>
       const TYPES = [
         { id: "normal", name: "一般", color: "#A8A77A" },
@@ -1427,50 +1693,105 @@
         localStorage.setItem("poke-teams", JSON.stringify(teams));
       }
 
-      function exportTeamJSON() {
-        const team = teams[currentTeamIdx];
-        if (team.length === 0) {
-          alert("隊伍為空！");
-          return;
-        }
-        const json = JSON.stringify(team, null, 2);
+      function copyToClipboard(text, successMsg) {
         navigator.clipboard
-          .writeText(json)
-          .then(() => alert("✅ 隊伍已複製到剪貼簿！"))
+          .writeText(text)
+          .then(() => alert(successMsg))
           .catch(() => {
             const textarea = document.createElement("textarea");
-            textarea.value = json;
+            textarea.value = text;
             document.body.appendChild(textarea);
             textarea.select();
             document.execCommand("copy");
             document.body.removeChild(textarea);
-            alert("✅ 隊伍已複製到剪貼簿！");
+            alert(successMsg);
           });
       }
 
+      function exportTeamJSON() {
+        const team = teams[currentTeamIdx];
+        if (team.length === 0) {
+          alert("本隊伍為空！");
+          return;
+        }
+        copyToClipboard(JSON.stringify(team, null, 2), "✅ 本隊伍已複製到剪貼簿！");
+      }
+
+      function exportAllTeamsJSON() {
+        if (teams.every((t) => t.length === 0)) {
+          alert("3 組隊伍全部都是空的！");
+          return;
+        }
+        copyToClipboard(JSON.stringify(teams, null, 2), "✅ 全部 3 組隊伍已複製到剪貼簿！");
+      }
+
+      // 把單筆 member raw 物件清洗為合法成員（同舊版邏輯）
+      function sanitizeMember(m, validTypeIds) {
+        const entry = {
+          name: m.name || "",
+          types: (m.types || []).filter((t) => validTypeIds.includes(t)),
+          moves: (m.moves || []).filter((t) => validTypeIds.includes(t)),
+        };
+        if (m.stats) entry.stats = m.stats;
+        if (m.ability) entry.ability = m.ability;
+        // Try to restore stats from Champions data if missing
+        if (!entry.stats && entry.name && typeof CHAMPIONS_DATA !== "undefined") {
+          const match = CHAMPIONS_DATA.pokemon.find((p) =>
+            p.nameTW === entry.name || p.name.toLowerCase() === entry.name.toLowerCase()
+          );
+          if (match) entry.stats = match.stats;
+        }
+        return entry;
+      }
+
+      // 開啟匯入 modal（用 textarea 取代 prompt，避免 iOS Safari 對長字串截斷）
       function importTeamJSON() {
-        const json = prompt("貼上隊伍 JSON 資料：");
-        if (!json) return;
+        const ta = document.getElementById("importTextarea");
+        ta.value = "";
+        document.getElementById("importBackdrop").style.display = "flex";
+        setTimeout(() => ta.focus(), 50);
+      }
+
+      function closeImportModal() {
+        document.getElementById("importBackdrop").style.display = "none";
+      }
+
+      // 自動偵測：3 隊（陣列的陣列）或單隊（成員陣列）
+      function confirmImport() {
+        const json = document.getElementById("importTextarea").value.trim();
+        if (!json) { alert("請先貼上 JSON"); return; }
         try {
           const imported = JSON.parse(json);
           if (!Array.isArray(imported)) throw new Error("必須是陣列");
           const validTypeIds = TYPES.map((t) => t.id);
-          const validated = imported.map((m) => {
-            const entry = {
-              name: m.name || "",
-              types: (m.types || []).filter((t) => validTypeIds.includes(t)),
-              moves: (m.moves || []).filter((t) => validTypeIds.includes(t)),
-            };
-            if (m.stats) entry.stats = m.stats;
-            // Try to restore stats from Champions data if missing
-            if (!entry.stats && entry.name && typeof CHAMPIONS_DATA !== "undefined") {
-              const match = CHAMPIONS_DATA.pokemon.find((p) =>
-                p.nameTW === entry.name || p.name.toLowerCase() === entry.name.toLowerCase()
-              );
-              if (match) entry.stats = match.stats;
+
+          // 多隊格式：[[member,...],[member,...],[member,...]] — 每個元素本身也是 array
+          const isMulti =
+            imported.length > 0 && imported.every((t) => Array.isArray(t));
+
+          if (isMulti) {
+            if (imported.length !== 3) {
+              throw new Error(`全部隊伍格式需要剛好 3 組，目前有 ${imported.length} 組`);
             }
-            return entry;
-          });
+            if (!confirm("匯入會覆蓋現有 3 組隊伍，確定?")) return;
+            teams = imported.map((team) => team.map((m) => sanitizeMember(m, validTypeIds)));
+            saveTeams();
+            teamSelected = [];
+            teamMoves = [];
+            opponentSelected = [];
+            megaSelection = {};
+            battleSelection = [];
+            document.getElementById("memberNameInput").value = "";
+            document.getElementById("teamResults").innerHTML = "";
+            document.getElementById("matchupResult").innerHTML = "";
+            renderTeam();
+            closeImportModal();
+            alert("✅ 全部 3 組隊伍已匯入！");
+            return;
+          }
+
+          // 單隊格式：[member, member, ...]
+          const validated = imported.map((m) => sanitizeMember(m, validTypeIds));
           teams[currentTeamIdx] = validated;
           saveTeams();
           teamSelected = [];
@@ -1480,7 +1801,8 @@
           document.getElementById("teamResults").innerHTML = "";
           document.getElementById("matchupResult").innerHTML = "";
           renderTeam();
-          alert("✅ 隊伍已導入！");
+          closeImportModal();
+          alert("✅ 本隊伍已匯入！");
         } catch (e) {
           alert("❌ JSON 格式錯誤：" + e.message);
         }
@@ -1590,7 +1912,7 @@
           const btn = document.createElement("button");
           btn.className = "type-btn";
           if (selected.includes(t.id)) btn.classList.add("selected");
-          else if (selected.length >= 2) btn.classList.add("disabled");
+          else if (selected.length >= 2) btn.classList.add("replaceable");
           btn.style.background = t.color;
           btn.textContent = t.name;
           btn.onclick = () => {
@@ -1619,11 +1941,39 @@
       function toggle(id) {
         const i = selected.indexOf(id);
         if (i >= 0) selected.splice(i, 1);
-        else if (selected.length < 2) selected.push(id);
+        else {
+          selected.push(id);
+          if (selected.length > 2) selected.shift();
+        }
         render();
       }
 
-      function calcDefenseMultipliers(typeIds) {
+      // 影響「被攻擊倍率」的特性（屬性免疫／減免／加倍）
+      // 其他純戰鬥輔助特性（攻擊強化、天氣等）不在此表內。
+      const ABILITY_EFFECTS = {
+        "levitate":         { mul: { ground: 0 } },
+        "eelevate":         { mul: { ground: 0 } }, // Mega 麻麻鰻魚王（M-B 新特性，效果同飄浮）
+        "flash-fire":       { mul: { fire: 0 } },
+        "water-absorb":     { mul: { water: 0 } },
+        "volt-absorb":      { mul: { electric: 0 } },
+        "lightning-rod":    { mul: { electric: 0 } },
+        "storm-drain":      { mul: { water: 0 } },
+        "motor-drive":      { mul: { electric: 0 } },
+        "sap-sipper":       { mul: { grass: 0 } },
+        "earth-eater":      { mul: { ground: 0 } },
+        "well-baked-body":  { mul: { fire: 0 } },
+        "thick-fat":        { mul: { fire: 0.5, ice: 0.5 } },
+        "heatproof":        { mul: { fire: 0.5 } },
+        "purifying-salt":   { mul: { ghost: 0.5 } },
+        "dry-skin":         { mul: { water: 0, fire: 1.25 } },
+        "fluffy":           { mul: { fire: 2 } },
+        "wonder-guard":     { onlySE: true },
+        "filter":           { reduceSE: 0.75 },
+        "solid-rock":       { reduceSE: 0.75 },
+        "prism-armor":      { reduceSE: 0.75 },
+      };
+
+      function calcDefenseMultipliers(typeIds, abilityId) {
         const multipliers = {};
         TYPES.forEach((atk) => {
           let mult = 1;
@@ -1633,6 +1983,20 @@
           });
           multipliers[atk.id] = mult;
         });
+        const eff = abilityId && ABILITY_EFFECTS[abilityId];
+        if (eff) {
+          if (eff.mul) {
+            for (const tid in eff.mul) {
+              multipliers[tid] = (multipliers[tid] !== undefined ? multipliers[tid] : 1) * eff.mul[tid];
+            }
+          }
+          if (eff.reduceSE) {
+            for (const tid in multipliers) if (multipliers[tid] >= 2) multipliers[tid] *= eff.reduceSE;
+          }
+          if (eff.onlySE) {
+            for (const tid in multipliers) if (multipliers[tid] < 2) multipliers[tid] = 0;
+          }
+        }
         return multipliers;
       }
 
@@ -1741,7 +2105,7 @@
               : "";
 
             // Calculate defense multipliers
-            const mult = calcDefenseMultipliers(member.types);
+            const mult = calcDefenseMultipliers(member.types, getActiveAbility(member));
             const weak4x = [], weak2x = [], resist05 = [], resist025 = [], immune = [];
             TYPES.forEach((t) => {
               const m = mult[t.id];
@@ -1814,6 +2178,8 @@
             const showBattle = team.length > 3;
             if (isSelected) div.classList.add("battle-selected");
 
+            const abilityHtml = renderAbilityChips(member, "team:" + i);
+
             div.dataset.idx = i;
             div.innerHTML = `
         ${showBattle ? `<button class="battle-toggle${isSelected ? " selected" : ""}" onclick="event.stopPropagation();toggleBattleSelect(${i})"${!isSelected && battleSelection.length >= 3 ? " disabled" : ""}>${isSelected ? `<span class="battle-order">${bsIdx + 1}</span>` : "☐"}</button>` : ""}
@@ -1826,6 +2192,7 @@
             </div>
           </div>
           ${megaHtml}
+          ${abilityHtml}
           ${defHtml}
           ${statsHtml}
         </div>
@@ -1862,7 +2229,7 @@
             const btn = document.createElement("button");
             btn.className = "type-btn";
             if (teamSelected.includes(t.id)) btn.classList.add("selected");
-            else if (teamSelected.length >= 2) btn.classList.add("disabled");
+            else if (teamSelected.length >= 2) btn.classList.add("replaceable");
             btn.style.background = t.color;
             btn.textContent = t.name;
             btn.onclick = () => teamToggle(t.id);
@@ -2020,7 +2387,10 @@
       function teamToggle(id) {
         const i = teamSelected.indexOf(id);
         if (i >= 0) teamSelected.splice(i, 1);
-        else if (teamSelected.length < 2) teamSelected.push(id);
+        else {
+          teamSelected.push(id);
+          if (teamSelected.length > 2) teamSelected.shift();
+        }
         teamMoves = [];
         renderTeam();
       }
@@ -2040,11 +2410,13 @@
         const name = nameInput.value.trim();
         const memberData = { name, types: [...teamSelected], moves: [...teamMoves] };
         if (pendingStats) memberData.stats = pendingStats;
+        if (pendingAbility) memberData.ability = pendingAbility;
         team.push(memberData);
         teamSelected = [];
         teamMoves = [];
         pendingStats = null;
         pendingMoveTypes = null;
+        pendingAbility = null;
         nameInput.value = "";
         saveTeams();
         renderTeam();
@@ -2098,11 +2470,15 @@
         const forms = findMegaForms(member);
         const form = forms[megaSelection[memberIdx]];
         if (!form) return member;
+        // Mega 後切換特性：用 form 的 abilities 列表，並 reset member.ability 為該列表預設
+        const megaAbilities = form.abilities || member.abilities || [];
         return {
           ...member,
           types: form.types,
           stats: form.stats || member.stats,
           moves: form.moveTypes ? form.moveTypes.slice(0, 4) : member.moves,
+          abilities: megaAbilities,
+          ability: pickDefaultAbility(megaAbilities),
           megaName: form.name,
         };
       }
@@ -2136,7 +2512,7 @@
 
         // Per-member analysis
         const memberData = team.map((member, idx) => {
-          const mult = calcDefenseMultipliers(member.types);
+          const mult = calcDefenseMultipliers(member.types, getActiveAbility(member));
           const weaknesses = {}; // typeId -> multiplier
           TYPES.forEach((t) => {
             if (mult[t.id] > 1) weaknesses[t.id] = mult[t.id];
@@ -2292,11 +2668,15 @@
       // ===== Opponent Matchup =====
       let opponentSelected = [];
       let opponentStats = null;
+      let opponentBasePokemon = null; // 對手選到的原始寶可夢（含 forms 資訊）
+      let opponentMegaFormIdx = null; // 對手目前啟用第幾個 Mega form，null = 未進化
+      let opponentSelectedAbility = null; // 對手目前啟用的特性 id
 
       function showOpponentSection() {
         const team = teams[currentTeamIdx];
         const section = document.getElementById("opponentSection");
         section.style.display = team.length > 0 ? "" : "none";
+        if (team.length > 0) renderOpponent();
       }
 
       function renderOpponent() {
@@ -2306,7 +2686,7 @@
           const btn = document.createElement("button");
           btn.className = "type-btn";
           if (opponentSelected.includes(t.id)) btn.classList.add("selected");
-          else if (opponentSelected.length >= 2) btn.classList.add("disabled");
+          else if (opponentSelected.length >= 2) btn.classList.add("replaceable");
           btn.style.background = t.color;
           btn.textContent = t.name;
           btn.onclick = () => opponentToggle(t.id);
@@ -2335,8 +2715,16 @@
       function opponentToggle(id) {
         const i = opponentSelected.indexOf(id);
         if (i >= 0) opponentSelected.splice(i, 1);
-        else if (opponentSelected.length < 2) opponentSelected.push(id);
+        else {
+          opponentSelected.push(id);
+          if (opponentSelected.length > 2) opponentSelected.shift();
+        }
+        // 手動指定屬性後，原 Pokemon 上下文（含 Mega、特性）失效
         opponentStats = null;
+        opponentBasePokemon = null;
+        opponentMegaFormIdx = null;
+        opponentSelectedAbility = null;
+        renderOpponentCard();
         renderOpponent();
       }
 
@@ -2349,8 +2737,8 @@
         // 1. How much damage opponent deals to member (defense matchup)
         // 2. How much damage member deals to opponent (offense matchup — best of member's types)
         const results = team.map((member) => {
-          // Defense: opponent attacks member
-          const defMult = calcDefenseMultipliers(member.types);
+          // Defense: opponent attacks member（套用成員特性）
+          const defMult = calcDefenseMultipliers(member.types, getActiveAbility(member));
           // Opponent can use STAB moves of their types — pick the best one
           let worstDamageTaken = 0;
           oppTypes.forEach((oppType) => {
@@ -2358,8 +2746,8 @@
               worstDamageTaken = defMult[oppType];
           });
 
-          // Offense: member attacks opponent
-          const oppDefMult = calcDefenseMultipliers(oppTypes);
+          // Offense: member attacks opponent（套用對手特性）
+          const oppDefMult = calcDefenseMultipliers(oppTypes, opponentSelectedAbility);
           let bestDamageDealt = 0;
           let bestAtkType = null;
           member.types.forEach((myType) => {
@@ -2458,8 +2846,8 @@
     </div>`;
         });
 
-        // Find best STAB-independent counter types
-        const oppDefMult = calcDefenseMultipliers(oppTypes);
+        // Find best STAB-independent counter types（同樣套用對手特性）
+        const oppDefMult = calcDefenseMultipliers(oppTypes, opponentSelectedAbility);
         const seTypes = TYPES.filter((t) => oppDefMult[t.id] >= 2).map(
           (t) => t.id,
         );
@@ -2487,6 +2875,9 @@
       document.getElementById("btnClearOpponent").onclick = () => {
         opponentSelected = [];
         opponentStats = null;
+        opponentBasePokemon = null;
+        opponentMegaFormIdx = null;
+        opponentSelectedAbility = null;
         document.getElementById("opponentNameInput").value = "";
         document.getElementById("opponentCard").style.display = "none";
         renderOpponent();
@@ -2626,16 +3017,54 @@
         // Set opponent types and stats
         opponentSelected = p.types.slice(0, 2);
         opponentStats = p.stats || null;
+        opponentBasePokemon = p;
+        opponentMegaFormIdx = null;
+        opponentSelectedAbility = pickDefaultAbility(p.abilities || []);
 
         // Render opponent card (like team member card)
-        renderOpponentCard(p);
+        renderOpponentCard();
         renderOpponent();
       }
 
-      function renderOpponentCard(p) {
+      function toggleOpponentMega(formIdx) {
+        if (!opponentBasePokemon) return;
+        const forms = findMegaForms(opponentBasePokemon);
+        const f = forms[formIdx];
+        if (!f) return;
+        if (opponentMegaFormIdx === formIdx) {
+          // 取消 Mega，回到基本型態
+          opponentMegaFormIdx = null;
+          opponentSelected = opponentBasePokemon.types.slice(0, 2);
+          opponentStats = opponentBasePokemon.stats || null;
+          opponentSelectedAbility = pickDefaultAbility(opponentBasePokemon.abilities || []);
+        } else {
+          opponentMegaFormIdx = formIdx;
+          opponentSelected = f.types.slice(0, 2);
+          opponentStats = f.stats || opponentBasePokemon.stats || null;
+          opponentSelectedAbility = pickDefaultAbility(f.abilities || opponentBasePokemon.abilities || []);
+        }
+        renderOpponentCard();
+        renderOpponent();
+      }
+
+      function renderOpponentCard() {
         const card = document.getElementById("opponentCard");
-        const types = p.types;
-        const mult = calcDefenseMultipliers(types);
+        const p = opponentBasePokemon;
+        if (!p) {
+          card.style.display = "none";
+          card.innerHTML = "";
+          return;
+        }
+
+        // 依 Mega 狀態決定要顯示的屬性／種族值／名稱
+        const megaForms = findMegaForms(p);
+        const activeForm = opponentMegaFormIdx !== null ? megaForms[opponentMegaFormIdx] : null;
+        const types = activeForm ? activeForm.types : p.types;
+        const stats = activeForm ? (activeForm.stats || p.stats) : p.stats;
+        const baseName = p.nameTW || p.name;
+        const displayName = activeForm ? `${baseName} → ${activeForm.name}` : baseName;
+
+        const mult = calcDefenseMultipliers(types, opponentSelectedAbility);
         const weak4x = [], weak2x = [], resist05 = [], resist025 = [], immune = [];
         TYPES.forEach((t) => {
           const m = mult[t.id];
@@ -2658,9 +3087,20 @@
           defHtml += `<div class="member-defense"><span class="def-label">免</span>${immune.map(id => defTag(id, "x0")).join("")}</div>`;
         }
 
+        // Mega 按鈕（沿用隊伍成員的樣式）
+        let megaHtml = "";
+        if (megaForms.length > 0) {
+          const btns = megaForms.map((f, fi) => {
+            const isActive = opponentMegaFormIdx === fi;
+            const label = megaForms.length > 1 ? f.name.replace("Mega ", "M-") : "Mega";
+            return `<button class="mega-toggle${isActive ? " active" : ""}" onclick="toggleOpponentMega(${fi})" title="切換對手的 Mega 進化">${label}</button>`;
+          }).join("");
+          megaHtml = `<div class="mega-btns" style="margin-top:6px">${btns}</div>`;
+        }
+
         let statsHtml = "";
-        if (p.stats) {
-          const s = p.stats;
+        if (stats) {
+          const s = stats;
           const statColor = (v) => v >= 100 ? "#51cf66" : v >= 60 ? "#ffd43b" : "#ff6b6b";
           const statBar = (label, val) =>
             `<div class="stat-row"><span class="stat-label">${label}</span><span class="stat-val">${val}</span><div class="stat-bar"><div class="stat-bar-fill" style="width:${Math.min(val / 255 * 100, 100).toFixed(1)}%;background:${statColor(val)}"></div></div></div>`;
@@ -2670,15 +3110,28 @@
           </div>`;
         }
 
+        // 特性 chip — 用 form 的 abilities（若 Mega），否則用 p.abilities
+        const abilitiesList = (activeForm && activeForm.abilities) || p.abilities || [];
+        // 若特性切換不在當前可選清單，重設為預設
+        if (opponentSelectedAbility && !abilitiesList.find((a) => a.id === opponentSelectedAbility)) {
+          opponentSelectedAbility = pickDefaultAbility(abilitiesList);
+        }
+        const abilityHtml = renderAbilityChips(
+          { abilities: abilitiesList, ability: opponentSelectedAbility },
+          "opponent"
+        );
+
         card.style.display = "";
-        card.innerHTML = `<div class="team-member" style="cursor:default;margin-bottom:12px">
+        card.innerHTML = `<div class="team-member${activeForm ? " mega-active" : ""}" style="cursor:default;margin-bottom:12px">
           <div class="member-info" style="flex-direction:column;align-items:flex-start;gap:4px;flex:1;min-width:0">
             <div style="display:flex;align-items:center;gap:8px;width:100%">
-              <span class="member-name">${p.nameTW || p.name}</span>
+              <span class="member-name">${displayName}</span>
               <div class="member-types" style="margin-left:auto">
                 ${types.map((id) => `<span class="tag" style="background:${typeMap[id].color}">${typeMap[id].name}</span>`).join("")}
               </div>
             </div>
+            ${megaHtml}
+            ${abilityHtml}
             ${defHtml}
             ${statsHtml}
           </div>
@@ -2713,10 +3166,12 @@
         }
       });
       document.getElementById("btnExportTeam").onclick = exportTeamJSON;
+      document.getElementById("btnExportAllTeams").onclick = exportAllTeamsJSON;
       document.getElementById("btnImportTeam").onclick = importTeamJSON;
 
       // ===== Champions Pokemon Data & Autocomplete =====
       let championsData = [];
+      let abilitiesData = {};
       // Build flat search list (base + forms)
       let searchList = [];
 
@@ -2727,6 +3182,10 @@
           console.log("Champions data loaded:", championsData.length, "pokemon");
         } else {
           console.warn("Champions data not available");
+        }
+        if (typeof ABILITIES_DATA !== "undefined") {
+          abilitiesData = ABILITIES_DATA;
+          console.log("Abilities data loaded:", Object.keys(abilitiesData).length);
         }
       }
 
@@ -2740,6 +3199,7 @@
             types: p.types,
             moveTypes: p.moveTypes,
             stats: p.stats || null,
+            abilities: p.abilities || [],
             label: p.nameTW ? `${p.nameTW}（${p.name}）` : p.name,
           });
           if (p.forms) {
@@ -2751,10 +3211,82 @@
                 types: f.types,
                 moveTypes: f.moveTypes || p.moveTypes,
                 stats: f.stats || p.stats || null,
+                abilities: f.abilities || p.abilities || [],
                 label: p.nameTW ? `${p.nameTW}（${f.name}）` : f.name,
               });
             }
           }
+        }
+      }
+
+      // ===== 特性查詢輔助 =====
+      function getAbilityNameTW(id) {
+        return (abilitiesData[id] && abilitiesData[id].nameTW) || id;
+      }
+      function getAbilityDescTW(id) {
+        return (abilitiesData[id] && abilitiesData[id].descTW) || "";
+      }
+      function pickDefaultAbility(abilities) {
+        if (!abilities || abilities.length === 0) return null;
+        const visible = abilities.find((a) => !a.isHidden);
+        return (visible || abilities[0]).id;
+      }
+      // 根據成員名稱（必要時透過 forms）查到 abilities 陣列
+      function lookupAbilitiesByName(name) {
+        if (!name || !championsData.length) return [];
+        const direct = championsData.find(
+          (p) => p.nameTW === name || p.name.toLowerCase() === name.toLowerCase()
+        );
+        if (direct) return direct.abilities || [];
+        for (const p of championsData) {
+          if (!p.forms) continue;
+          const f = p.forms.find(
+            (f) => f.name === name || (p.nameTW && `${p.nameTW}（${f.name}）` === name)
+          );
+          if (f) return f.abilities || p.abilities || [];
+        }
+        return [];
+      }
+      function getMemberAbilities(member) {
+        if (Array.isArray(member.abilities) && member.abilities.length > 0) return member.abilities;
+        return lookupAbilitiesByName(member.name);
+      }
+      function getActiveAbility(member) {
+        const list = getMemberAbilities(member);
+        if (list.length === 0) return null;
+        const ids = list.map((a) => a.id);
+        if (member.ability && ids.includes(member.ability)) return member.ability;
+        return pickDefaultAbility(list);
+      }
+      // 渲染特性 chip 列（context = "team:<idx>" 或 "opponent"）
+      function renderAbilityChips(member, context) {
+        const list = getMemberAbilities(member);
+        if (list.length === 0) return "";
+        const active = getActiveAbility(member);
+        const chips = list.map((a) => {
+          const label = getAbilityNameTW(a.id) + (a.isHidden ? "（隱）" : "");
+          const cls = ["ability-chip"];
+          if (a.id === active) cls.push("active");
+          if (ABILITY_EFFECTS[a.id]) cls.push("affects-calc");
+          return `<button class="${cls.join(" ")}" onclick="event.stopPropagation();selectAbility('${context}','${a.id}')" title="${getAbilityDescTW(a.id).replace(/"/g, "&quot;")}">${label}</button>`;
+        }).join("");
+        const desc = active ? getAbilityDescTW(active) : "";
+        return `<div class="ability-row"><span class="ability-label">特性</span>${chips}</div>${desc ? `<div class="ability-desc">${desc}</div>` : ""}`;
+      }
+      function selectAbility(context, abilityId) {
+        if (context.startsWith("team:")) {
+          const idx = parseInt(context.slice(5), 10);
+          const team = teams[currentTeamIdx];
+          if (!team[idx]) return;
+          team[idx].ability = abilityId;
+          saveTeams();
+          renderTeam();
+          // 若對手已選定，重新計算 matchup
+          if (opponentSelected.length > 0) renderMatchup();
+        } else if (context === "opponent") {
+          opponentSelectedAbility = abilityId;
+          renderOpponentCard();
+          renderOpponent();
         }
       }
 
@@ -2814,6 +3346,7 @@
 
       let pendingStats = null;
       let pendingMoveTypes = null; // learnable move types of the Pokemon being added
+      let pendingAbility = null; // 預設特性 id（由搜尋帶入）
 
       function selectPokemon(p) {
         const input = document.getElementById("memberNameInput");
@@ -2831,6 +3364,7 @@
         // Store stats + learnable moves for when member is added
         pendingStats = p.stats || null;
         pendingMoveTypes = p.moveTypes || null;
+        pendingAbility = pickDefaultAbility(p.abilities || []);
 
         renderTeam();
         if (teamSelected.length > 0) {
@@ -2876,6 +3410,66 @@
 
       loadChampionsData();
       render();
+
+      // ===== 使用者說明書 Modal =====
+      const GITHUB_GUIDE_URL =
+        "https://github.com/btr-pp/PokeChampHelper/blob/main/%E4%BD%BF%E7%94%A8%E8%80%85%E8%AA%AA%E6%98%8E%E6%9B%B8.md";
+      let guideLoaded = false;
+
+      async function openHelpModal() {
+        const backdrop = document.getElementById("helpBackdrop");
+        const body = document.getElementById("helpBody");
+        backdrop.style.display = "flex";
+        document.body.style.overflow = "hidden";
+        if (guideLoaded) return;
+        try {
+          const res = await fetch("./使用者說明書.md");
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          const md = await res.text();
+          if (typeof marked === "undefined") throw new Error("marked 未載入");
+          body.innerHTML = marked.parse(md);
+          guideLoaded = true;
+        } catch (e) {
+          body.innerHTML =
+            '<p>無法直接載入說明書（可能是用 <code>file://</code> 直接開啟，或離線且尚未快取）。</p>' +
+            '<p>請點此在 GitHub 上閱讀：<br>' +
+            '<a href="' + GITHUB_GUIDE_URL + '" target="_blank" rel="noopener">📖 使用者說明書 (GitHub)</a></p>' +
+            '<p style="color:var(--text-muted);font-size:0.8rem">錯誤：' + e.message + '</p>';
+        }
+      }
+
+      function closeHelpModal() {
+        document.getElementById("helpBackdrop").style.display = "none";
+        document.body.style.overflow = "";
+      }
+
+      document.getElementById("helpFab").onclick = openHelpModal;
+      document.getElementById("helpClose").onclick = closeHelpModal;
+      document.getElementById("helpBackdrop").addEventListener("click", (e) => {
+        if (e.target.id === "helpBackdrop") closeHelpModal();
+      });
+
+      document.getElementById("importClose").onclick = closeImportModal;
+      document.getElementById("importCancel").onclick = closeImportModal;
+      document.getElementById("importConfirm").onclick = confirmImport;
+      document.getElementById("importBackdrop").addEventListener("click", (e) => {
+        if (e.target.id === "importBackdrop") closeImportModal();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key !== "Escape") return;
+        if (document.getElementById("helpBackdrop").style.display === "flex") closeHelpModal();
+        if (document.getElementById("importBackdrop").style.display === "flex") closeImportModal();
+      });
+
+      // ===== PWA: Service Worker 註冊（漸進式增強，不支援的瀏覽器會跳過）=====
+      if ("serviceWorker" in navigator && location.protocol !== "file:") {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker
+            .register("sw.js")
+            .catch((err) => console.warn("SW 註冊失敗：", err));
+        });
+      }
     </script>
   </body>
 </html>
